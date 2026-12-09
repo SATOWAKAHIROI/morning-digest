@@ -69,6 +69,16 @@ def render(day: dict, audio_src: str, minutes: int, past: list) -> str:
             f'<h2>{e(a["headline"])}</h2><p>{e(a["summary"])}</p>{subs}'
             f'<p class="src">出典：{srcs}</p></section>'
         )
+    vids = day.get("videos") or []
+    if vids:
+        items = "".join(
+            f'<h3><a href="{e(v["url"])}">{e(v["title"])}</a></h3>'
+            f'<p>{e(v.get("summary", ""))}</p>'
+            f'<p class="src">{e(v.get("channel", ""))}・{int(v.get("views", 0)):,}回視聴'
+            f'{"・" + e(v["basis"]) + "から要約" if v.get("basis") else ""}</p>'
+            for v in vids)
+        sections.append(f'<section class="section"><span class="kicker">AI動画</span>'
+                        f'<h2>話題のAI動画</h2>{items}</section>')
     past_links = "".join(f'<a href="archive/{p}/">{p[5:].replace("-", "/")}</a>' for p in past)
     return TEMPLATE.format(
         title=f"モーニング・ダイジェスト {short}",
@@ -143,6 +153,7 @@ TEMPLATE = """<!DOCTYPE html>
   .kicker {{ display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
     font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }}
   h2 {{ font-size:22px; line-height:1.4; margin:8px 0 6px; }}
+  h3 a {{ color:inherit; }}
   h3 {{ font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }}
   p {{ margin:4px 0 8px; font-size:15.5px; }}
   .top h2 {{ font-size:26px; }}
