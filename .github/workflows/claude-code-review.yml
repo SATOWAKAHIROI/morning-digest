@@ -1,0 +1,102 @@
+name: Claude Code Review
+
+# PRを出すと Claude がレビューし、大きな問題があればこのチェックを失敗にする。
+# ブランチの保護で「このチェックの成功」を必須にすると、失敗したPRは main にマージできない。
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
+
+concurrency:
+  group: claude-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  claude-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: read
+      id-token: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Claude Code Review
+        id: claude-review
+        uses: anthropics/claude-code-action@v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            あなたは、毎朝の朝刊ダイジェスト（ニュースの紙面と掛け合いラジオ）を自動で作るリポジトリのレビュアーです。
+            構成：クラウドの Claude が TASK.md に従って原稿 archive/<日付>/day.json を書き、GitHub Actions が音声・ページを作って GitHub Pages に公開し、ntfy で通知します。
+            PR ${{ github.repository }}#${{ github.event.pull_request.number }} の変更をレビューしてください。
+
+            1. `git diff origin/${{ github.base_ref }}...HEAD` で変更を読み、必要なら周りのコードも読む。
+            2. 問題は、該当する行にインラインコメントで日本語で書く。
+            3. 最後に `gh pr comment ${{ github.event.pull_request.number }} --body "..."` で、日本語のまとめを1つ書く。
+               まとめの先頭は「✅ レビュー通過」か「❌ マージを止めました」にする。
+            4. 判定をファイル `review-result.txt`（作業フォルダの直下）に書く。
+               1行目は PASS か FAIL のどちらかだけ。2行目以降に理由。
+
+            FAIL にするのは、次のような「大きな問題」があるときだけ：
+            - 毎朝の生成・公開・通知が止まる不具合（Python のエラー、ワークフローの書き間違い、原稿の JSON の形と build.py の食い違い）
+            - 秘密（ntfy のトピック、API キーなど）がコード・ログ・公開ページに出る。このリポジトリと GitHub Pages は公開されている
+            - 事実の確認を省く、出典を書かないなど、TASK.md の正確さのルールを弱める変更
+            - 公開してはいけないもの（字幕などの材料、個人情報）が GitHub Pages に載る
+            書き方の好みや小さな改善の提案は、コメントだけにして PASS にする。
+          claude_args: >-
+            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(git diff:*),Bash(git log:*),Bash(git show:*),Bash(gh pr comment:*),Bash(gh pr view:*),Read,Glob,Grep,Write"
+
+      - name: Check review verdict
+        if: always()
+        run: |
+          if [ ! -f review-result.txt ]; then
+            echo "::error::レビューの判定がありません（レビューが途中で止まった可能性があります）"
+            exit 1
+          fi
+          cat review-result.txt
+          if [ "$(head -n1 review-result.txt | tr -d '[:space:]')" != "PASS" ]; then
+            echo "::error::レビューで大きな問題が見つかりました。PRのコメントを確かめてください"
+            exit 1
+          fi
+
+  # レビューが通ったら自動でマージする（毎晩の朝刊から反映される）。
+  # 次のPRは自動ではマージせず、人の承認を待つ：
+  #   下書き／ラベル「自動マージしない」／ほかのリポジトリから／.github/workflows を変えるもの
+  auto-merge:
+    needs: claude-review
+    if: >-
+      success() &&
+      !github.event.pull_request.draft &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !contains(github.event.pull_request.labels.*.name, '自動マージしない')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      REPO: ${{ github.repository }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Merge when safe
+        run: |
+          files="$(gh pr diff "$PR" -R "$REPO" --name-only)"
+          echo "$files"
+          if echo "$files" | grep -qE '^\.github/workflows/'; then
+            gh pr comment "$PR" -R "$REPO" --body "⏸️ レビューは通りましたが、仕組み（.github/workflows）を変えるPRなので、自動ではマージしません。確かめてから手でマージしてください。"
+            exit 0
+          fi
+          # レビューしたコミットと同じときだけマージする（途中で新しいpushがあれば止まる）
+          gh pr merge "$PR" -R "$REPO" --merge --delete-branch --match-head-commit "$HEAD_SHA"
+          gh pr comment "$PR" -R "$REPO" --body "🤖 レビューが通ったので自動でマージしました。毎晩の朝刊から反映されます。"
