@@ -4,7 +4,16 @@
 日付は**日本時間の今日**（`TZ=Asia/Tokyo date +%F`）を使ってください。
 
 ## 1. ニュースを集める
-WebSearch／WebFetchで、**直近24〜36時間**のニュースを集めます。次の4分野それぞれから2〜3本を選んでください。
+**WebFetch で GoogleニュースのRSS**を読み、直近24〜36時間のニュースを集めます（WebSearchは古い記事が混ざりやすいため、補助として使います）。気になる記事は、元記事のURLもWebFetchで読んで事実を確認してください。
+
+| 分野 | RSSのURL |
+|---|---|
+| 一般（主要ニュース） | `https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja` |
+| AI・テック | `https://news.google.com/rss/search?q=%E7%94%9F%E6%88%90AI+OR+AI+when:1d&hl=ja&gl=JP&ceid=JP:ja` |
+| 不動産 | `https://news.google.com/rss/search?q=%E4%B8%8D%E5%8B%95%E7%94%A3+OR+%E4%BD%8F%E5%AE%85%E3%83%AD%E3%83%BC%E3%83%B3+OR+%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E4%BE%A1%E6%A0%BC+when:1d&hl=ja&gl=JP&ceid=JP:ja` |
+| 趣味・トレンド | `https://news.google.com/rss/search?q=%E6%B5%81%E8%A1%8C+OR+%E3%83%96%E3%83%BC%E3%83%A0+OR+%E8%B6%A3%E5%91%B3+when:2d&hl=ja&gl=JP&ceid=JP:ja` |
+
+各分野から2〜3本を選んでください。
 
 | 分野（category） | 内容 |
 |---|---|
@@ -46,27 +55,23 @@ WebSearch／WebFetchで、**直近24〜36時間**のニュースを集めます�
   - 耳で聞いて分かる言葉にします。英字の略語は初回だけ説明し、記号や絵文字、URLは入れません。数字は「0.8パーセント」のように読みやすく書きます。
   - 新聞と同じ事実だけを話してください。新聞にない数字を足してはいけません。
 
-## 3. 生成する
+## 3. 書式を確認する
 ```bash
-pip install -q -r tools/requirements.txt
-python tools/build.py archive/<日付>/day.json
+python3 -c "import json;d=json.load(open('archive/<日付>/day.json'));print(len(d['articles']),'記事', sum(len(t) for _,t in d['script']),'字')"
 ```
-エラーが出たら原因を直して、もう一度実行します。JSONの書式ミスが多いので気をつけてください。
+JSONとして読めること、記事が4つあること、台本が1,400〜1,600字であることを確認します。
+**音声やHTMLは自分で作りません。** この実行環境は外部への通信が制限されているため、push すると GitHub Actions が音声を作り、ページを公開し、iPhoneに通知します。
 
-## 4. 公開する
+## 4. push する
+**同じ日付の版がすでにあっても、作り直して上書き**してください（テスト実行のときもあるため）。
 ```bash
-git add -A
-git commit -m "<日付> 朝刊を追加"
+git add archive/<日付>/day.json
+git commit -m "<日付> 朝刊の原稿を追加"
 git push origin HEAD:main
 ```
-コミットメッセージは日本語で書きます。push に失敗したら、`git pull --rebase origin main` してから再度 push します。
-
-## 5. 通知する
-push に成功したら、GitHub Pagesに反映されるまで最大2分待ちます。`curl -s https://satowakahiroi.github.io/morning-digest/ | grep <日付の一部>` で反映を確認してから実行します。
-```bash
-python tools/notify.py <ntfyトピック名> https://satowakahiroi.github.io/morning-digest/ "<トップ記事の見出し>"
-```
-トピック名は、起動時の指示に書いてあります（このファイルには書きません）。
+- コミットメッセージは日本語で書きます。
+- main への push が拒否された場合は、`git push origin HEAD:claude/digest-<日付>` で claude/ から始まるブランチに push してください。GitHub Actions がそのブランチを main に取り込みます。
+- ntfyやGitHub Pagesには、この環境からは接続できません。通知と公開の確認は不要です。
 
 ## 失敗したとき
-途中で失敗して版を作れない場合でも、ntfyで「今朝の朝刊は作成に失敗しました：<理由を一言>」と通知してください。通知先URLは同じです。
+原稿を push できなかった場合は、PushNotification ツールで「今朝の朝刊は作成に失敗しました：<理由を一言>」と通知してください（ntfyには接続できません）。音声の生成以降で失敗した場合は、GitHub Actions がntfyで通知します。
