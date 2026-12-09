@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月10日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月10日（木）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>消費減税法案、会期末の成立が焦点に</h2><p>飲食料品の消費税率を来年4月から2年間8パーセントから1パーセントに下げる法案は、6日に衆院を通過し参院へ。与党は12日の会期末までの成立を目指しますが、参院の採決は不透明との見出しも出ています。</p><h3>与党は参院の過半数に届かず</h3><p>与党は参院で過半数に届いておらず、国民民主党と公明党に賛同を求める見通しです。公明党の岡本代表は、支援金の財源や対象が不明確だと批判しています。</p><h3>俳優の北村総一朗さん死去、91歳</h3><p>NHKなどによると、「踊る大捜査線」シリーズなどで知られる俳優の北村総一朗さんが、91歳で亡くなりました。</p><p class="src">出典：<a href="https://kumanichi.com/articles/2054957">熊本日日新聞（共同通信配信）</a>、<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE56Z0FwVVdkV0wzZnpjcE5hZjY0UXFRSVZmcXFHVU5rdld6RzJwdXgzWVl5bnhvM3BaTTNiWkdPSnM3bjd0TWtabFBpZElpNkUtUkUwS3d2OWUwLUl6TUVOLTNIUnN4UQ?oc=5">読売新聞</a>、<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Da0ViLURoM3VmeUg0eE81STRzYlVVYWtSM3ZlMGNGak1pQmRheG9hY2dWTjVPN3kxRjFkNGc4bDRDQkxkYUdCTkMyTmk4VkE3UFJtMFhlNUJ1ZVc3MEZv?oc=5">NHKニュース</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>MS社長、AIに停止装置と事故報告を要求</h2><p>米マイクロソフトのブラッド・スミス社長が、BBCのインタビューでAIの規制不足を指摘しました。AIに停止装置を備えることや、事故の報告義務を求めています。</p><h3>「洗濯機より規制が少ない」</h3><p>スミス氏は、いまは洗濯機のほうがAIより多くの安全規則の対象になっていると述べたと報じられています。</p><h3>Chrome 159が公開、修正は273件</h3><p>ビジネス+ITによると、グーグルはChrome 159の安定版を公開しました。セキュリティ修正は273件で、うち6件が最も深刻な「重大」の評価です。</p><h3>AIの効果、実感は半数程度</h3><p>ロイターによると、欧州中央銀行の調査で、AIが仕事を改善したと実感するユーロ圏の労働者は半数程度でした。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ya1pUNG5nOTYwa0tJTEhoVDByUF9FY3pqVUdmLU5ncDFSN21uRVhMT19jUHl5Sk1CUHBTQTQ1Y0Y4RlByTnB6UnhoNzBWaXdDTk96cHlISWw3S2VVQWJydtIBZkFVX3lxTFBPV0I2Z0FGaW1WNk5JZWhybkdiUjJ3MDExajFpWEdCS040dW9sTWtnMGNoazdNd3o3RHVIOG1oWFFHWWt1UDZ2V0s5bjY1d0JfRmRJbUxIcHpkWXVJaHFsM0g1dGJjZw?oc=5">BBC</a>、<a href="https://www.itpro.com/uk/business/policy-and-legislation/right-now-your-washing-machine-is-subject-to-more-safety-rules-than-ai-microsofts-brad-smith-wants-more-ai-kill-switches">ITPro</a>、<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IZzdGYVljZERiYzk2RHR6aFZmWjZhTTBCaU9DcXBnNk9JRWtGbHNtaG1Tdy1wZUVyZWtGR1FuSUg2RjcyQk56d1RDengzX0t6bHhF?oc=5">ビジネス+IT</a>、<a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPTndtcG1lN1BtbGhFZVpyUkRZMFpHczRXVVI1bExZb3pabVB1d3dkelY1YzJ6c2l1dGxKUUVXc3Z6VGNGT0piMnZGeFJJU18xMFFEdFBBdDNxZ2lqM3Z1b0lPQkJiV0ZMN2Q1SXVSb1A5bjBpZ1pfWFFRZ1RoeWo4MnpCX3FSdw?oc=5">Reuters</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>米30年ローン金利は7.35パーセント</h2><p>みんかぶによると、米国の30年固定の住宅ローン金利は7.35パーセントで、住宅ローン申請指数は0.8パーセント低下しました。</p><h3>阪急阪神不動産、豪州で物流施設</h3><p>LNEWSによると、阪急阪神不動産は豪州企業とブリスベン都市圏で、3棟の物流施設の開発に着手します。</p><h3>売却時の特例、知る人は7.2パーセント</h3><p>クロス・マーケティングの調査で、不動産売却時の3,000万円控除を知る人は7.2パーセントでした。実家の方針が未定の人は81.3パーセントです。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QNk5WVnB4Y2xSNU9mRGtDYnBvVThiOHVVNUFRbHAzQTA2azhQTFRTeDZOa3I2blllOFdJbnpxX3FKaXAzeXdicg?oc=5">みんかぶ</a>、<a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvdll3ZGtEWHUyeUhQdnhSbW5jNW5MRklLa0JoZXNjZUpwc1pibEx5cGJ0QUVhWW5vajFvMXIxZjJLajFSYWhIWER6VHpnYmJFYlUzcQ?oc=5">物流ニュースのLNEWS</a>、<a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUa1Z5dXFWcWI4Y0lqczljQ2tlbl9pSEVqY25XalZnRGVwcmNGd0dJdTdNZkhKN2lVTVRIM2hZTlNEVEJVdzlFUjl4RDdPNWlEWW5mdUxkWi15aUhSRzJPZXc0Z04?oc=5">クロス・マーケティング</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>オーバーウォッチ、新ヒーロー探偵ハドソン登場</h2><p>人気チーム対戦ゲーム「オーバーウォッチ」で、日本時間の9日にシーズン6「影の行方」が始まりました。新ヒーローは、ロボットの探偵ハドソンで、ダメージ職です。</p><h3>ハドソンは55人目のヒーロー</h3><p>ハドソンは人型ロボット「オムニック」の探偵という設定で、当初はサポート職として企画されていたと伝えられています。</p><h3>NHKドラマ10『有罪、とAIは告げた』</h3><p>オリコンによると、芳根京子さんが裁判官を演じるNHKドラマ10『有罪、とAIは告げた』が、9日夜に放送されました。</p><p class="src">出典：<a href="https://hashout.jp/game/15418/">ハッシュアウト</a>、<a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RYkNIZUg1ZnI1Z1lZX19zbWVDMzlfRWMwdTdjdl9TOWxsQlBfem1sdXBDME40TlBUb1BxNDlHV3R4Skg5ZGFaUzFtbzN6UUo1Q05adQ?oc=5">Gamer</a>、<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNUU3ZlQ1bHByMWVFN0xrZmIxY2JsaHM4di1MS0ItRFR5RGlMQzNWdFVuMlV1NVhQRmkyZExoQ056U1JFUE1Lajl2cEVsR0I0dV9vdE1fbzRTdFlBQTlQNloyb3dDVVAzdzdCTTM1bGlCVFlhY3Rnd1hDR0dDME0?oc=5">オリコン（Yahoo!ニュース）</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月10日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
