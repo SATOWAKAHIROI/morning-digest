@@ -1,203 +1,247 @@
 {
- "date": "2026-12-09",
- "articles": [
-  {
-   "category": "一般",
-   "headline": "7〜9月期GDP、年率0.8%減に下方修正",
-   "summary": "内閣府が8日発表した7〜9月期の実質GDP改定値は前期比0.2%減、年率0.8%減。速報値から下方修正され、住宅投資と輸出が下振れした。10月の家計調査では実質消費支出が前年同月比1.4%減と11カ月連続のマイナスとなった。",
-   "subs": [
+  "date": "2026-12-09",
+  "articles": [
     {
-     "title": "消費税減税法案、賛同のめど立たず",
-     "body": "消費税減税法案をめぐり、国民民主党と公明党の賛同のめどが立たず、無所属議員への働きかけも行われていると報じられた。"
+      "category": "一般",
+      "headline": "消費減税法案、参院で審議が山場に",
+      "summary": "消費税の減税関連法案は6日に衆院本会議で可決され、参院に送られた。参院では9日に特別委員会で4時間の質疑が行われる。与党は参院で過半数に届いておらず、12日の会期末までの成立を目指している。",
+      "subs": [
+        {
+          "title": "与党は「逆転可決」の構えと報道",
+          "body": "時事ドットコムは、委員会での採決を重ねる与党の姿勢について、野党が「委員会軽視」と批判していると伝えている。国民民主、公明両党への働きかけも続く見通しだ。"
+        },
+        {
+          "title": "関東は冷たい雨、10日は1月並みの寒さ",
+          "body": "tenki.jpによると、関東は9日の帰宅時も雨が残る見込み。10日は1月並みの寒さとなり、山沿いでは雪が降る予想で、防寒対策が必要だ。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774"
+        },
+        {
+          "name": "時事ドットコム",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5"
+        },
+        {
+          "name": "tenki.jp",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ub2dnVWFneUZoQktxOUFlZF9SVVFQaWhJamNGYTBWVUx0YjQ1eVhpRmdUZGZNUFAya3luVHM5eWo2M1g2ZGpiT1ljYXlWMEpCQjBCRUd1YTFxakJUWFM0UnZBOGFraEx0anRIdzJ3?oc=5"
+        }
+      ]
     },
     {
-     "title": "高齢者の窓口3割負担、対象拡大へ",
-     "body": "自民党と日本維新の会は、70歳以上の医療費窓口負担を3割とする対象を広げる方向で一致した。"
-    }
-   ],
-   "sources": [
-    {
-     "name": "日本経済新聞",
-     "url": "https://www.nikkei.com/genres/1"
+      "category": "AI・テック",
+      "headline": "Google、画像生成AIの新モデルを発表",
+      "summary": "Googleは9日、画像生成AIの新モデルを発表したと報じられた。詳しい性能や提供範囲は、各社の発表で確認が必要だ。国内では、官公庁や企業でのAI活用の話題も相次いでいる。",
+      "subs": [
+        {
+          "title": "デジタル庁が「源内」の利用状況ダッシュボードを解説",
+          "body": "デジタル庁は、ガバメントAI「源内」のアプリ解説として、利用状況を見られるダッシュボードを紹介した。行政でのAI利用が広がっている。"
+        },
+        {
+          "title": "AI関連求人、年収1,000万円以上が3年で約7.9倍",
+          "body": "ビズリーチの発表によると、年収1,000万円以上のAI関連求人が3年で約7.9倍に増えた。高年収のAI人材の需要が高まっている。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5"
+        },
+        {
+          "name": "デジタル庁",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVkpXWU56SjAyUUVvaDRnV21HeU1SM2lTNFhLYVQ1cWRUS2ZDcDVfQmQ1cWstbmd2NUZNN2htVjhwLXplaTBibXdNSG5CWTQ5eXZvdFBoZEcweGFVV0VVZ21yd21CLWNCcHZtaWUxNFpxWExhaV90Q1VZN1pjX2lDSmVOOA?oc=5"
+        },
+        {
+          "name": "株式会社ビズリーチ",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbHdlOEtxdG5hWGloUmdpdkVYQ01kVEN3ZENIYWRMcHhEdWhSdTRtSmhENDRPZ3BqWUdWZGpFeWtyYWZfcW8zN1F4a1ZzTXJtbmVBOFNGUzdkSXhPWFVPdkt5dTFHSDhqSVFiWk5hWHg4Zw?oc=5"
+        }
+      ]
     },
     {
-     "name": "NHK",
-     "url": "https://news.web.nhk/newsweb/genre/politics"
+      "category": "不動産",
+      "headline": "三井住友信託、変動型ローンの「5年ルール」廃止へ",
+      "summary": "三井住友信託銀行は、変動金利の住宅ローンの「5年ごとの返済額見直し」と「125パーセント上限」を廃止する方針を公表した。2027年6月1日の融資分から適用され、金利の見直しは毎月になる。",
+      "subs": [
+        {
+          "title": "返済額は金利の変動を毎回反映",
+          "body": "上限がなくなるため、金利水準や借入条件によっては返済額が増える場合がある。同行は、後半に負担が集中するのを抑えられると説明している。"
+        },
+        {
+          "title": "区分マンション価格、前月比8.7パーセント上昇",
+          "body": "楽待によると、区分マンション価格は前月比8.7パーセント上昇し、首都圏は直近5年で最高水準となった。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "三井住友信託銀行",
+          "url": "https://www.smtb.jp/-/media/tb/personal/news/2026/pdf/20261201.pdf"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xa1ZrZEFwMFNPN21qdkpPTmpJZEloZHlNRkdJRUkwRDZHcDdCdzN2dUhPQm52NFU3bkNHekNya1BLRmVVM3NCSHdiWnlsWWdYSXdDYUl3a1RFZEUzcjlF?oc=5"
+        },
+        {
+          "name": "楽待",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wV2NneDU1dnpYUUViSUtOdl8yQm94OUxYRmpmV0NueUpZZjNoQTMzY0p0Zy1EMS1VU2IyMTBDbWEwMUdnVjMtZXpCQmd1NmpGM0lEZFpR?oc=5"
+        }
+      ]
     },
     {
-     "name": "時事通信",
-     "url": "https://www.jiji.com/jc/article?k=2026120800189&g=pol&m=rss"
+      "category": "趣味・トレンド",
+      "headline": "「日本eスポーツ流行語大賞2026」投票が開始",
+      "summary": "「日本eスポーツ流行語大賞2026」の投票が始まった。今年の名場面や選手・キャスターの一言からTOP10を決める企画で、結果は2027年2月の日本eスポーツアワードで発表される。",
+      "subs": [
+        {
+          "title": "昨年の1位は「極上」",
+          "body": "FISTBUMPによると、2025年の1位は「極上」だった。今年はどの言葉が選ばれるか注目される。"
+        },
+        {
+          "title": "インフルエンザ、各地で流行入りの動き",
+          "body": "岡山県では、過去2番目に早い流行入りとしてインフルエンザ注意報が出された。FNNは、若い人でも肺炎のリスクがあるとして、マスクの着用を呼びかけている。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nN3I3bUM0NWRoazhkYkVKWl9STUU2MUhFNmRVbEp0QlJ1U0xGbDVFMzU1aFotTXlIZmlBcWo0anVWNm5FSl96QUtwRzk4WExFZHFOY3JuRWg?oc=5"
+        },
+        {
+          "name": "FISTBUMP",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55UUV5WWFPdjlIOEd5TXJTX0Q2aHM1ZTlCcWhmZm1RaVlweHJDYnpZbE1UVXNoMXFheVJuLWNWZDN1dnVoUmNBakFwYWtnWC02Q2ZNeVBqeS1Sbl96eGUxbDNyZw?oc=5"
+        },
+        {
+          "name": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5QTZNQ1NNNGN6dDdWTjQxMG8zeVk1NWtJcWhDSkRsXzN0a3IzeTZkVWFCVUJiZ3FxSHQxS0F4VVRUejdLM2h4dXRyRWIyc2xhOGc?oc=5"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "category": "AI・テック",
-   "headline": "大手各社、AIエージェントと公開モデルを相次ぎ発表",
-   "summary": "OpenAIは先回りして手伝うAIアシスタント「Dots」をChatGPTの全有料プランで提供。Amazonは企業向けAIエージェント用のオープンウェイトモデル「Ergo」を公開した。",
-   "subs": [
-    {
-     "title": "Anthropic、エージェント基盤をBedrockで",
-     "body": "AnthropicはClaude Managed AgentsをAmazon Bedrockでパブリックプレビュー公開した。"
-    },
-    {
-     "title": "「CellGemma」と「Kyber Galaxy」",
-     "body": "Google DeepMindはがん研究向けオープンモデル「CellGemma」を発表。NVIDIAとSpaceXは軌道上のAI基盤「Kyber Galaxy」を発表し、2027年の打ち上げを予定する。"
-    }
-   ],
-   "sources": [
-    {
-     "name": "tech noisy（12/2まとめ）",
-     "url": "https://tech-noisy.com/2026/12/03/ai-daily-news-2026-12-02/"
-    }
-   ]
-  },
-  {
-   "category": "不動産",
-   "headline": "首都圏中古マンション、成約2割減・在庫2割増",
-   "summary": "10月の首都圏中古マンションは成約件数が前年同月比19.7%減、在庫件数が22.5%増、成約㎡単価は6.9%下落したとのレポートが出た。住宅ローン金利の上昇が背景とみられる。",
-   "subs": [
-    {
-     "title": "「崩れる」より「選別」の局面",
-     "body": "東京の中古価格は上昇基調を残しつつ一部で下落地点が目立ち始めた。建築費は10年前の約4割高で、新築価格の下支え要因となっている。"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NewsCast",
-     "url": "https://newscast.jp/news/1622391"
-    },
-    {
-     "name": "Web担当者Forum",
-     "url": "https://webtan.impress.co.jp/r/prtimes/items/000000180.000013438"
-    },
-    {
-     "name": "ノムコム",
-     "url": "https://www.nomu.com/mansion/library/trend/special/yamashita29.html"
-    }
-   ]
-  },
-  {
-   "category": "趣味・トレンド",
-   "headline": "「アナログ回帰」、手芸・編み物が若者に人気",
-   "summary": "米国では手芸・ソーイング・かぎ針編みなどのイベント参加者が87%増えたと報じられ、「おばあちゃん系」趣味がZ世代に広がる。趣味で予定を埋める「hobbymaxxing」という言葉も登場した。",
-   "subs": [
-    {
-     "title": "チェス、ピアノ、シール集めも",
-     "body": "画面から離れて手を動かす趣味として、チェスやピアノの人気が再燃。国内では大人のシール集めや平成コンテンツのリバイバルが話題となっている。"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/11/28/holiday-season-grandma-core-arts-crafts-hobbies-gen-z"
-    },
-    {
-     "name": "The Week",
-     "url": "https://theweek.com/uk/culture-life/gen-z-millennials-investing-in-childhood-hobbies-hobbymaxxing"
-    },
-    {
-     "name": "KAI-YOU",
-     "url": "https://kai-you.net/article/96052"
-    }
-   ]
-  }
- ],
- "script": [
-  [
-   "N",
-   "おはようございます！12月9日、水曜日の「モーニング・ダイジェスト」。ナビゲーターのナナミです。"
   ],
-  [
-   "K",
-   "ケイタです。おはようございます。今朝もAI、不動産、一般ニュース、それから流行りの趣味まで、5分でまとめてお届けします。"
-  ],
-  [
-   "N",
-   "まずは一般ニュースから。内閣府が8日に発表した7月から9月期のGDP改定値は、実質で前の期と比べて0.2パーセント減。年率に直すと0.8パーセントのマイナスでした。"
-  ],
-  [
-   "K",
-   "速報値から下方修正なんですよね。住宅投資と輸出が下振れしたのが要因だそうです。"
-  ],
-  [
-   "N",
-   "さらに10月の家計調査では、実質の消費支出が前の年の同じ月より1.4パーセント減って、11か月連続のマイナス。"
-  ],
-  [
-   "K",
-   "うーん、物価が高くて財布のひもが固い、という状況が続いていますね。政治では、消費税減税法案をめぐって、国民民主党と公明党の賛同のめどが立たず、無所属議員への働きかけも行われていると報じられています。"
-  ],
-  [
-   "N",
-   "それから、高齢者医療の負担見直しで、70歳以上の窓口負担を3割にする対象を広げる方向で、自民党と日本維新の会が一致したそうです。"
-  ],
-  [
-   "K",
-   "続いてAI・テックです。ナナミさん、今月は海外の大手が一気に動いてますね。"
-  ],
-  [
-   "N",
-   "そうなんです。OpenAIは、自分から先回りして手伝ってくれるAIアシスタント「Dots」を、ChatGPTの有料プラン全体に広げると発表しました。"
-  ],
-  [
-   "K",
-   "AmazonはAIエージェント向けのオープンウェイトモデル「Ergo」を公開。そしてAnthropicは、Claudeのマネージド・エージェントをAmazon Bedrockでプレビュー公開しました。"
-  ],
-  [
-   "N",
-   "Google DeepMindは、がん研究向けのオープンモデル「CellGemma」を発表。"
-  ],
-  [
-   "K",
-   "極めつけはNVIDIAとSpaceXが発表した、宇宙の軌道上でAIを動かす基盤「Kyber Galaxy」。2027年の打ち上げ予定だそうです。"
-  ],
-  [
-   "N",
-   "AIが宇宙まで行っちゃうんですね！"
-  ],
-  [
-   "K",
-   "続いて不動産です。首都圏の中古マンション市場に変化が出ています。"
-  ],
-  [
-   "N",
-   "10月の首都圏中古マンションは、成約件数が前年同月比で約2割減り、在庫は2割以上増加。成約の平米単価は6.9パーセント下がった、というレポートが出ています。"
-  ],
-  [
-   "K",
-   "住宅ローン金利の上昇が効いている、という見方が多いですね。ただ専門家の間では、市場が崩れるというより、立地や物件によって選別が進んでいる、という分析もあります。"
-  ],
-  [
-   "N",
-   "建築費は10年前より4割ほど高いので、新築価格はまだ下がりにくい、という指摘もありました。買う人も売る人も、金利の動きから目が離せませんね。"
-  ],
-  [
-   "K",
-   "最後は、流行りの趣味コーナー！"
-  ],
-  [
-   "N",
-   "今年のキーワードは「アナログ回帰」。編み物、かぎ針編み、ソーイングといった、いわゆる「おばあちゃん系」の趣味が若い世代に人気なんです。アメリカでは、手芸イベントの参加者が87パーセント増えたというデータも。"
-  ],
-  [
-   "K",
-   "趣味をたくさん詰め込む「ホビーマクシング」なんて言葉もあるそうですよ。画面から離れて、手を動かす時間を取り戻したい、という気持ちの表れかもしれません。"
-  ],
-  [
-   "N",
-   "国内でも、大人のシール集めや、平成のコンテンツのリバイバルが話題です。ケイタさんは何か始めました？"
-  ],
-  [
-   "K",
-   "実はチェスを始めようかと…。ピアノやチェスも人気が戻ってきているらしいです。"
-  ],
-  [
-   "N",
-   "いいですね！今朝のモーニング・ダイジェストは以上です。詳しくは、この下の朝刊でチェックしてくださいね。"
-  ],
-  [
-   "K",
-   "それでは今日も、いってらっしゃい！"
+  "script": [
+    [
+      "N",
+      "おはようございます、ナナミです。12月9日、水曜日の朝刊ラジオです。"
+    ],
+    [
+      "K",
+      "ケイタです。今朝は雨上がりの冷え込みに注意ですね。さっそく行きましょう。"
+    ],
+    [
+      "N",
+      "まずは一般のニュースから。消費税の減税関連法案が、6日に衆議院本会議で可決されて、参議院に送られました。"
+    ],
+    [
+      "K",
+      "参議院では、きょう9日に特別委員会で4時間の質疑が行われます。与党は参議院で過半数に届いていなくて、12日の会期末までの成立を目指しています。"
+    ],
+    [
+      "N",
+      "野党からは委員会軽視との批判も出ているそうです。国会の最終盤、目が離せませんね。"
+    ],
+    [
+      "K",
+      "時事ドットコムは、与党が委員会での採決を重ねて、逆転可決の構えだと伝えています。国民民主党と公明党にも、賛同を求めていく見通しです。"
+    ],
+    [
+      "K",
+      "天気も一言。関東は冷たい雨が続いて、あす10日は1月並みの寒さ、山沿いでは雪の予想です。"
+    ],
+    [
+      "N",
+      "続いてAI・テックです。Googleが、画像生成AIの新モデルを発表したと報じられました。詳しい中身は、各社の発表を待ちたいところです。"
+    ],
+    [
+      "K",
+      "国内では、デジタル庁が、ガバメントAI「源内」の利用状況ダッシュボードを紹介しました。行政の現場でもAIが身近になっています。"
+    ],
+    [
+      "N",
+      "ビズリーチによると、年収1,000万円以上のAI関連の求人が、3年でおよそ7.9倍に増えたそうです。"
+    ],
+    [
+      "K",
+      "高年収のAI人材の需要、まだまだ伸びそうです。僕も勉強しないと、ですね。"
+    ],
+    [
+      "N",
+      "ケイタさんは、画像生成AIで何か作ったりしますか。"
+    ],
+    [
+      "K",
+      "年賀状の絵を作ってみようかな、と思っています。ただし、ナナミさんの似顔絵は、勝手には作りません。"
+    ],
+    [
+      "N",
+      "行政のAI活用は、これからも増えそうですね。暮らしの手続きが便利になるといいなと思います。"
+    ],
+    [
+      "N",
+      "次は不動産。三井住友信託銀行が、変動金利の住宅ローンの「5年ルール」と「125パーセント上限」を廃止する方針を公表しました。"
+    ],
+    [
+      "K",
+      "5年ルールは、返済額を5年間見直さない仕組みです。125パーセント上限は、見直しのときの増加幅を抑える仕組みでした。"
+    ],
+    [
+      "N",
+      "廃止されると、どうなるんでしょう。"
+    ],
+    [
+      "K",
+      "適用は2027年6月1日の融資分から。金利の見直しは毎月になって、金利が上がれば、返済額が増える場合があります。同行は、後半に負担が集中するのを抑えられると説明しています。"
+    ],
+    [
+      "N",
+      "もう一つ。楽待によると、区分マンション価格は前月比で8.7パーセント上昇し、首都圏は直近5年で最高水準だそうです。"
+    ],
+    [
+      "K",
+      "ローンも価格も、じっくり確認して判断したいですね。"
+    ],
+    [
+      "N",
+      "住宅を検討している方は、銀行の公式な案内もあわせて見てください。"
+    ],
+    [
+      "N",
+      "最後は趣味・トレンド。日本eスポーツ流行語大賞2026の投票が始まりました。"
+    ],
+    [
+      "K",
+      "今年の名場面や、選手とキャスターの一言からTOP10を決める企画で、結果は2027年2月の日本eスポーツアワードで発表です。ちなみに昨年の1位は「極上」でした。"
+    ],
+    [
+      "N",
+      "あなたの推しの一言は、入るでしょうか。投票して、結果を楽しみに待ちましょう。"
+    ],
+    [
+      "K",
+      "eスポーツは、名場面の一言が流行語になるのが面白いところです。"
+    ],
+    [
+      "K",
+      "それと、インフルエンザの話題も。岡山県では、過去2番目に早い流行入りで注意報が出ました。若い人でも肺炎のリスクがあるので、マスクの着用が呼びかけられています。"
+    ],
+    [
+      "N",
+      "手洗いと、暖かくして眠ること、大事ですね。"
+    ],
+    [
+      "K",
+      "冷たい雨のあとの寒さは、体にこたえます。無理せず、あたたかい飲み物でひと息つきましょう。"
+    ],
+    [
+      "N",
+      "きょうは、国会、AI、住宅ローン、そしてeスポーツまで、幅広くお届けしました。"
+    ],
+    [
+      "N",
+      "以上、今朝のラジオでした。詳しくは下の朝刊で、ご覧ください。"
+    ],
+    [
+      "K",
+      "寒い一日になりそうです。温かくして、いってらっしゃい。"
+    ]
   ]
- ]
 }
