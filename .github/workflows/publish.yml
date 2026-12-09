@@ -1,0 +1,99 @@
+# 原稿（archive/<日付>/day.json）が push されたら、
+# 音声とページを生成 → main にコミット → GitHub Pages に公開 → ntfy で通知する。
+# クラウドのClaudeの実行環境は外部通信が制限されているため、通信が必要な処理はここで行う。
+name: 朝刊を生成して公開
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["archive/*/day.json"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "作り直す日付（例: 2026-12-10）。空なら最新"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      PAGE_URL: https://satowakahiroi.github.io/morning-digest/
+    steps:
+      - name: main を取得
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 対象の日付を決める（claude/** ブランチの原稿は main に取り込む）
+        id: day
+        run: |
+          set -euo pipefail
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            DATE="${{ github.event.inputs.date }}"
+          else
+            git fetch -q origin "${{ github.sha }}"
+            DATE=$(git show --name-only --format= "${{ github.sha }}" | grep -oE 'archive/[0-9-]+/day\.json' | sort | tail -1 | cut -d/ -f2 || true)
+            [ -z "$DATE" ] && DATE=$(ls archive | sort | tail -1)
+            if [ "${{ github.ref_name }}" != "main" ]; then
+              git checkout "${{ github.sha }}" -- "archive/$DATE/day.json"
+            fi
+          fi
+          python3 -c "import json;json.load(open('archive/$DATE/day.json'))"
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "headline=$(python3 -c "import json;print(json.load(open('archive/$DATE/day.json'))['articles'][0]['headline'])")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 音声とページを生成
+        run: |
+          pip install -q -r tools/requirements.txt
+          python tools/build.py "archive/${{ steps.day.outputs.date }}/day.json"
+
+      - name: main にコミット
+        run: |
+          git config user.name "morning-digest-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "${{ steps.day.outputs.date }} 朝刊の音声とページを生成"
+          git push -q origin HEAD:main
+          if [ "${{ github.ref_name }}" != "main" ] && [ "${{ github.event_name }}" = "push" ]; then
+            git push -q origin --delete "${{ github.ref_name }}" || true
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: GitHub Pages に公開
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: 通知（6:30より前なら6:30に予約）
+        env:
+          HEADLINE: ${{ steps.day.outputs.headline }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python tools/notify.py "$NTFY_TOPIC" "$PAGE_URL" "$HEADLINE"
+
+      - name: 失敗したら通知
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 -c "import json,os;print(json.dumps({'topic':os.environ['NTFY_TOPIC'],'title':'⚠️ 朝刊の作成に失敗しました','message':'タップしてGitHub Actionsのログを確認','click':os.environ['RUN_URL']}))" \
+            | curl -s -H "Content-Type: application/json" -d @- https://ntfy.sh/
