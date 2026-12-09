@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "category": "一般",
+      "headline": "消費減税法案、会期末の成立が焦点に",
+      "summary": "飲食料品の消費税率を来年4月から2年間8パーセントから1パーセントに下げる法案は、6日に衆院を通過し参院へ。与党は12日の会期末までの成立を目指しますが、参院の採決は不透明との見出しも出ています。",
+      "subs": [
+        {
+          "title": "与党は参院の過半数に届かず",
+          "body": "与党は参院で過半数に届いておらず、国民民主党と公明党に賛同を求める見通しです。公明党の岡本代表は、支援金の財源や対象が不明確だと批判しています。"
+        },
+        {
+          "title": "俳優の北村総一朗さん死去、91歳",
+          "body": "NHKなどによると、「踊る大捜査線」シリーズなどで知られる俳優の北村総一朗さんが、91歳で亡くなりました。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "熊本日日新聞（共同通信配信）",
+          "url": "https://kumanichi.com/articles/2054957"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56Z0FwVVdkV0wzZnpjcE5hZjY0UXFRSVZmcXFHVU5rdld6RzJwdXgzWVl5bnhvM3BaTTNiWkdPSnM3bjd0TWtabFBpZElpNkUtUkUwS3d2OWUwLUl6TUVOLTNIUnN4UQ?oc=5"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Da0ViLURoM3VmeUg0eE81STRzYlVVYWtSM3ZlMGNGak1pQmRheG9hY2dWTjVPN3kxRjFkNGc4bDRDQkxkYUdCTkMyTmk4VkE3UFJtMFhlNUJ1ZVc3MEZv?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "AI・テック",
+      "headline": "MS社長、AIに停止装置と事故報告を要求",
+      "summary": "米マイクロソフトのブラッド・スミス社長が、BBCのインタビューでAIの規制不足を指摘しました。AIに停止装置を備えることや、事故の報告義務を求めています。",
+      "subs": [
+        {
+          "title": "「洗濯機より規制が少ない」",
+          "body": "スミス氏は、いまは洗濯機のほうがAIより多くの安全規則の対象になっていると述べたと報じられています。"
+        },
+        {
+          "title": "Chrome 159が公開、修正は273件",
+          "body": "ビジネス+ITによると、グーグルはChrome 159の安定版を公開しました。セキュリティ修正は273件で、うち6件が最も深刻な「重大」の評価です。"
+        },
+        {
+          "title": "AIの効果、実感は半数程度",
+          "body": "ロイターによると、欧州中央銀行の調査で、AIが仕事を改善したと実感するユーロ圏の労働者は半数程度でした。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ya1pUNG5nOTYwa0tJTEhoVDByUF9FY3pqVUdmLU5ncDFSN21uRVhMT19jUHl5Sk1CUHBTQTQ1Y0Y4RlByTnB6UnhoNzBWaXdDTk96cHlISWw3S2VVQWJydtIBZkFVX3lxTFBPV0I2Z0FGaW1WNk5JZWhybkdiUjJ3MDExajFpWEdCS040dW9sTWtnMGNoazdNd3o3RHVIOG1oWFFHWWt1UDZ2V0s5bjY1d0JfRmRJbUxIcHpkWXVJaHFsM0g1dGJjZw?oc=5"
+        },
+        {
+          "name": "ITPro",
+          "url": "https://www.itpro.com/uk/business/policy-and-legislation/right-now-your-washing-machine-is-subject-to-more-safety-rules-than-ai-microsofts-brad-smith-wants-more-ai-kill-switches"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IZzdGYVljZERiYzk2RHR6aFZmWjZhTTBCaU9DcXBnNk9JRWtGbHNtaG1Tdy1wZUVyZWtGR1FuSUg2RjcyQk56d1RDengzX0t6bHhF?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTndtcG1lN1BtbGhFZVpyUkRZMFpHczRXVVI1bExZb3pabVB1d3dkelY1YzJ6c2l1dGxKUUVXc3Z6VGNGT0piMnZGeFJJU18xMFFEdFBBdDNxZ2lqM3Z1b0lPQkJiV0ZMN2Q1SXVSb1A5bjBpZ1pfWFFRZ1RoeWo4MnpCX3FSdw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "不動産",
+      "headline": "米30年ローン金利は7.35パーセント",
+      "summary": "みんかぶによると、米国の30年固定の住宅ローン金利は7.35パーセントで、住宅ローン申請指数は0.8パーセント低下しました。",
+      "subs": [
+        {
+          "title": "阪急阪神不動産、豪州で物流施設",
+          "body": "LNEWSによると、阪急阪神不動産は豪州企業とブリスベン都市圏で、3棟の物流施設の開発に着手します。"
+        },
+        {
+          "title": "売却時の特例、知る人は7.2パーセント",
+          "body": "クロス・マーケティングの調査で、不動産売却時の3,000万円控除を知る人は7.2パーセントでした。実家の方針が未定の人は81.3パーセントです。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "みんかぶ",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QNk5WVnB4Y2xSNU9mRGtDYnBvVThiOHVVNUFRbHAzQTA2azhQTFRTeDZOa3I2blllOFdJbnpxX3FKaXAzeXdicg?oc=5"
+        },
+        {
+          "name": "物流ニュースのLNEWS",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvdll3ZGtEWHUyeUhQdnhSbW5jNW5MRklLa0JoZXNjZUpwc1pibEx5cGJ0QUVhWW5vajFvMXIxZjJLajFSYWhIWER6VHpnYmJFYlUzcQ?oc=5"
+        },
+        {
+          "name": "クロス・マーケティング",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUa1Z5dXFWcWI4Y0lqczljQ2tlbl9pSEVqY25XalZnRGVwcmNGd0dJdTdNZkhKN2lVTVRIM2hZTlNEVEJVdzlFUjl4RDdPNWlEWW5mdUxkWi15aUhSRzJPZXc0Z04?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "趣味・トレンド",
+      "headline": "オーバーウォッチ、新ヒーロー探偵ハドソン登場",
+      "summary": "人気チーム対戦ゲーム「オーバーウォッチ」で、日本時間の9日にシーズン6「影の行方」が始まりました。新ヒーローは、ロボットの探偵ハドソンで、ダメージ職です。",
+      "subs": [
+        {
+          "title": "ハドソンは55人目のヒーロー",
+          "body": "ハドソンは人型ロボット「オムニック」の探偵という設定で、当初はサポート職として企画されていたと伝えられています。"
+        },
+        {
+          "title": "NHKドラマ10『有罪、とAIは告げた』",
+          "body": "オリコンによると、芳根京子さんが裁判官を演じるNHKドラマ10『有罪、とAIは告げた』が、9日夜に放送されました。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ハッシュアウト",
+          "url": "https://hashout.jp/game/15418/"
+        },
+        {
+          "name": "Gamer",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RYkNIZUg1ZnI1Z1lZX19zbWVDMzlfRWMwdTdjdl9TOWxsQlBfem1sdXBDME40TlBUb1BxNDlHV3R4Skg5ZGFaUzFtbzN6UUo1Q05adQ?oc=5"
+        },
+        {
+          "name": "オリコン（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNUU3ZlQ1bHByMWVFN0xrZmIxY2JsaHM4di1MS0ItRFR5RGlMQzNWdFVuMlV1NVhQRmkyZExoQ056U1JFUE1Lajl2cEVsR0I0dV9vdE1fbzRTdFlBQTlQNloyb3dDVVAzdzdCTTM1bGlCVFlhY3Rnd1hDR0dDME0?oc=5"
+        }
+      ]
+    }
+  ],
+  "script": [
+    [
+      "N",
+      "おはようございます。ナナミです。12月10日、木曜日の朝刊ラジオです。"
+    ],
+    [
+      "K",
+      "ケイタです。今日も5分ほどで、朝のニュースをさっとお届けします。"
+    ],
+    [
+      "N",
+      "まずは一般のニュースから。飲食料品の消費税を、来年4月から2年間、8パーセントから1パーセントに下げる法案、覚えていますか。"
+    ],
+    [
+      "K",
+      "はい。6日に衆議院を通過して、いまは参議院の審議です。与党は12日の会期末までの成立を目指していますが、採決の見通しは不透明と伝えられています。"
+    ],
+    [
+      "N",
+      "与党は参議院で過半数に届いていないんですよね。"
+    ],
+    [
+      "K",
+      "そうなんです。国民民主党と公明党に賛同を求める見通しです。ただ、公明党の岡本代表は、支援金の財源や対象が不明確だと批判しています。"
+    ],
+    [
+      "N",
+      "ちなみに、この法案には、支援金という新しい仕組みも盛り込まれていますよね。"
+    ],
+    [
+      "K",
+      "はい。2年後に消費税率を戻すときの負担を軽くするための、就業者負担軽減支援金です。ただ、野党は財源や対象が分かりにくいと指摘しています。"
+    ],
+    [
+      "N",
+      "もう一つ、悲しいお知らせです。「踊る大捜査線」シリーズなどで知られる俳優の北村総一朗さんが、91歳で亡くなりました。"
+    ],
+    [
+      "K",
+      "あの味わい深い演技が、長く愛されてきましたよね。心からご冥福をお祈りします。"
+    ],
+    [
+      "N",
+      "続いて、AI、つまり人工知能のニュースです。アメリカのマイクロソフトのブラッド・スミス社長が、BBCのインタビューでAIの規制が足りないと話しました。"
+    ],
+    [
+      "K",
+      "いまは洗濯機のほうがAIより多くの安全規則の対象になっている、と述べたそうです。AIに停止装置を備えることや、事故の報告義務も求めています。"
+    ],
+    [
+      "N",
+      "洗濯機より緩いというのは、たしかにインパクトがありますね。"
+    ],
+    [
+      "K",
+      "もう一つ、ブラウザのグーグルクロームの新しい安定版、バージョン159が公開されました。セキュリティ修正は273件、そのうち6件が、いちばん深刻な重大の評価です。"
+    ],
+    [
+      "N",
+      "更新の通知が出たら、後回しにしないほうがよさそうですね。"
+    ],
+    [
+      "K",
+      "その通りです。ちなみに欧州中央銀行の調査では、AIで仕事が良くなったと実感するユーロ圏の労働者は、半数程度でした。"
+    ],
+    [
+      "N",
+      "次は不動産です。アメリカの30年固定の住宅ローン金利は、7.35パーセントでした。住宅ローンの申請指数は、0.8パーセント下がっています。"
+    ],
+    [
+      "K",
+      "日本とは水準がずいぶん違いますね。国内では、阪急阪神不動産が、豪州の企業とブリスベン都市圏で、3棟の物流施設の開発に着手すると報じられました。"
+    ],
+    [
+      "N",
+      "海外で物流施設なんですね。それから、クロス・マーケティングの調査では、不動産を売るときの3,000万円控除を知っている人は、7.2パーセントでした。"
+    ],
+    [
+      "K",
+      "知らないと損をするかもしれない制度なので、売却を考えているご家族は、一度確認してみてください。"
+    ],
+    [
+      "K",
+      "どれも読み上げるだけで気になる話題ばかりで、朝刊の画面をじっくり見たくなりますね。"
+    ],
+    [
+      "N",
+      "最後は趣味とトレンドです。人気ゲーム、オーバーウォッチで、日本時間の9日からシーズン6、影の行方が始まりました。"
+    ],
+    [
+      "K",
+      "新ヒーローは、ロボットの探偵、ハドソンです。55人目のヒーローで、ダメージ職として登場します。"
+    ],
+    [
+      "N",
+      "ハードボイルドな探偵、ちょっと気になりますね。ドラマ好きの方には、9日夜に放送された、芳根京子さんが裁判官を演じるNHKドラマ10、有罪、とAIは告げた、もあります。"
+    ],
+    [
+      "K",
+      "AIが判決に関わる物語ということで、今日のAIの話題とも重なりますね。"
+    ],
+    [
+      "N",
+      "今日のお知らせは以上です。詳しくは、下の朝刊でご覧ください。"
+    ],
+    [
+      "K",
+      "今日も一日、お気をつけて。ケイタとナナミがお送りしました。いってらっしゃい。"
+    ],
+    [
+      "N",
+      "いってらっしゃい。"
+    ]
+  ]
+}
