@@ -30,9 +30,7 @@ jobs:
       - name: 動画を集める
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: |
-          pip install -q "youtube-transcript-api>=1.0" || true
-          python tools/youtube.py
+        run: python tools/youtube.py
 
       - name: main にコミット
         run: |

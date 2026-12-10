@@ -2,7 +2,7 @@
 
 GitHub Actions で毎晩、原稿づくり（クラウドの Claude）より前に動かす。
 - YouTube Data API v3 で直近48時間の動画を検索し、再生回数の多い順に並べる（要 YOUTUBE_API_KEY）
-- 上位の動画は字幕も取得を試みる。取れなくても続ける（クラウドからは止められやすい）
+- 字幕は取らない（GitHub Actions からは YouTube に IpBlocked で止められるため。タイトルと概要欄で紹介する）
 失敗しても終了コードは 0 にし、理由を JSON に書く（朝刊自体は止めない）。
 """
 import datetime as dt
@@ -19,8 +19,6 @@ OUT_DIR = ROOT / "data" / "youtube"
 KEEP_DAYS = 3
 QUERY = "生成AI|ChatGPT|Claude|Gemini|AIエージェント|画像生成AI"
 TOP_N = 10            # 保存する動画の数
-TRANSCRIPT_N = 3      # 字幕を試す動画の数
-TRANSCRIPT_CHARS = 3000
 JST = dt.timezone(dt.timedelta(hours=9))
 API = "https://www.googleapis.com/youtube/v3/"
 
@@ -38,24 +36,6 @@ def seconds(iso: str) -> int:
         return 0
     d, h, mi, s = (int(x or 0) for x in m.groups())
     return ((d * 24 + h) * 60 + mi) * 60 + s
-
-
-def transcript(video_id: str) -> tuple[str | None, str | None]:
-    """字幕を取る。(本文, 失敗の理由) を返す"""
-    try:
-        from youtube_transcript_api import YouTubeTranscriptApi
-    except ImportError:
-        return None, "youtube-transcript-api が入っていません"
-    try:
-        api_ = YouTubeTranscriptApi()
-        if hasattr(api_, "fetch"):
-            parts = [s.text for s in api_.fetch(video_id, languages=["ja", "en"])]
-        else:  # 古い版
-            parts = [s["text"] for s in YouTubeTranscriptApi.get_transcript(video_id, languages=["ja", "en"])]
-    except Exception as ex:  # noqa: BLE001 ボット判定・字幕なしなど、理由は様々
-        return None, f"{type(ex).__name__}"
-    text = re.sub(r"\s+", " ", " ".join(parts)).strip()
-    return (text[:TRANSCRIPT_CHARS] or None), (None if text else "字幕が空でした")
 
 
 def collect() -> dict:
@@ -85,10 +65,7 @@ def collect() -> dict:
             "description": re.sub(r"\s+", " ", sn.get("description", ""))[:600],
         })
     videos.sort(key=lambda x: x["views"], reverse=True)
-    videos = videos[:TOP_N]
-    for v in videos[:TRANSCRIPT_N]:
-        v["transcript"], v["transcript_error"] = transcript(v["id"])
-    return {"ok": True, "videos": videos}
+    return {"ok": True, "videos": videos[:TOP_N]}
 
 
 def main() -> None:
@@ -106,8 +83,7 @@ def main() -> None:
     (OUT_DIR / f"{date}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     for old in sorted(OUT_DIR.glob("*.json"))[:-KEEP_DAYS]:
         old.unlink()
-    got = sum(1 for v in result["videos"] if v.get("transcript"))
-    print(f"{date}: ok={result['ok']} 動画{len(result['videos'])}本 字幕{got}本 {result.get('error', '')}")
+    print(f"{date}: ok={result['ok']} 動画{len(result['videos'])}本 {result.get('error', '')}")
 
 
 if __name__ == "__main__":
