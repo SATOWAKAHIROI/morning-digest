@@ -75,6 +75,9 @@ jobs:
             git push -q origin --delete "${{ github.ref_name }}" || true
           fi
 
+      - name: 公開しないものを除く（YouTubeの字幕などの材料）
+        run: rm -rf data
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

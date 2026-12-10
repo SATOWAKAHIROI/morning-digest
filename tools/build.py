@@ -69,6 +69,27 @@ def render(day: dict, audio_src: str, minutes: int, past: list) -> str:
             f'<h2>{e(a["headline"])}</h2><p>{e(a["summary"])}</p>{subs}'
             f'<p class="src">出典：{srcs}</p></section>'
         )
+    def meta(v):
+        """チャンネル・再生回数・要約のもと。形が崩れていても落ちない"""
+        parts = [e(str(v.get("channel") or ""))]
+        try:
+            parts.append(f'{int(v.get("views")):,}回視聴')
+        except (TypeError, ValueError):
+            pass
+        if v.get("basis"):
+            parts.append(e(str(v["basis"])) + "から要約")
+        return "・".join(x for x in parts if x)
+
+    # 原稿の形が崩れていても紙面は作る。リンクは YouTube のものだけにする
+    vids = [v for v in (day.get("videos") or [])
+            if isinstance(v, dict) and str(v.get("url", "")).startswith("https://www.youtube.com/") and v.get("title")]
+    if vids:
+        items = "".join(
+            f'<h3><a href="{e(v["url"])}">{e(str(v["title"]))}</a></h3>'
+            f'<p>{e(str(v.get("summary") or ""))}</p><p class="src">{meta(v)}</p>'
+            for v in vids)
+        sections.append(f'<section class="section"><span class="kicker">AI動画</span>'
+                        f'<h2>話題のAI動画</h2>{items}</section>')
     past_links = "".join(f'<a href="archive/{p}/">{p[5:].replace("-", "/")}</a>' for p in past)
     return TEMPLATE.format(
         title=f"モーニング・ダイジェスト {short}",
@@ -143,6 +164,7 @@ TEMPLATE = """<!DOCTYPE html>
   .kicker {{ display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
     font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }}
   h2 {{ font-size:22px; line-height:1.4; margin:8px 0 6px; }}
+  h3 a {{ color:inherit; }}
   h3 {{ font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }}
   p {{ margin:4px 0 8px; font-size:15.5px; }}
   .top h2 {{ font-size:26px; }}
