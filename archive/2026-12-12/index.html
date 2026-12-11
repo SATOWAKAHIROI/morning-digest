@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月12日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月12日（土）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>防衛費、5年で66兆3000億円と表明</h2><p>高市首相は2027年度からの5年間の防衛費を66兆3000億円程度とするよう指示した。現行の43兆円から約23兆円の増額で、関連経費を含む安保関連経費は90兆円程度となる。</p><h3>2031年度にGDP比約3％、財源に法人税増税を検討</h3><p>最終年度の2031年度は年20兆円程度、GDP比約3％となる見通し。財源の一部に法人税増税を検討すると報じられている。年末の安保3文書改定で正式に決まる予定。</p><h3>13〜14日は広く雨や雪、東京は真冬並みの寒さ</h3><p>南岸低気圧の影響で、九州や関東では警報級の大雨のおそれがある。14日の東京の最高気温は8度ほどで、今季いちばんの寒さとなる予想。</p><p class="src">出典：<a href="https://www.tokyo-np.co.jp/article/534402">東京新聞</a>、<a href="https://www.nikkei.com/article/DGXZQOUA1110Y0R11C26A2000000/">日本経済新聞</a>、<a href="https://tenki.jp/forecaster/t_yoshida/2026/12/11/41614.html">tenki.jp</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>オープンAI、中国本土に初の子会社</h2><p>米オープンAIが中国本土に初めて子会社を設立したと報じられた。同社は供給網の業務を支えるためと説明している。新型端末の製造に中国の供給網を活用するとみられる。</p><h3>AIが歌う曲、韓国の音楽番組で初の1位</h3><p>11月29日のSBS「人気歌謡」で、AI音楽プロジェクトMEOMURUの曲が1位に。作詞は人間、メロディーと歌声は生成AIが担当し、賛否が広がっている。</p><p class="src">出典：<a href="https://www.jiji.com/jc/article?k=2026121101417&amp;g=int&amp;m=rss">時事ドットコム</a>、<a href="https://news.yahoo.co.jp/expert/articles/c3329eef17313bf2229aabedbf23d95f266c0991">Yahoo!ニュース エキスパート</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>8月の住宅価格指数、前月比1.9％減</h2><p>国土交通省の不動産価格指数（8月分）で、住宅総合は前月比1.9％減の148.6となった。住宅地と戸建てが下がる一方、マンションは小幅に上昇した。数値は速報値。</p><h3>住宅地4.1％減、戸建て2.5％減、マンション0.2％増</h3><p>内訳は住宅地が118.2で前月比4.1％減、戸建住宅が122.6で2.5％減、マンション（区分所有）が232.2で0.2％増。商業用不動産は前期比0.4％増だった。</p><h3>三井住友信託銀、住宅ローンの5年ルール廃止へ</h3><p>変動型住宅ローンの5年ルールと125％ルールを、2027年6月から新規借入分で廃止する。大手行では初めて。金利の見直しも年2回から毎月になる。</p><p class="src">出典：<a href="https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html">国土交通省</a>、<a href="https://www.jiji.com/jc/article?k=2026120900914&amp;g=eco">時事ドットコム</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>子ザルのパンチくん死ぬ、全国に悲しみ</h2><p>千葉県の市川市動植物園は11日、ぬいぐるみを母親代わりにして世界的に注目されたニホンザルのパンチが死んだと発表した。今月9日ごろから食欲不振が続いていた。死因は調査中。</p><h3>来園者は史上最多の見込み、12日に献花台</h3><p>今年は来園者数が例年の倍に上り、年間で史上最多となる見込み。新語・流行語大賞のノミネート語30にも選ばれていた。園は12日に献花台を設ける。</p><p class="src">出典：<a href="https://www.oricon.co.jp/news/2499122/full/">ORICON NEWS</a>、<a href="https://www.oricon.co.jp/news/2499188/full/">ORICON NEWS（追悼）</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月12日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
