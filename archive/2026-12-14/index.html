@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月14日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月14日（月）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>ANA、不正アクセス試行で会員機能と貨物を停止</h2><p>ANAは不正アクセスの試みを確認したとして、会員向けサービスと国内貨物の受け付けを予防的に一時停止しました。旅客便の運航に支障はなく、個人情報の流出は確認されていないと報じられています。宅配便の遅れが出る恐れがあります。</p><h3>愛媛沖の小型機、機内に人影</h3><p>大分空港を離陸した訓練機が愛媛県沖で墜落した事故で、民間会社の水中カメラが海底の機内に人影らしきものを確認しました。3人の安否はまだ確認されておらず、海上保安庁は引き揚げを検討しています。</p><h3>高市首相、G20へ出発</h3><p>高市首相は13日午後、米国で14〜15日に開かれるG20首脳会議に出席するため出発しました。トランプ大統領との対話の機会を探っていると報じられています。</p><p class="src">出典：<a href="https://news.yahoo.co.jp/articles/28f6c85a4a08eef3527d53b693da4ac1b3143b4f">TBS NEWS DIG（Yahoo!ニュース）</a>、<a href="https://www.nippon.com/ja/articles/-/58851">nippon.com</a>、<a href="https://www.jiji.com/jc/article?k=2026121300447&amp;g=soc&amp;m=rss">時事ドットコム</a>、<a href="https://www.tokyo-np.co.jp/article/534668">東京新聞</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>Anthropic、次期モデルの学習を延期</h2><p>Anthropicは次期AIモデルの事前学習の開始を2027年1月へ、少なくとも6週間延期しました。モデルの重みの保護とアライメントの強化が理由で、事故があったためではなく予防的な判断だと説明しています。</p><h3>自己改善研究に14日の待機</h3><p>学習が終わった最先端モデルは、完了後14日間、将来モデルの能力向上を目的とする研究に使わない試験措置を導入します。安全やセキュリティの研究は対象外と報じられています。</p><h3>50万人調査を公開</h3><p>Anthropicは世界約50万人にAIが生活をどう変えたかを聞いた調査結果を公開しました。回答はClaudeユーザーの自発的な参加で、世界の人口を代表するものではないとされています。</p><p class="src">出典：<a href="https://www.itmedia.co.jp/news/article/2612/01/2000003577/">ITmedia NEWS</a>、<a href="https://news.mynavi.jp/techplus/article/20261201-5452026/">マイナビニュース</a>、<a href="https://gigazine.net/news/20261213-anthropic-thoughts-ai/">GIGAZINE</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>日銀、12月に1.5%程度へ利上げの公算</h2><p>朝日新聞は、日銀が17、18日の金融政策決定会合で政策金利を1.5%程度に引き上げる公算が大きいと報じました。実現すれば37年ぶりの年3回の利上げで、住宅ローンの変動金利への影響が注目されています。</p><h3>東京の空室率1.72%に低下</h3><p>三鬼商事の調査で、11月末の都心5区のオフィス空室率は1.72%でした。平均募集賃料は坪あたり2万4490円で、34か月連続の上昇です。</p><p class="src">出典：<a href="https://news.yahoo.co.jp/articles/b06c83a46ee358f2379e4252423eb257ae4aaa89">朝日新聞（Yahoo!ニュース）</a>、<a href="https://nfm.nikkeibp.co.jp/atcl/news/21/00001/09032/">日経不動産マーケット情報</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>流行語大賞「りくりゅう」認知率は58%</h2><p>今年の新語・流行語大賞の候補30語について、20〜59歳の男女400人に聞いた調査で、大賞「りくりゅう」を知る人は58%でした。30語を1つも知らない人は22%で、国民的な流行が成り立つのか問う内容です。</p><h3>キャンプ用品の値下げ、ブームの変化</h3><p>キャンプブームは終わったのかという論考が出ています。一部ブランドの値下げが目立つ一方、市場が消えたわけではなく、形が変わっているとの見方も伝えられています。</p><p class="src">出典：<a href="https://kai-you.net/article/97393">KAI-YOU</a>、<a href="https://news.yahoo.co.jp/expert/articles/7d8f976b1c76cffc1538a01c4e51c4c3828210ae">MAE CAMP（Yahoo!ニュース エキスパート）</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月14日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
