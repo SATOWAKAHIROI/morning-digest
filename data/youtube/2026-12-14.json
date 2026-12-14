@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-14",
+ "fetched_at": "2026-12-14T15:45+09:00",
+ "query": "生成AI|ChatGPT|Claude|Gemini|AIエージェント|画像生成AI",
+ "ok": true,
+ "videos": [
+  {
+   "id": "UQTy16C48D0",
+   "url": "https://www.youtube.com/watch?v=UQTy16C48D0",
+   "title": "Tim Sweeney Is Making Unreal Engine Full AI And There Is No Going Back",
+   "channel": "Stefan 3D AI",
+   "published": "2026-12-12T12:15:12Z",
+   "minutes": 20,
+   "views": 88177,
+   "likes": 1265,
+   "description": "Epic Games is changing the future of game development with AI. 🔹 Try new Higgsfield API & MCP for your agent: https://higgsfield.ai/?fpr=stefan84 In this video, I explore how the creators of Fortnite and Unreal Engine are going all in on AI game development. From AI-generated Fortnite skins to Unreal Engine 5.9 Preview, built primarily with AI agents, we look at how Epic Games is changing the way games are made. I also break down Tim Sweeney's vision for the future of gaming, Unreal Engine 6, and the role of tools like Claude Code and Codex. Is AI the future of game development, or are we losi"
+  },
+  {
+   "id": "CVN2fmDAbyU",
+   "url": "https://www.youtube.com/watch?v=CVN2fmDAbyU",
+   "title": "How I Actually Use AI as an Embedded Engineer | Codex + MATLAB and Simulink",
+   "channel": "Inside Embedded | Polezero",
+   "published": "2026-12-12T15:00:36Z",
+   "minutes": 12,
+   "views": 52519,
+   "likes": 856,
+   "description": "#MATLAB #Simulink #Codex #AIAgents #EmbeddedSystems How does a working embedded engineer actually use an AI agent? In this video I build a DC motor speed controller with Codex, connected to MATLAB and Simulink through the MATLAB MCP server and the Simulink Agentic Toolkit — from requirements review to the plant model, controller design, MIL and SIL verification, and a design review report. Give an agent one goal and ask for everything at once, and you do get a result. In my run, all five requirements passed. But one good result is not the same as a result you can trust as an engineer: the test"
+  },
+  {
+   "id": "SHluGAPAxrM",
+   "url": "https://www.youtube.com/watch?v=SHluGAPAxrM",
+   "title": "【組織AXは待ったなし】200社支援から見えてきた「組織AX」3つの型／人材派遣をゼロから作り直す　パーソルマーケティングが挑む組織AX／Algomaticが実現するAI駆動経営とは",
+   "channel": "PIVOT 公式チャンネル",
+   "published": "2026-12-13T07:00:09Z",
+   "minutes": 34,
+   "views": 44518,
+   "likes": 116,
+   "description": "【Sponsored by Algomatic】 注目すべき企業やプロジェクトのトップランナーを招き、キーワードをもとに掘り下げていく番組「& questions」。 今回は、「なぜAI駆動経営は組織から始めるのか 組織AXで会社がAI前提に生まれ変わる」をテーマに、Algomatic CEOの鴨居啓人さん、パーソルマーケティング プロダクト開発部 部長の小島正大さんに話を聞きました。 ▼「Algomatic」の詳細はこちら https://bit.ly/4goXS1G ▼ 目次 00:00 ダイジェスト 01:18 オープニング 04:33 組織AXで会社をAI前提に 13:36 AI前提の人材派遣事業 27:43 組織AXの未来 ▼出演者情報 鴨居啓人｜Algomatic CEO アクセンチュアに新卒入社。データサイエンス･AIコンサルティングに従事。幼少期を海外で過ごし、外から見た日本社会への問題意識から企業の変革を通じて社会を変えることを志す。現在は日本企業のAI導入と組織変革を推進。 小島正大｜パーソルマーケティング Neoプロダクト本部 部長 営業部門や企画部門の責任者･新規事業の責任者を歴任。プロダクト開発部門を立ち上げ、AI前提の事業モデルづくりを推進。 #AI #AX #組織AX #AI駆動経営 #AIエージェント #DX #組織変革 #人材派遣 #パーソル #a"
+  },
+  {
+   "id": "G2xwgrHDMfs",
+   "url": "https://www.youtube.com/watch?v=G2xwgrHDMfs",
+   "title": "【無料可】Nano Banana 3はここまでできる！新世代画像生成AIの驚きの活用事例7選",
+   "channel": "AIで創作効率化とマネタイズby嗚呼蛙",
+   "published": "2026-12-12T10:00:22Z",
+   "minutes": 15,
+   "views": 41731,
+   "likes": 398,
+   "description": "NanoBananaが最強画像生成に返り咲き！NanoBanana3が登場！ レイヤー分割や、3D的な情報、音声的なもの、360度画像など、普通の画像生成とは一味違う、画像生成AIの新時代を感じられるモデルになっておりますので、ぜひ最後までお付き合いください！ ★チャンネル登録お願いいたします！ https://www.youtube.com/channel/UCjEa-tDIQIJ-rLslyEGLZdA?sub_confirmation=1 よろしければメンバーシップもぜひ！ https://www.youtube.com/channel/UCjEa-tDIQIJ-rLslyEGLZdA/join ★動画内で紹介したページのリンク https://flow.google.com/ https://gemini.google.com https://notebook.google.com https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library/blob/main/README_ja.md ★動画内で紹介した動画 ★note https://note.com/aaafrog ★動画生成系をまとめた再生リストも作ってます https://www.youtube.com/watch?v=l7cSSc-7NV"
+  },
+  {
+   "id": "4foCy0rZyKE",
+   "url": "https://www.youtube.com/watch?v=4foCy0rZyKE",
+   "title": "元Googleの天才が明かす「ほとんどの人は2倍止まり」100倍を狙う人との決定的な差",
+   "channel": "切り札AI",
+   "published": "2026-12-12T11:00:16Z",
+   "minutes": 17,
+   "views": 40193,
+   "likes": 515,
+   "description": "AIを毎日使っているのに、仕事は思ったほど変わらない。足りないのはAIの実力ではなく、任せている仕事の大きさかもしれません。 公開から6日で閲覧数800万回近くに達したX投稿「Your Ambition is your Agent's Bottleneck（あなたの野心が、エージェントのボトルネックだ）」を、8つの視点に分けて分かりやすく解説します。書いたのは、AnthropicのClaude Codeチームで働くアディ・オスマニさんです。 ▼ 元の投稿（英語） ・アディ・オスマニ「Your Ambition is your Agent's Bottleneck」（X、2026年12月2日） https://x.com/addyosmani/status/2128026328871952420 ▼ 目次 0:00 はじめに 1:00 01 AIを使っても仕事が変わらない理由 3:15 02 「AIは小さな仕事向き」という錯覚 4:55 03 AIも自分の実力を控えめに言う 6:45 04 大きく任せればデタラメも増える 8:19 05 私は今、AIを何倍活かせているか 10:22 06 3か月の仕事、なぜ3日では無理なのか 12:21 07 新しい社長なら、まず何を変える？ 14:13 08 AIにできなかったことは書き残す 15:38 おわりに ▼ 参考 ・アディ・オスマニさんの"
+  },
+  {
+   "id": "qQBg6GBTWV0",
+   "url": "https://www.youtube.com/watch?v=qQBg6GBTWV0",
+   "title": "I Turned 1 Product Photo Into a Full Ad with Dreamina Canvas + an AI Agent",
+   "channel": "Nera Future",
+   "published": "2026-12-12T21:57:50Z",
+   "minutes": 8,
+   "views": 23605,
+   "likes": 1005,
+   "description": "🚀 **Try Dreamina & unlock exclusive Seedance 2.0 rewards!** 👉 https://dreamina.capcut.com/sv2/ZSGNXHFtD/ 🎁 **EXCLUSIVE OFFER FOR MY VIEWERS:** - Get a chance to claim up to 10 FREE Seedance 2.0 video generations. - Unlock 7 days of unlimited access to the Seedance 2.0 lineup for just $5. - No CapCut Pro subscription required. - Discover even more exclusive perks through my link! **Turn a single product photo into a professional AI commercial with Dreamina.** In this video, I'll show you how to use Dreamina Canvas, Seedance 2.0, MCP and CLI to build a complete AI video production workflow — fro"
+  },
+  {
+   "id": "OW_Oqz-c0uI",
+   "url": "https://www.youtube.com/watch?v=OW_Oqz-c0uI",
+   "title": "注目AIニュース13選～GoogleのGemini Agent登場、Nano Banana 3画像分解、GPT-6.3 Astra、Claude Duet",
+   "channel": "いけともch",
+   "published": "2026-12-13T06:00:33Z",
+   "minutes": 63,
+   "views": 21359,
+   "likes": 143,
+   "description": "今すぐMacを綺麗しましょう！https://clnmy.com/lKETOMO からCleanMyMacを7日間無料でお試しいただき、コード IKETOMO を使うと20%OFFになります！ スポンサード：MacPaw「CleanMyMac」 #PR ----------------- 今週の注目AIニュース13件。Google WorkspaceのGeminiエージェントとminis、Nano Banana 3の画像分解、Gemini Notebookのマンガ生成、Sheets canvasの日本語対応を紹介します。GPT-6.3 Astraの音声・動画理解、Claude Duetの日本展開、AIに15事業を任せたAndon Labsの実験も取り上げます。 ▼新刊：自分の強みを120％引き出すAI仕事術 リバースナレッジ https://link.amazon/B0beqJKgo ▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術 https://link.amazon/B0cUYGSIe ▼新刊（10月発売）Gemini Notebook 推し技100 https://link.amazon/B05XAyOaL ▼2時間で学ぶ「いけともハンズオン」 https://luma.com/user/usr-caLu98fa5GLuoT7 ▼12月26日（土）10:00"
+  },
+  {
+   "id": "45ngbnlTG_E",
+   "url": "https://www.youtube.com/watch?v=45ngbnlTG_E",
+   "title": "【ついに企業版で使える】Geminiエージェントで仕事が変わる！｜Antigravityなしで十分なのか、実際の画面で検証",
+   "channel": "ぐっさんの生成AI Lab",
+   "published": "2026-12-13T09:53:28Z",
+   "minutes": 29,
+   "views": 18203,
+   "likes": 178,
+   "description": "企業向けの「Gemini エージェント」に、告知スライド・告知動画・動画からの手順書・無音カットの4つの仕事を任せて、実際の画面で検証しました。 以前は Antigravity でやっていた仕事が、ブラウザだけでどこまでできるのかをお見せします。 こんな方におすすめ ・Gemini エージェントで何ができるのか、実際の画面で見たい ・Antigravity は便利そうだけど、パソコンに入れるのは不安 ・Google Workspace を使っていて、いつ使えるのか知りたい ▼ ご注意（2026年12月13日時点の情報です） ・動画の画面は「Gemini Team」の無料期間中のものです。Google Workspace の今の契約者には、数週間かけて順番に届く予定です ・Claude を使うには、有料プランで従量課金（クレジット）を有効にし、管理者が設定する必要があります。無料期間中は使えません ▼ 第2回 オンライン Google AIフェス（NI-WORK × Gラボ 共同主催・オンライン参加は無料） 12月15日（火）20:00〜22:00 https://peatix.com/event/5286350 ▼ Gemini Team（Google 公式） 料金とプラン https://gemini.google/business/ 30日間の無料期間の条件（英語） https"
+  },
+  {
+   "id": "j0SV0mH4hVU",
+   "url": "https://www.youtube.com/watch?v=j0SV0mH4hVU",
+   "title": "【FANZA】成人向けAI画像生成『スタジオβ』登場！日本一詳しく自腹解説｜AIニュース(2026年12月13日)",
+   "channel": "で、AIどうなった",
+   "published": "2026-12-13T09:00:36Z",
+   "minutes": 15,
+   "views": 14398,
+   "likes": 262,
+   "description": "FANZAが12月、画像生成AI「スタジオβ」を始めた。使ってみると、禁止ワード・自動モザイク・運営の常時チェックなど、何重にも制限のある作りで、無検閲を売りにした前の紳士の回の Venice.ai とは考え方が逆だった。 この回は成人向けの話題を扱います(生成された画像は、モザイクをかけた物だけを映します)。 で、AIどうなった? AI のニュースや情報を、ゆるく楽しく発信しています。事実(出典つき)と、考えや予想は分けて話します。 FANZA の画像生成サービス「スタジオβ」を、冥鳴ひまりと東北イタコが確かめます。最初は「サークル向けのツールかな」と思ったのに、使ってみると少し違った、という回です。 ■ この動画で話したこと ・何が始まった: 12月11日の報道(ITmedia AI+)。作った画像は審査を通ると公開できる。「かんたんモード」と「プロ向けモード」。DMM アカウントが必要で、生成は有料。モデルは外部の事業者が開発した物で、FANZA の配信作品は学習データに使わないとしている。提供はデジタル・リンク(利用規約による)。12月6日ごろから使えたという声もあるが、公式の開始日の発表は番組では見つけられなかった ・前からあった: 8月の発表と、8月24日からの申し込み制の先行体験。FANZA同人の AI 作品への扱いの流れ(「AI生成」の明記・表示の制限・月3本の報道"
+  },
+  {
+   "id": "IqxUXCm0Mb8",
+   "url": "https://www.youtube.com/watch?v=IqxUXCm0Mb8",
+   "title": "【追いついた！】Gemini 4でAntigravityがとうとう覚醒！｜PCを作業場にすればエージェントは別次元へ【Gemini/Google Workspace】",
+   "channel": "NI-WORK",
+   "published": "2026-12-13T21:15:48Z",
+   "minutes": 35,
+   "views": 12761,
+   "likes": 141,
+   "description": "「仕事に次の革新を」をテーマに、生成AIやGoogle Workspaceの仕事での活用を対談で紹介しています。 収録日：2026年11月22日 ――――― 書籍のご案内 ――――― NI-WORKの書籍が26年10/30〜全国書店やAmazonで販売されています。 https://amzn.asia/d/0d7IDWGX（Amazon） 『Googleエバンジェリスト直伝 仕事が変わる Geminiの最適解』 法人でのまとめ買いは以下からお問い合わせください。 株式会社芸術新聞社 hanbai@gei-shin.co.jp 03-5280-9081（販売課） ――――― 関連動画 ――――― 06:22 https://youtu.be/Sh5522OHwZs ――――― 目次 ――――― 00:00 ダイジェスト・ご挨拶 05:37 AIの使い方には3段階ある 06:52 エージェントの「作業場」があるタスク 09:47 エージェントをパソコン上で動かす 11:56 Antigravity(ローカルエージェント) は何が違う？ 17:27 ローカルエージェントならではの作業 22:30 ローカルなら動画編集までできる 26:38 ローカルエージェントがすごい本当の理由 29:57 Antigravity に今後期待したいこと 31:55 セキュリティは大丈夫？ 34:20"
+  }
+ ]
+}
