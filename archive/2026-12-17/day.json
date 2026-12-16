@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "category": "一般",
+      "headline": "交際費の経費上限、1.2万円に引き上げへ",
+      "summary": "政府・与党は2027年度の税制改正で、飲食費を全額経費にできる1人あたりの上限を、1万円から1万2000円に引き上げる方針です。当初は据え置く考えでしたが、日本維新の会の要望を受けて方針を転換したと日本経済新聞が報じています。",
+      "subs": [
+        {
+          "title": "自民党税調会長が理由を説明",
+          "body": "自民党の小野寺五典税制調査会長は、東京23区の外食費の物価指数が、ここ3年間で15パーセントの伸びになる見込みであることを踏まえたと説明したと報じられています。"
+        },
+        {
+          "title": "週末は今季最強寒波、関東も雪のおそれ",
+          "body": "TBSによると、週末は今季最強の寒波で、関東の平地でも雪が降るおそれがあり、東京都心は初雪の可能性があります。ウェザーニュースは、20日の日曜は南岸低気圧の進路次第で不確実性が大きいとしています。"
+        },
+        {
+          "title": "ゼレンスキー氏「戦争終結につながるなら辞任」",
+          "body": "ウクライナのゼレンスキー大統領が、戦争の終結につながるなら辞任する考えを示し、再選を目指さない意向だと、FNNが伝えています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA169070W6A211C2000000/"
+        },
+        {
+          "name": "TBS NEWS DIG（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rTkdiU2hUU2hzOG5ZUlBES0RQSmZWZWFJa2VIR0ZfdlhQb2pDNjhWWjJ6c2Y1ZndVRDlHbldXY2pob05tSjc1NEhYWXdCbl8yNkF3MExfTC15VzZYYVQ3TFh6WVNoa3ZuNkNBRmJ6VVh6N3pCekRYYzNzbUZ0UUk?oc=5"
+        },
+        {
+          "name": "ウェザーニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmNm5XaDZfRzV5eVZscU51Yk40M3VvdFY1TlV5blU5bGR1Y2F1SkpkZWl6NE1rV2lMa2hEZ0UwWlVGeklxZVBFdGJCMzhSMWN3b3U1Qg?oc=5"
+        },
+        {
+          "name": "FNNプライムオンライン（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZnQ3SjU3Q0VLUUpBdHJ4UHlUOU5BNGQyRzlGOEtCMFVRSHJuS0ZpN2NkVFNTSFRZUk54NVM1bi05Z2daYVBSX2g5di0yU2xDUzY3ZVkxTnM4XzZUbTVZLWRLQXFfeFRzVDVBcTdfdWFZZjlFWHFvLUZQdUhySVE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "AI・テック",
+      "headline": "米4州がAI大手を提訴、公開停止を要求",
+      "summary": "米ロードアイランド州など4州の司法長官が16日、オープンAIやグーグル、メタなどを連邦地裁に提訴しました。高リスクなAIモデルの開発・公開を、独立した監視者が合理的に安全と確認するまで停止するよう求めています。",
+      "subs": [
+        {
+          "title": "求めるのは賠償ではなく差し止め",
+          "body": "報道によると、求めているのは金銭賠償ではなく差止命令です。対象は大規模な被害を引き起こし得る高リスクなAIで、一般的な商用AIの制限は求めないとしています。"
+        },
+        {
+          "title": "オープンAI、融資枠の拡大を目指す",
+          "body": "ロイターは関係筋の話として、オープンAIが融資枠の拡大を目指しており、一部の銀行は難色を示していると伝えています。"
+        },
+        {
+          "title": "EU、AIによる解雇を禁止する法案を提案",
+          "body": "EUがAIによる解雇を禁止する法案を提案したと、Yahoo!ニュースが伝えています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "東京新聞",
+          "url": "https://www.tokyo-np.co.jp/article/535369"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189348"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXFfSTdzYUpEN1laTnFpc2xTSUtRam5ieWROeDUyTlhJTk1Ha3BvbHdfQzV2WTVYc0pVd0o1Y21NRURWdlVUTzRzYnVuTVhTcDFjS3pTTDYtOHUzQVdRd0VOTWlidkMySDVfR2ZoNjBOb0RFN1dPamVZalNOaXUxblNIVTREUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "不動産",
+      "headline": "フラット35、返済31年以上が73.9％",
+      "summary": "住宅金融支援機構のフラット35利用者調査で、住宅ローンの返済期間に31年以上を選んだ人は73.9パーセントでした。中央値は35年、平均は32.6年と、長期で借りる人が多数を占めています。",
+      "subs": [
+        {
+          "title": "月々の返済額の中央値は11万6100円",
+          "body": "同じ調査で、月々の返済額の中央値は11万6100円で、20万円以上の人は9.8パーセントでした。"
+        },
+        {
+          "title": "米国の30年固定は7.32％",
+          "body": "米国の30年固定の住宅ローン金利は7.32パーセントで、住宅ローン申請指数は0.9パーセント低下したと報じられています。"
+        },
+        {
+          "title": "三井不動産と東北大、都内に半導体開発拠点",
+          "body": "三井不動産と東北大学が、都内に半導体の開発拠点を開設すると、日本経済新聞などが報じています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "LIMO（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52aU5UNmh2bWtBeWctSDJYRldRUkhJRFFxSVp6cUdoN25reWVIV1NtN09wTDRQbUpWM0hwaE50LU1HWnNYaFdka3JPSk1fWHBWcW1vWE56dEdpMVY3YWtCaENxZjloaTkzNHBSejNvTC12blNaYjZzMzg?oc=5"
+        },
+        {
+          "name": "LIMO（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wR3Rxb3hrTkszY1ZtYlI2ckdGOFFEVmQwMWVJUUhCamdEZGdaX2tjUDlZaTRyMkhSNkIyWUxSVjNSVjl1WTdXWXV6ZU5neEhhSThlR1hQU2tuekx4MXpTMjRDcVFpSkdoa2lnT1NtQ04yZjRnVWxtbEh2Sm9ZNzg?oc=5"
+        },
+        {
+          "name": "みんかぶ",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ic2EtSUVWX2RtamNreWJpSm94a1BnYVNlcU05clJobmh0ekFId0hzaXFEYmtzb2VacDFuWFhXTmQ4Y2lRY3QtbA?oc=5"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFxYldqVGF2UTZuNlNvTk1na0x5WGd3TzNNSUdOY0p3VXQxUDBJVWpjVU1kTzhYMWVndEJZLWFaSEpRekVLZ3J5UUVpelFRY1RNVVVVc1pQNTRwMEdTLVJvazJvTVkzWlNGdQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "趣味・トレンド",
+      "headline": "塩パン、韓国スタイルで再ブーム",
+      "summary": "日本発祥の塩パンが韓国で人気になり、逆輸入の形で再び注目を集めています。バターを主役にした韓国スタイルが話題だと、TBSの番組などが伝えています。",
+      "subs": [
+        {
+          "title": "趣味で焼いたシュトーレンが687万回表示",
+          "body": "趣味でシュトーレンを作る男性が、焼き上げた2本を投稿したところ、687万回表示の反響があったとLIMOが報じています。"
+        },
+        {
+          "title": "企業対抗ピックルボール大会に延べ3000人",
+          "body": "流行語大賞にもノミネートされたピックルボールの企業対抗大会に、延べ3000人が参加したと、ウォーカープラスが伝えています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/e8de04e1a86d458aa8e58bf87ac24af9142880cd"
+        },
+        {
+          "name": "LIMO（Yahoo!ニュース）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VFFuRjdyVU44UC1QdUswRzduTkRGeHZDYVVGaUNRVDFqajczWVV6UmpfY2Y2enBxLUVfUkR2dmlsY2FBTVpEaVhxWlZSd1B6aEpLRnZtYTJxcWw3amZYNFVPMUN6WHRjQi01OGxpeVJLSDJiMVBZVFl5NDBMOHM?oc=5"
+        },
+        {
+          "name": "ウォーカープラス",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SazRQNk83UnBVNHAxQTVCd01jUl9BSlJ5QmthZDc2c0NwS1lUNWptYjVLazNuMDdCVXlBSWpna2VQS1BxYVNFZWl5cmN4d1lFMHJmS3ZR?oc=5"
+        }
+      ]
+    }
+  ],
+  "script": [
+    [
+      "N",
+      "おはようございます。ナナミです。12月17日、木曜日の朝刊ラジオです。"
+    ],
+    [
+      "K",
+      "ケイタです。寒い朝ですね。今日もさくっと五分でいきましょう。"
+    ],
+    [
+      "N",
+      "まず一般から。政府と与党が、交際費の経費上限を、一人あたり一万円から一万二千円に引き上げる方針です。"
+    ],
+    [
+      "K",
+      "当初は据え置きの考えでしたが、日本維新の会の要望を受けて転換したそうです。自民党の税調会長は、東京二十三区の外食費がこの三年で約十五パーセント伸びる見込みだと説明したと報じられています。"
+    ],
+    [
+      "N",
+      "天気も気になります。週末は今季最強の寒波で、関東の平地でも雪のおそれがあり、都心は初雪の可能性があります。"
+    ],
+    [
+      "K",
+      "ただ、二十日の日曜は低気圧の進路次第で、不確実性が大きいそうです。最新の予報をこまめに見てください。"
+    ],
+    [
+      "N",
+      "ゼレンスキー大統領については、戦争の終結につながるなら辞任する考えを示し、再選は目指さない意向だと、FNNが伝えています。"
+    ],
+    [
+      "K",
+      "停戦をめぐる動きとあわせて、今後の発言に注目が集まりそうです。"
+    ],
+    [
+      "N",
+      "続いてAI・テックです。アメリカの四つの州の司法長官が、オープンAIやグーグル、メタなどのAI大手を提訴しました。"
+    ],
+    [
+      "K",
+      "求めているのはお金の賠償ではなく、差し止めです。リスクの高いAIの開発や公開を、独立した監視者が合理的に安全と確認するまで止めるよう求めています。一般的な商用AIの制限は求めないとしています。"
+    ],
+    [
+      "N",
+      "オープンAIについては、融資枠の拡大を目指していて、一部の銀行が難色を示していると、ロイターが関係筋の話として伝えています。"
+    ],
+    [
+      "N",
+      "安全をどこまで求めるのか、AIをめぐる議論はこれから本格化しそうですね。"
+    ],
+    [
+      "K",
+      "EUからは、AIによる解雇を禁止する法案が提案されたというニュースもありました。"
+    ],
+    [
+      "N",
+      "ちなみにケイタさん、交際費が増えたら、飲み会の回数も増えますか。"
+    ],
+    [
+      "K",
+      "いえいえ、あくまで会社の経費の話です。自分のお財布の話ではありません。残念ながら。"
+    ],
+    [
+      "N",
+      "次は不動産です。住宅金融支援機構のフラット三十五の利用者調査で、返済期間に三十一年以上を選んだ人は七十三.九パーセントでした。"
+    ],
+    [
+      "K",
+      "中央値は三十五年、平均は三十二.六年。月々の返済額の中央値は十一万六千百円で、二十万円以上の人は九.八パーセントです。長く借りる人が多数派なんですね。"
+    ],
+    [
+      "N",
+      "アメリカの三十年固定の住宅ローン金利は七.三二パーセントで、申請指数は〇.九パーセント低下したと報じられています。"
+    ],
+    [
+      "N",
+      "月十一万円台の返済が中央値というのは、家計にとって大きな割合ですよね。"
+    ],
+    [
+      "K",
+      "だからこそ、返済期間や金利の見極めが大事になります。国内では、三井不動産と東北大学が、都内に半導体の開発拠点を開設するという話もありました。"
+    ],
+    [
+      "N",
+      "借りる期間が長いほど、月々の負担は軽くなりますが、返済の総額には注意したいところです。"
+    ],
+    [
+      "K",
+      "おっしゃる通り。金利の動きも、あわせてチェックしておきたいですね。"
+    ],
+    [
+      "N",
+      "最後は趣味・トレンドです。日本発祥の塩パンが韓国で人気になり、逆輸入で再び注目されています。バターが主役の韓国スタイルだそうです。"
+    ],
+    [
+      "K",
+      "ごはん系の話題をもうひとつ。趣味でシュトーレンを作る男性が、焼き上げた二本を投稿したら、六百八十七万回表示されたそうです。"
+    ],
+    [
+      "N",
+      "寒い季節ですが、家の中で楽しむ趣味にも、体を動かす趣味にも、注目が集まっているようです。"
+    ],
+    [
+      "N",
+      "ピックルボールの企業対抗大会には、延べ三千人が参加したと伝えられています。"
+    ],
+    [
+      "K",
+      "流行語大賞にもノミネートされた競技ですからね。年末の話題になりそうです。"
+    ],
+    [
+      "N",
+      "以上、朝刊ラジオでした。ニュースの出典や詳しい内容は、下の朝刊でご覧ください。"
+    ],
+    [
+      "K",
+      "今日も寒さに気をつけて。いってらっしゃい。"
+    ],
+    [
+      "N",
+      "いってらっしゃい。"
+    ]
+  ]
+}
