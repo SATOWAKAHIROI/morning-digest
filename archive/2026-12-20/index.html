@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月20日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月20日（日）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約5分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>関東甲信で大雪のおそれ 月曜朝に影響</h2><p>南岸低気圧の影響で、20日夜から21日午前にかけて関東甲信で大雪となるおそれがあります。東京23区でも積雪が見込まれ、21日朝の通勤・通学に影響が出る可能性があります。</p><h3>特急あずさ・かいじが計18本運休</h3><p>JR東日本は特急「あずさ」11本と「かいじ」7本の計18本を運休すると発表。24時間の予想降雪量は、多い所で東京23区5センチ、多摩西部20センチとされています。</p><h3>国連安保理、暫定の事務総長を選ぶ方針</h3><p>安保理は18日、グテーレス事務総長の後任を年内に選ぶのを断念し、来年1月1日から約2か月の任期をめどに暫定的な事務総長を選ぶ方針を決めました。21日に再び会合を開く予定と報じられています。</p><p class="src">出典：<a href="https://www.watch.impress.co.jp/docs/news/2166208.html">Impress Watch</a>、<a href="https://news.web.nhk/newsweb/na/nd-20261219de94179">NHKニュース</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>Google、話しながら聞く音声AIを発表</h2><p>Googleは16日（米国時間）、映像と音声を同時に処理する初の全二重モデル「Gemini Live Duplex 1」を発表しました。相づちで話を止めず、人間のように話しながら聞くことができるとされています。</p><h3>開発者向けに提供、主に英語向け</h3><p>Google AI Studioと開発者向けのLive Interactions APIで利用できます。Geminiアプリに導入されるのは同時発表の「Gemini Live 1」のほうです。Duplex 1は主に英語向けに最適化されています。</p><h3>AWS、中国Z.aiの「GLM 5.4」をBedrockで提供</h3><p>報道によると、AWSはZ.aiのAIモデル「GLM 5.4」を生成AIサービスのBedrockで提供します。画像・動画に対応し、Z.aiはデータを閲覧できない仕組みだと伝えられています。</p><p class="src">出典：<a href="https://www.itmedia.co.jp/news/article/2612/17/2000004104/">ITmedia NEWS</a>、<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWdTVNWlVVckRKUmw4WU5yQ0Z4WUpCV1lqV0hhb1A2OWV3Zlpyd2hzT3VHSjZ3WU1hWnBxZGsteUJac29GSTN4YUIxaGlCekFrZG44?oc=5">ビジネス+IT（Googleニュース経由）</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>日銀が1.5%へ利上げ 変動金利に上昇圧力</h2><p>日銀は18日の金融政策決定会合で、政策金利を1.5％程度に引き上げました。変動型の住宅ローンを利用する人には負担増となり、購入者からは「想定外」との声も出ています。</p><h3>返済額の目安は月6250円増</h3><p>報道では、残高3000万円で借入金利が0.25ポイント上がると、1か月の利息は6250円増える計算です。大手行の多くは変動金利の基準を、利上げ幅と同じ0.25％分引き上げる方針とされています。</p><h3>東京23区の新築マンション、平均1億4385万円</h3><p>不動産経済研究所によると、11月に発売された東京23区の新築分譲は630戸で、平均価格は1億4385万円。2か月ぶりに上昇しましたが、契約率は約3割にとどまりました。</p><p class="src">出典：<a href="https://news.ksb.co.jp/ann/article/17147206">ANNニュース（KSB）</a>、<a href="https://news.ksb.co.jp/ann/article/17140996">ANNニュース（KSB）</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>麻辣湯ブームが広島にも広がる</h2><p>しびれる辛さの麻辣湯（マーラータン）が広島でもブームになっています。中国新聞によると、広島市内では2025年ごろから専門店が増え、今では20店近くあるとされています。</p><h3>好きな具材を選べる楽しさ</h3><p>人気の理由として、春雨や野菜を選べるヘルシーなイメージや、具材を選んで食べる途中で味を変えられる点、SNSで広まりやすい見た目などが挙げられています。</p><h3>ネット流行語100の大賞は「超かぐや姫！」</h3><p>「ネット流行語100」の2026年の年間大賞は、アニメ映画『超かぐや姫！』に決まりました。2位は「ｽﾋﾟｷ」、3位は「ドパガキ」でした。</p><p class="src">出典：<a href="https://www.chugoku-np.co.jp/articles/-/941598">中国新聞デジタル</a>、<a href="https://www.famitsu.com/article/202612/97438">ファミ通.com</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月20日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
