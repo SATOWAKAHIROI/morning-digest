@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-21",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "高市内閣の支持率、各社調査で低下",
+   "summary": "日本経済新聞の世論調査で高市内閣の支持率は2ポイント低下の58%、読売新聞の調査では56%と最低でした。消費税減税への評価も割れています。",
+   "subs": [
+    {
+     "title": "消費税減税への評価",
+     "body": "日経の調査では消費税減税を「効果ない」とした人が64%。読売の調査では、食料品の消費税減税を「評価せず」とした人が50%でした。"
+    },
+    {
+     "title": "関東の雪はピーク越え",
+     "body": "ウェザーニュースによると、関東の雪はピークを越え、東京都心は積雪なし。ただ朝は路面の凍結に注意が必要としています。"
+    },
+    {
+     "title": "佐賀県知事選の投票率",
+     "body": "佐賀県知事選の投票率は16時現在で44.45%と、前回を16ポイントあまり上回りました。FNNは有権者の関心の高さを反映か、と伝えています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFVODhkUGxLQkR3THFMT01ZVjVzZE9DSXplMGF2T2p5a3N3eTVJVldfZ014RTN6eGhSVnB2cnRJbF9FYl9XZVVOaXBSbnJjeU1nZDZ0WlJELWk5QTlJSXgwc0pVbEpsZXpwMQ?oc=5"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VQzdnYW8wRl84VFN0MHBQVmJwOU5zMVJKd09EVFc3MnlVRjdtNlQyYlVQUlZyLUU2T0thOWtIMlNJREl1UWhGdEVkZ0FRYWlXMzBRTWcyYnNrRkJhMmgtVzBEbHZQVHpvSmVXRlY1MW9nZXJRZUE?oc=5"
+    },
+    {
+     "name": "ウェザーニュース",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WV0cwRjdXY194UDhjWDgwazJna3JhR3IxR3M2bjYxRGlJUHJueXozVjl1MnBsdkxWckVVSHNmdlV6em15VXlLdmVMeVR0dHFsQ0ltNw?oc=5"
+    },
+    {
+     "name": "FNNプライムオンライン",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYcDg2UFp2YTN3ZkdKRlVpVHRPaTZzT3RjS3dwN2NFR3BfQ0Z0ZTZXQXREMUhMa3dJMDd1NVFFYlVrWkRyb0p0MUUxTHV1dw?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "中国主導の世界AI協力機構が始動",
+   "summary": "中国主導の「世界AI協力機構」が正式に運用を開始しました。王毅外相はAIの安全を確保するためのルール作りを呼びかけたと報じられています。",
+   "subs": [
+    {
+     "title": "米国と主導権争いか",
+     "body": "日本経済新聞は、中国が「AIの分断に反対」と掲げる新組織が始動し、米国と国際秩序の主導権を争う構図だと伝えています。"
+    },
+    {
+     "title": "Anthropicが研究成果を公開",
+     "body": "AnthropicはAIが生物学データから見つけた発見の候補数百件を公開し、最大1億ドルの助成を行うと報じられています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QmlRc0x1ZXJVS3lBQm9rS241YlZ3alYzTC01ZF9iV2g4RFNWZFk1ZGpGTUV1RzFnVHVnRlRSTXZFQWtBWWxfRjkwM0pVcUt5?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5"
+    },
+    {
+     "name": "Yahoo!ニュース（ビジネス＋IT）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUUhzLWQzU3NSaU0zNXJibDZUSmc3aDFwUDhDOU13dGZmVmdqNktkMjM1STEwaE9mdWZWMzlDblVTVWs0Q1Y4Ujcyc19jdkFrNU9nMWZ6alhHTElQYnQ3N2tRWG82QzdURWFaa2NnQnliczZrcGRPa2xKbzlhZmc?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "住宅ローン「5年・125%」ルールに注目",
+   "summary": "日銀の利上げを受け、変動金利の住宅ローンで返済額の急増を抑える「5年ルール」「125%ルール」の廃止の動きが広がるかが注目されています。",
+   "subs": [
+    {
+     "title": "ローン余力は2割減",
+     "body": "日本経済新聞は、住宅ローンについて日本の余力は2割減ったと報じ、世界で異変が起きている「炭鉱のカナリア」だと伝えています。"
+    },
+    {
+     "title": "野村不動産HDが株主優待",
+     "body": "野村不動産ホールディングスが初の株主優待を新設しました。ホテル・飲食券1万500円分と報じられています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "産経ニュース",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTHRiM0RLdFFoUWxtMkxWNTlpZmVlMWxhNVJlY1laeVNQTlI1VFZjZ2Y5WkhUVG81NjEycVl0WDVubExBeHE1NEI3dmxsZ2U2ckt6SWFLTXQta3cxZms1ZzRSOVgybE83TGFUeTNPUTVPRXlTTVE?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNTkzSXZXclFfMHlBNXZsR01vTG03V1M1LUxSVE5nbUg5Z1BETVRjbGZNWmNoaEhsZXRNZ1phUm1XdndSaVdyVWdfOTEtMEdkakJjalhCd2V3OWItZDFfSWRqZXQxRllpLVdsaA?oc=5"
+    },
+    {
+     "name": "財経新聞",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ETzY0UnRWaVVSUTY2aThmS2JlaG1IY2RjMHcxSnVBaWJfRzJVbUZ0Zk1xOThYUWQ3MDN4T2ZPTE9HbHZrRkdLa25ZQnJ5VFQ5R3BWSXU3bURwOHNYX2lvZFA4b9IBaEFVX3lxTE5ieWhmcXM0bjlvUjZLMGVLbkZMc1k2V3BDM202Z2lialZnN09Kc1dfNWc2OF9nRDdxaFg3SVdBNWlUVWxFOU15SDh4dzhyYmZuYmVLWWlERzhLVUlib1dOYkRUQnpjZS1D?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "ダービースタリオン35周年",
+   "summary": "競走馬育成ゲームの草分け「ダービースタリオン」が35周年を迎え、ファミ通が振り返っています。最強馬の育成に夢中になった人も多い作品です。",
+   "subs": [
+    {
+     "title": "冬の流行はヘンリーネック",
+     "body": "ファッション誌TRILLは、2026年冬の流行として、今押さえるべきヘンリーネックの服を紹介しています。"
+    },
+    {
+     "title": "2027年ヒット予測",
+     "body": "日経クロストレンドが「2027年ヒット予測ベスト30」を公開しました。来年の流行を先取りしたい人の参考になりそうです。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ファミ通",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLX3pMQ3FCR0dyVmNDbVJkNFpLeGE2MkoydE9nd1RFcHJZN1B5VGpEdXZJaDVlUXBlT1pZMkxYZVAzcElSMVcxTDU5RjlScDdXT050dUVLNA?oc=5"
+    },
+    {
+     "name": "TRILL",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2WEZfMnQ0NWI3eklSUXdSb25wVnFUM3NXVFE0VkJoamdTNkZEZ0M5Z1otcnhfbWwtOGhmWnZ1WFc5U1RROFZrYXh1WlhScVU?oc=5"
+    },
+    {
+     "name": "日経クロストレンド",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNbmFXZXFVOG1mYXN3NkI0WEZ3WS12ZFpHUjgySUNrcUxPdWNFb1Y0bEkwVWNPdUFGSHdMSlcxcno1blRpMzZ6UXYwRXRsakhjaGhwc29oaGVPaEZNdlE?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "おはようございます、ナナミです。十二月二十一日、月曜日の朝刊ダイジェストをお届けします。"
+  ],
+  [
+   "K",
+   "ケイタです。今日は寒さが厳しいので、温かくしてお聞きください。まずは一般ニュースから。"
+  ],
+  [
+   "N",
+   "日本経済新聞の世論調査で、高市内閣の支持率は二ポイント下がって五十八パーセントでした。"
+  ],
+  [
+   "K",
+   "読売新聞の調査では五十六パーセントで、こちらは最低の数字だそうです。"
+  ],
+  [
+   "N",
+   "消費税の減税については、日経の調査で、効果ないと答えた人が六十四パーセントにのぼりました。"
+  ],
+  [
+   "K",
+   "読売の調査でも、食料品の消費税減税を評価しないという人が五十パーセントでした。厳しい見方が目立ちますね。"
+  ],
+  [
+   "N",
+   "天気では、関東の雪はピークを越え、東京都心は積雪なしとのことです。ただ、朝は路面の凍結に注意が必要です。"
+  ],
+  [
+   "K",
+   "足元に気をつけて出かけましょう。それと、佐賀県知事選は、十六時時点の投票率が四十四点四五パーセント。前回を十六ポイントあまり上回りました。"
+  ],
+  [
+   "N",
+   "佐賀の投票率が上がった背景には、有権者の関心の高さがあるのではないか、とFNNは伝えています。"
+  ],
+  [
+   "K",
+   "選挙への関心が高まるのは、いいことですね。さて、ここからはテクノロジーの話題です。"
+  ],
+  [
+   "N",
+   "続いてAI・テックです。中国主導の世界AI協力機構が、正式に運用を始めました。"
+  ],
+  [
+   "K",
+   "報道によると、王毅外相がAIの安全を確保するルール作りを呼びかけたそうです。日経は、米国と国際秩序の主導権を争う構図だと伝えています。"
+  ],
+  [
+   "N",
+   "もうひとつ。AIを開発するアンソロピックが、AIが生物学のデータから見つけた発見の候補を数百件公開しました。"
+  ],
+  [
+   "K",
+   "最大一億ドルの助成も行うと報じられています。AIが科学研究に使われる流れは、さらに進みそうですね。"
+  ],
+  [
+   "N",
+   "AIをめぐっては、国どうしの競争も、研究の現場での活用も、同時に進んでいるということですね。"
+  ],
+  [
+   "K",
+   "そうなんです。ルール作りと技術の進歩、両方から目が離せません。"
+  ],
+  [
+   "N",
+   "次は不動産。日銀の利上げを受けて、住宅ローンの五年ルール、百二十五パーセントルールをなくす動きが広がるかが注目されています。"
+  ],
+  [
+   "K",
+   "変動金利でも、返済額が急に増えないようにする仕組みのことですね。金利が上がる局面で、見直しの議論が出ているわけです。"
+  ],
+  [
+   "N",
+   "日本経済新聞は、住宅ローンについて、日本の余力は二割減ったと伝えています。"
+  ],
+  [
+   "K",
+   "家計の負担には、しっかり目を配りたいところです。ちなみに野村不動産ホールディングスは、初の株主優待を新設しました。ホテル・飲食券で、一万五百円分と報じられています。"
+  ],
+  [
+   "N",
+   "住宅を買う予定の人も、すでにローンを組んでいる人も、今後の金利の動きは気になりますよね。"
+  ],
+  [
+   "K",
+   "返済額の見通しを、一度確認しておくと安心です。"
+  ],
+  [
+   "N",
+   "最後は趣味・トレンドです。競走馬育成ゲームの草分け、ダービースタリオンが三十五周年を迎えました。"
+  ],
+  [
+   "K",
+   "最強馬の育成に夢中になった方、多いんじゃないでしょうか。ファミ通が振り返っています。"
+  ],
+  [
+   "N",
+   "ファッションでは、今年の冬はヘンリーネックの服が流行だと、TRILLが紹介しています。"
+  ],
+  [
+   "K",
+   "首元がすっきりして、重ね着にも合いそうですね。それから日経クロストレンドが、二〇二七年ヒット予測のベスト三十を公開しました。来年の流行が気になる方は要チェックです。"
+  ],
+  [
+   "N",
+   "年末に向けて、ゲームでもファッションでも、新しい楽しみが見つかりそうです。"
+  ],
+  [
+   "K",
+   "来年の流行を先取りして、会話のネタにするのもいいですね。"
+  ],
+  [
+   "N",
+   "以上、今朝のダイジェストでした。詳しくは下の朝刊で、ぜひご覧ください。"
+  ],
+  [
+   "K",
+   "今週も寒い日が続きそうです。それでは、いってらっしゃい。"
+  ]
+ ]
+}
