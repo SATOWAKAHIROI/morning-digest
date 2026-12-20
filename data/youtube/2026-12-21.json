@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-21",
+ "fetched_at": "2026-12-21T05:17+09:00",
+ "query": "生成AI|ChatGPT|Claude|Gemini|AIエージェント|画像生成AI",
+ "ok": true,
+ "videos": [
+  {
+   "id": "8HVwFgct87M",
+   "url": "https://www.youtube.com/watch?v=8HVwFgct87M",
+   "title": "The 5 Google Antigravity Features That Put You Ahead of 99% of AI Users",
+   "channel": "Ali H. Salem",
+   "published": "2026-12-19T14:45:42Z",
+   "minutes": 14,
+   "views": 88009,
+   "likes": 1764,
+   "description": "Google Antigravity is far more than an AI coding tool. With the latest Gemini models, you can use it to coordinate multiple AI agents, automate research, create professional presentations, and build autonomous workflows without writing a single line of code. After spending hundreds of hours using Antigravity, I have condensed the five most important features into this practical Google Antigravity tutorial, starting with the fundamentals and gradually moving into more advanced capabilities. What you will learn - Cloud vs. local execution and how to use /swarm to orchestrate multiple AI agents w"
+  },
+  {
+   "id": "OWwjZeZnuOY",
+   "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
+   "title": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)",
+   "channel": "Vaibhav Sisinty",
+   "published": "2026-12-19T15:37:16Z",
+   "minutes": 21,
+   "views": 81122,
+   "likes": 900,
+   "description": "📘 Free Muse Video 2 playbook (12 prompts + the free Claude skill that makes Muse videos for you): https://stayingahead.com/meta-muse-video-2 This week, everyone wanted to control your computer. ChatGPT got Skydive, Gemini made computer use free on Mac, DeepSeek's free model clicks for you too, and Claude launched a free feature that types and writes for you in almost any app. Plus Meta's Muse Video 2, Gemini Helium, Lyria 4, Muse Glimmer 1.5 running offline, Claude phone widgets, Grok Bot, Canva Dream Lab and more. At the end, the full Claude Quick Write and Voice Mode tutorial. ⏰TIMESTAMPS: 1"
+  },
+  {
+   "id": "muYpY7Qe8x0",
+   "url": "https://www.youtube.com/watch?v=muYpY7Qe8x0",
+   "title": "【Dreamina Seedance 2.6登場】AI動画広告がここまで進化！Codex連携＆Seedance 2.0・2.5・2.6徹底比較",
+   "channel": "未来テック / MIRAI TECH",
+   "published": "2026-12-19T14:33:54Z",
+   "minutes": 12,
+   "views": 70339,
+   "likes": 7517,
+   "description": "【Dreamina公式リンクはこちら】 https://dreamina.capcut.com/sv2/ZSGbJtoHn/ ついに Dreamina Seedance 2.6 が登場！ ByteDance が開発した最新の AI 動画生成モデル Seedance 2.6。そのフル機能を体験できる最初の公式プラットフォームが Dreamina です。 今回は、Dreamina Seedance 2.6 を使って、プロフェッショナルな商品広告映像を実際に制作してみました！ さらに、Seedance 2.0、Seedance 2.5、そして最新の Seedance 2.6 を、同じ商品画像と同じプロンプトを使って徹底比較します。 今回の動画で紹介する内容： ・Dreamina Seedance 2.6 の最新機能と進化したポイント ・Codex と Dreamina MCP & CLI の連携方法 ・AI エージェントから Seedance 2.6 を直接呼び出す方法 ・ポータブルプロジェクターのシネマティックな商品広告制作 ・Seedance 2.0 / 2.5 / 2.6 の生成結果を徹底比較 ・商品の形状、カメラワーク、光の反射、映像の一貫性を検証 ・AI を活用した広告制作ワークフローの可能性 今回特に注目したいのは、Dreamina MCP & CLI と Codex の連携"
+  },
+  {
+   "id": "Bolzhwfg0kc",
+   "url": "https://www.youtube.com/watch?v=Bolzhwfg0kc",
+   "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
+   "channel": "Krish Naik",
+   "published": "2026-12-19T09:53:52Z",
+   "minutes": 21,
+   "views": 36876,
+   "likes": 367,
+   "description": "AI agents now write code, run tests and deploy software. So what happens to the software development lifecycle? In this video I break down the new AI SDLC in 6 stages, compare it with the traditional SDLC, and show a real project built with coding agents, from local development to production. You will learn: ✅ How AI agents help with requirements, and why humans still validate them ✅ Spec-driven development vs vibe coding ✅ 5 context engineering techniques: write, select, compress, isolate, inspect ✅ Agentic development, multi-agent teams and harness engineering ✅ Why testing alone is not enou"
+  },
+  {
+   "id": "PWwtD9O41w8",
+   "url": "https://www.youtube.com/watch?v=PWwtD9O41w8",
+   "title": "3Dプリントの知識ゼロでも動くおもちゃが作れる？Meshy Agent Desktop Appを徹底検証！",
+   "channel": "クリプトハスキー",
+   "published": "2026-12-20T11:16:03Z",
+   "minutes": 6,
+   "views": 31894,
+   "likes": 1302,
+   "description": "🚀 *Meshy Agent Desktop Appを無料でダウンロード！* https://www.meshy.ai/s/V8p2kU 🎁 今すぐダウンロードして、無料のボーナスクレジットを受け取りましょう！ 🤖 *3Dプリントの知識ゼロでも、動くおもちゃが作れる？* 今回は、3Dプリントのために開発された専用AIエージェント「Meshy Agent Desktop App」を実際に使ってみました！ 専門的な3Dモデリングの知識や複雑な設計ソフトの操作がなくても、自然な言葉でアイデアを伝えながら、オリジナルの3Dモデルを制作できます。 今回のチャレンジは、回転する車輪、組み立て可能なパーツ、回転式レーダーを備えた近未来型ロボットカーの設計です。 単なる見た目の美しい3Dモデルではなく、実際の3Dプリントを想定した可動式の機械構造に挑戦します！ 🔥 *Meshy Agentの主な特徴* ✅ 3Dプリントに特化したAIエージェント ✅ 自然言語による3Dモデルの生成・修正 ✅ 可動する機械構造やオリジナルおもちゃの設計 ✅ 高精度モデルライブラリと豊富な専門知識 ✅ コードによるモデリングとAIモデル生成の組み合わせ ✅ プリント材料の選択やスライサー設定のサポート ✅ トークン消費と処理時間の削減を目指した効率的なワークフロー ✅ オリジナル作品の制作や収益化への活用 💡 *アイデ"
+  },
+  {
+   "id": "skygiQy2O5o",
+   "url": "https://www.youtube.com/watch?v=skygiQy2O5o",
+   "title": "Museと声で話せる！好きなキャラの声にする方法も",
+   "channel": "ユナと学ぶAI",
+   "published": "2026-12-19T03:00:20Z",
+   "minutes": 7,
+   "views": 31767,
+   "likes": 309,
+   "description": "Muse のボイスモードが、2026年12月18日から日本でも始まりました。電話のように声で話せて、表情が動くアバターも出てきます。使い方、アバターの3つの見せ方、声の選び方と変え方をやさしく解説します。さらに、読み上げAI「Irodori-TTS」を使って Muse の声を好きなキャラの声に近づける方法と、本物の人の声に似せないための注意点も紹介します。 ※動画の中の Muse の画面は、こちらで作った再現イメージです。 ■目次 0:00 オープニング 0:39 ① 何ができるようになったの？ 1:39 ② アバターはどう動くの？ 2:20 ③ 声はどうやって選ぶの？ 3:27 ④ もっと好きな声にできないの？ 5:26 ⑤ 気をつけることは？ 6:25 まとめ ■この動画について ・内容は2026年12月19日時点の情報です。Muse の機能や声の種類は変わることがあります。 ・好きな声にする方法は、ピポッさん(@pipo_lll)が X で公開している「irodori-cpu 導入と運用手順書」(2026年12月17日更新)をもとに紹介しています。手順書の全文は、ピポッさんの X の投稿から読めます。 ・使った人の報告や X の声は、要約して紹介しています。 ・ロゴ・画面写真は、各社の公式ページなどから引用しています。 ・特定のサービスや会社をすすめる動画ではありません。 ・"
+  },
+  {
+   "id": "A6bZVbkyBeI",
+   "url": "https://www.youtube.com/watch?v=A6bZVbkyBeI",
+   "title": "うちのMuseは普段何してる？1日を動画にしてもらった",
+   "channel": "ユナと学ぶAI",
+   "published": "2026-12-19T15:19:54Z",
+   "minutes": 7,
+   "views": 31318,
+   "likes": 341,
+   "description": "Muse に「働いている姿を動画にして」と頼む遊びが、いま X で広がっています。働き者だったり、ずっと寝ていたり、出てくる姿は人によって全然違います。ユナの Muse にも「正直にね」と頼んでみたら、ちょっと怖い顔が返ってきました。急に作れるようになった理由の「Muse Video 2」、そのまま使える頼み方4つ、人に見せる前に気をつけることをやさしく解説します。 ※Muse が作る動画は、本当の記録ではなく、Muse が想像して作った映像です。 ■目次 0:00 オープニング 0:28 ① うちのMuseは普段何してるの？ 1:58 ② なんで急に作れるようになったの？ 3:06 ③ どう頼めばうまくいくの？ 5:05 ④ 気をつけることは？ 6:11 まとめ ■そのまま使える頼み方 1 お試し版 普段私のためにしている仕事を、横長で10秒の動画にして。一番よく頼まれている仕事を一つだけ選んで。 2 1日版 朝・昼・夜の10秒の場面を三つ作って、一つにつないで。どの場面も、同じ見た目と同じ部屋にして。 3 セリフ入り 最後にあなたがカメラを見て「今日もお疲れさま」と言って。 4 お留守番版 私がいない間、家でどう過ごしているかを、10秒の動画にして。 ユナが本当に頼んだ文 私の専属エージェントをやっている時の、あなたの普段の様子を動画にして。横長で、10秒くらい。どこで何をして"
+  },
+  {
+   "id": "EPYONTa1hrk",
+   "url": "https://www.youtube.com/watch?v=EPYONTa1hrk",
+   "title": "【AIに負ける】すごいAIエージェントが続々登場。こりゃ仕事減るわ",
+   "channel": "戸田覚Biz",
+   "published": "2026-12-19T09:00:37Z",
+   "minutes": 10,
+   "views": 26220,
+   "likes": 233,
+   "description": "AIエージェントがどんどん進化して便利になってます。こうなってくると、いよいよ仕事の送料が減ってきますね。優秀すぎて驚いてますわ。もはや誰でも秘書が使える時代ですね。 00:00 オープニング 00:17 便利なAIの登場 03:23 まるで優秀な秘書の雇用 05:27 なんて優秀なんだ！ 09:17 まとめ 著書150冊以上を出版。累計百万部超のビジネス書作家がYouTubeでスキルアップ講座をスタートしました。 ●メインのチャンネル http://www.youtube.com/c/todasatoru ●ツイッター @ava_garde01 ●連載など ・Microsoft Officeで業務効率アップ！ https://swri.jp/article/566 ・アプリオ https://appllio.com/ #セミナー #戸田覚 #ビジネス #ai #仕事 #減る #奪われる"
+  },
+  {
+   "id": "VBunSpRSQEY",
+   "url": "https://www.youtube.com/watch?v=VBunSpRSQEY",
+   "title": "【覚醒】Geminiを自分専用の「右腕」にするための今すぐやるべき設定6選！【実演解説】",
+   "channel": "たくむ【AI効率化】",
+   "published": "2026-12-19T07:19:04Z",
+   "minutes": 22,
+   "views": 22852,
+   "likes": 213,
+   "description": "#LINE登録でAIノウハウ豪華特典を概要欄で無料プレゼント中 【登録者累計10,000人以上！】 Geminiを使って資料作成やメール対応を自動化したい方へ👇 https://utage-system.com/p/P4Tu0RXpuQXG?ftid=j1Q9RqCpOHt1 🎁「2026年最新版Gemini入門バイブル」を含む豪華100大特典を無料プレゼント！ 公式LINEでは、僕が実際に使ってみて「これは仕事で使える！」と思ったAIの最新機能や、YouTubeでは紹介しきれていない業務効率化のテクニックを配信しています。 「AIに課金せずにもっと仕事を効率化したい」 「Geminiを使ってるけど、結局質問するだけで終わってる」 そんな方に向けて、資料作成やExcel作業など、普段の仕事をAIに任せる方法が学べる無料オンライン勉強会も開催中！ 勉強会に参加した方には、仕事ですぐに使えるAI活用ノウハウを詰め込んだ豪華100大特典もお渡ししています！ 【⬇️今すぐ公式LINEを追加して勉強会の日程をチェック】 https://utage-system.com/p/P4Tu0RXpuQXG?ftid=j1Q9RqCpOHt1 今回は、大型アップデートで進化したGoogleの生成AI「Gemini（ジェミニ）」を使いこなすために、絶対に知っておきたい6つの設定を徹底解説します！ Gem"
+  },
+  {
+   "id": "hGHKoB9Tq44",
+   "url": "https://www.youtube.com/watch?v=hGHKoB9Tq44",
+   "title": "壊れた部品を写真1枚から修理できる？Meshy Agent Desktop AppでAI×3Dプリントに挑戦！",
+   "channel": "クリプトハスキー",
+   "published": "2026-12-20T11:16:23Z",
+   "minutes": 7,
+   "views": 19392,
+   "likes": 1521,
+   "description": "🚀 *Meshy Agent Desktop Appを無料でダウンロード！* https://www.meshy.ai/s/V8p2kU 🎁 今すぐダウンロードして、無料のボーナスクレジットを受け取りましょう！ 🤖 *このAgent、3Dプリントの全工程を代わりにやってくれるって本当？* 壊れた部品の写真から交換用パーツを設計し、さらに便利なオリジナル製品へと進化させることができるのでしょうか？ 今回は、3Dプリントのために開発された専用AIエージェント「Meshy Agent Desktop App」を実際に使って検証します！ 角度調整用のヒンジが壊れたスマートフォンスタンドを題材に、写真を参考にした交換用パーツの設計から、回転式ケーブルホルダーを備えたオリジナル製品への改良まで挑戦します。 専門的な3Dモデリングの知識がなくても、自然な言葉でアイデアを伝えながら、3Dプリント向けのモデルを設計できます。 🔥 *Meshy Agentの主な特徴* ✅ 3Dプリントに特化した専用AIエージェント ✅ 写真を参考にした壊れた部品の分析と再設計 ✅ 自然言語による3Dモデルの生成・修正 ✅ 可動する機械構造や組み立て可能なパーツの設計 ✅ 高精度モデルライブラリと豊富なナレッジベース ✅ コードによるモデリングとMeshyのAIモデル生成の組み合わせ ✅ フィラメントの選択とプリント準"
+  }
+ ]
+}
