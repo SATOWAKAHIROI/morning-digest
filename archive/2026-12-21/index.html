@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月21日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月21日（月）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>高市内閣の支持率、各社調査で低下</h2><p>日本経済新聞の世論調査で高市内閣の支持率は2ポイント低下の58%、読売新聞の調査では56%と最低でした。消費税減税への評価も割れています。</p><h3>消費税減税への評価</h3><p>日経の調査では消費税減税を「効果ない」とした人が64%。読売の調査では、食料品の消費税減税を「評価せず」とした人が50%でした。</p><h3>関東の雪はピーク越え</h3><p>ウェザーニュースによると、関東の雪はピークを越え、東京都心は積雪なし。ただ朝は路面の凍結に注意が必要としています。</p><h3>佐賀県知事選の投票率</h3><p>佐賀県知事選の投票率は16時現在で44.45%と、前回を16ポイントあまり上回りました。FNNは有権者の関心の高さを反映か、と伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFVODhkUGxLQkR3THFMT01ZVjVzZE9DSXplMGF2T2p5a3N3eTVJVldfZ014RTN6eGhSVnB2cnRJbF9FYl9XZVVOaXBSbnJjeU1nZDZ0WlJELWk5QTlJSXgwc0pVbEpsZXpwMQ?oc=5">日本経済新聞</a>、<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1VQzdnYW8wRl84VFN0MHBQVmJwOU5zMVJKd09EVFc3MnlVRjdtNlQyYlVQUlZyLUU2T0thOWtIMlNJREl1UWhGdEVkZ0FRYWlXMzBRTWcyYnNrRkJhMmgtVzBEbHZQVHpvSmVXRlY1MW9nZXJRZUE?oc=5">読売新聞</a>、<a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WV0cwRjdXY194UDhjWDgwazJna3JhR3IxR3M2bjYxRGlJUHJueXozVjl1MnBsdkxWckVVSHNmdlV6em15VXlLdmVMeVR0dHFsQ0ltNw?oc=5">ウェザーニュース</a>、<a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYcDg2UFp2YTN3ZkdKRlVpVHRPaTZzT3RjS3dwN2NFR3BfQ0Z0ZTZXQXREMUhMa3dJMDd1NVFFYlVrWkRyb0p0MUUxTHV1dw?oc=5">FNNプライムオンライン</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>中国主導の世界AI協力機構が始動</h2><p>中国主導の「世界AI協力機構」が正式に運用を開始しました。王毅外相はAIの安全を確保するためのルール作りを呼びかけたと報じられています。</p><h3>米国と主導権争いか</h3><p>日本経済新聞は、中国が「AIの分断に反対」と掲げる新組織が始動し、米国と国際秩序の主導権を争う構図だと伝えています。</p><h3>Anthropicが研究成果を公開</h3><p>AnthropicはAIが生物学データから見つけた発見の候補数百件を公開し、最大1億ドルの助成を行うと報じられています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1QmlRc0x1ZXJVS3lBQm9rS241YlZ3alYzTC01ZF9iV2g4RFNWZFk1ZGpGTUV1RzFnVHVnRlRSTXZFQWtBWWxfRjkwM0pVcUt5?oc=5">Yahoo!ニュース</a>、<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5">日本経済新聞</a>、<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUUhzLWQzU3NSaU0zNXJibDZUSmc3aDFwUDhDOU13dGZmVmdqNktkMjM1STEwaE9mdWZWMzlDblVTVWs0Q1Y4Ujcyc19jdkFrNU9nMWZ6alhHTElQYnQ3N2tRWG82QzdURWFaa2NnQnliczZrcGRPa2xKbzlhZmc?oc=5">Yahoo!ニュース（ビジネス＋IT）</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>住宅ローン「5年・125%」ルールに注目</h2><p>日銀の利上げを受け、変動金利の住宅ローンで返済額の急増を抑える「5年ルール」「125%ルール」の廃止の動きが広がるかが注目されています。</p><h3>ローン余力は2割減</h3><p>日本経済新聞は、住宅ローンについて日本の余力は2割減ったと報じ、世界で異変が起きている「炭鉱のカナリア」だと伝えています。</p><h3>野村不動産HDが株主優待</h3><p>野村不動産ホールディングスが初の株主優待を新設しました。ホテル・飲食券1万500円分と報じられています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTHRiM0RLdFFoUWxtMkxWNTlpZmVlMWxhNVJlY1laeVNQTlI1VFZjZ2Y5WkhUVG81NjEycVl0WDVubExBeHE1NEI3dmxsZ2U2ckt6SWFLTXQta3cxZms1ZzRSOVgybE83TGFUeTNPUTVPRXlTTVE?oc=5">産経ニュース</a>、<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNTkzSXZXclFfMHlBNXZsR01vTG03V1M1LUxSVE5nbUg5Z1BETVRjbGZNWmNoaEhsZXRNZ1phUm1XdndSaVdyVWdfOTEtMEdkakJjalhCd2V3OWItZDFfSWRqZXQxRllpLVdsaA?oc=5">日本経済新聞</a>、<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ETzY0UnRWaVVSUTY2aThmS2JlaG1IY2RjMHcxSnVBaWJfRzJVbUZ0Zk1xOThYUWQ3MDN4T2ZPTE9HbHZrRkdLa25ZQnJ5VFQ5R3BWSXU3bURwOHNYX2lvZFA4b9IBaEFVX3lxTE5ieWhmcXM0bjlvUjZLMGVLbkZMc1k2V3BDM202Z2lialZnN09Kc1dfNWc2OF9nRDdxaFg3SVdBNWlUVWxFOU15SDh4dzhyYmZuYmVLWWlERzhLVUlib1dOYkRUQnpjZS1D?oc=5">財経新聞</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>ダービースタリオン35周年</h2><p>競走馬育成ゲームの草分け「ダービースタリオン」が35周年を迎え、ファミ通が振り返っています。最強馬の育成に夢中になった人も多い作品です。</p><h3>冬の流行はヘンリーネック</h3><p>ファッション誌TRILLは、2026年冬の流行として、今押さえるべきヘンリーネックの服を紹介しています。</p><h3>2027年ヒット予測</h3><p>日経クロストレンドが「2027年ヒット予測ベスト30」を公開しました。来年の流行を先取りしたい人の参考になりそうです。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLX3pMQ3FCR0dyVmNDbVJkNFpLeGE2MkoydE9nd1RFcHJZN1B5VGpEdXZJaDVlUXBlT1pZMkxYZVAzcElSMVcxTDU5RjlScDdXT050dUVLNA?oc=5">ファミ通</a>、<a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2WEZfMnQ0NWI3eklSUXdSb25wVnFUM3NXVFE0VkJoamdTNkZEZ0M5Z1otcnhfbWwtOGhmWnZ1WFc5U1RROFZrYXh1WlhScVU?oc=5">TRILL</a>、<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNbmFXZXFVOG1mYXN3NkI0WEZ3WS12ZFpHUjgySUNrcUxPdWNFb1Y0bEkwVWNPdUFGSHdMSlcxcno1blRpMzZ6UXYwRXRsakhjaGhwc29oaGVPaEZNdlE?oc=5">日経クロストレンド</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月21日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
