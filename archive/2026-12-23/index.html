@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月23日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月23日（水）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約5分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>生活保護、11.1%引き上げへ</h2><p>厚生労働省は生活保護費の生活扶助を引き上げる方針を固めたと報じられました。夫婦と子ども1人の世帯で11.1%の引き上げとなり、2027年10月からの適用を予定しています。</p><h3>1人あたりGDPは23位</h3><p>内閣府の発表によると、2025年の日本の1人あたり名目GDPはOECD加盟38カ国中23位で、前年の24位から1つ上がりました。円安と低成長で低迷が続いたと伝えられています。</p><h3>警報級の大雪のおそれ</h3><p>気象庁の週間天気予報（23日〜29日）で、警報級の大雪のおそれがあると報じられています。お出かけ前に最新の気象情報を確認してください。</p><p class="src">出典：<a href="https://news.yahoo.co.jp/articles/a8cec143f99c80df0f526643b2e4e280aa22e3ba">共同通信（Yahoo!ニュース）</a>、<a href="https://news.yahoo.co.jp/articles/c5c57f9a2c7c722dfa0a2e212d912a55490e43d1">共同通信（Yahoo!ニュース）</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>米議会、対中AI半導体規制法案を可決</h2><p>米議会は12月21日、中国によるAI半導体や製造装置の入手を制限する輸出管理法案を可決しました。下院は賛成331、反対0。トランプ大統領の署名待ちで、中国は対抗措置を警告しています。</p><h3>DeepMindがAIの操作を事前検査</h3><p>Google DeepMindは、AIエージェントの操作を実行前に検査する監視エージェントの初期評価を公表しました。結果は許可・確認・遮断の3種類で、社内の数千万件の操作を保護しているとされます。同社は初期評価と位置づけています。</p><p class="src">出典：<a href="https://news.yahoo.co.jp/articles/e4f7c66cf6300d72a286342d0db7e959ea9f6e52">AFP＝時事（Yahoo!ニュース）</a>、<a href="https://www.sbbit.jp/article/cont1/189570">ビジネス+IT</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>日銀が1.5%へ利上げ、住宅ローンは</h2><p>日銀は18日の会合で、政策金利を1.25%程度から1.50%程度へ0.25ポイント引き上げました。年3回の利上げは37年ぶりです。変動金利への反映は、早ければ来年2月ごろから春にかけてと見られています。</p><h3>三井物産が不動産管理のAIツールを販売</h3><p>三井物産が、不動産の管理作業を10分の1に減らすとする独自のAIツールの本格販売を始めると、日本経済新聞が報じています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcWIydnA3bWV4QlR0X1Z4LWxXcDI5VXZ4c3B0M3BBZTlfcnBDSkp5ZGlnZUEyTmpGTmFtQjVMdk01OFJsdTN5UXYyRlVpVVYyazl1Z2pvXzFnZGZwa3FRV0dmN2htSzU3NFl3Mg?oc=5">日本経済新聞</a>、<a href="https://www.mizuhobank.co.jp/corporate/mhri/research/report/2026-0160/index.html">みずほリサーチ&amp;テクノロジーズ</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>「ラブブ」ブーム、あっけない終幕</h2><p>J-CASTニュースによると、ポップマートの7〜9月期の売上高は前年同期比で45〜50%減りました。転売市場では定価の7分の1で取引される例もあり、ブームは下火になっています。</p><h3>活版印刷が静かなブームに</h3><p>かすれや凹凸が「エモい」と再評価され、大分県でも展示会や新しい印刷所の開業が続いているとTOSテレビ大分が伝えています。</p><h3>中国で手帳ブーム</h3><p>AI時代に手作りのぬくもりが心地よいと、中国で手帳がブームになっていると日本経済新聞が報じています。</p><p class="src">出典：<a href="https://www.j-cast.com/2026/12/22519974.html">J-CASTニュース</a>、<a href="https://news.yahoo.co.jp/articles/1ebc2b28b5aac374d7cb3168595b33d6cf31c06d">TOSテレビ大分（Yahoo!ニュース）</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月23日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
