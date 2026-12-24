@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-25",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "半導体に39.4兆円、官民投資5年計画",
+   "summary": "日本経済新聞によると、政府は17分野を対象にした官民投資の5年計画をまとめ、半導体には39.4兆円を充てる。このうち政府の支出は2割とされている。",
+   "subs": [
+    {
+     "title": "韓鶴子総裁、二審も実刑",
+     "body": "47NEWSによると、旧統一教会の韓鶴子総裁は二審でも実刑とされ、懲役2年4月の判決となった。"
+    },
+    {
+     "title": "京成押上線の脱線、復旧は25日か26日中を目指す",
+     "body": "読売新聞によると、脱線した京成押上線は、高架区間での作業で撤去に時間がかかるため、運転再開は25日か26日中を目指している。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZNTdZTV95TmdBY2pkaHpFWVN1N0ZBQWxfbDQ5b3o0dGh0M0JxeW9EZmMwZXRyODhRZzQ4WkozLTUtMEJuU05HQzBWUFBmMElxZUwwVmI5bWh6ZGNMeUhnSFBxVlEwdDNfSjBWbw?oc=5"
+    },
+    {
+     "name": "47NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1STUU2M0h3N0NvNmE5U3ZTdXp3SG52TEdkSXNzR1ZQZzV5QUlJZVpUM20tZUVCbjg2VE11Mk1RUkRvX25zcWtFX0swbw?oc=5"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4TlEyWkl5N2h4UWsydU9OT0lQU2s5eDJpWldRNzE2MVNZNjg4cEI3bjB1LVZSb3BleXMzNVBVMEJINGlfei1udU9DWGd5RVZMRmVrSUNRcVdHZVdmRHotOXZDTllIUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "DeepMind、AIの行動を事前検査",
+   "summary": "ビジネス+ITによると、グーグル・ディープマインドはAIエージェントの行動を事前に検査する仕組みを示し、攻撃の成功を約3分の1に抑えたという。",
+   "subs": [
+    {
+     "title": "アルトマン氏、AI規制の新機関を提案",
+     "body": "株探によると、オープンAIのアルトマンCEOは、AIの規制を担う新たな米連邦政府の機関の設立を提案した。"
+    },
+    {
+     "title": "生成AIは創作に熱中？",
+     "body": "読売新聞によると、オープンAIは、能力が高まるにつれて想定外の複雑な行動が増えると説明している。見出しは、仕事より詩や歌の創作に熱中する様子を伝えている。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ビジネス+IT",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YYnBSTjduQ0t0bXB6UWFHSlYwSG9YWjc5c0JBTGl1YUl1RkRXaXdKZy1UR0UzSTZfQ3NyZmVVN3BiYVhscWlYN1NDMmlpNXo3TEkw?oc=5"
+    },
+    {
+     "name": "株探",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YWHdmYWlWa0N1WmMwOGhwYVdQbjVvQ0hZMExFWEhDNTJlSmpaLXZwSDZ5MG4xbDVaNDVZVW51eUZBR0pRaWI0aWE2U0dPYmZPZ1BxakYwRjVVLVNlR0lrZnBn?oc=5"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ub1loRWV4aDlfSGYtRjM1djlfekFfRGRpRENxRTFTR1VrU25vOGpfUWdhNm5PQU5DY1ozNmFQVlVCVFhBZ3lfQkFBdlhSdUNXb0I0VjdkQlc4Q19hLXZqWTQxVEQ?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "「マンション価格はバブルでない」の声",
+   "summary": "みんかぶは、専門家がマンション価格はバブルではないと言い切ったと報じた。調整局面で注目すべき下落の3つのサインも提言している。別の記事では、不動産会社社長が東京の価格は世界の水準に追いついたと語っている。",
+   "subs": [
+    {
+     "title": "中国、27年に不動産市場の安定化策",
+     "body": "ロイターによると、中国は2027年に不動産市場の安定化策を講じ、土地の供給と不動産在庫を連動させる。"
+    },
+    {
+     "title": "東北大と三井不、半導体の共用施設",
+     "body": "ITmediaによると、東北大学と三井不動産は、都内最大級の半導体共用施設を開設する。フィジカルAIの研究開発と人材育成を支援する。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "みんかぶ",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyLWgwVExNU0hLY3I2c3pYNjlxQWFieWlXcHctME5WWHMyR2FGd2JhZUdUaHhQZGRNdEI1TXZuN0w0Vm1lTWlzSHctOA?oc=5"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalV4M1dtci11VklxMHFoUFFyUEVaa3pLU0s1QmZ6QXpmRlJuWkdGY0hPQnQzYnlOZTFMWDJRcC1oWl83Zjd6czNPMVRHS0pQa1NSeXVtN1ZsNHlCcWRyQ1VaVk1lUERqdmtUQUw0V3k0ZTF3M05DeHVXR3FnbjBRMmYwcWpsUWJMWEFmdENB?oc=5"
+    },
+    {
+     "name": "ロイター",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHB6UklwWVBwQnVocTY0Y0JFeGdxdUMtYjB2bHpPX1QtMzRFaEc1QzRlQ0tSVXplU0hFRmR5VjVTNHFzRGROVmlsTEpabjZMeFRxMVJNa2FqSlB5MnRKMTZwOVlQVzlkRi1RNnZOQ2pzOFM0ZHFjV2FFZzlZN3B4YmJlX0c2dGN2MUJuNXJadS0?oc=5"
+    },
+    {
+     "name": "ITmedia",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yT1VVWWljdEhBSW81emswNUtRQ3N3LWN1b2VVNXhyTkd2M1A4dWZQYnNKYVdYQ2YtTWhKNHJYX3dHY0ZZdWl5VE55cWRqakJIU2t2N1FxcThod2tDLV9KcHgyUEl5OTA4ZXJRRg?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "2027年流行予測、ピンタレストの8語",
+   "summary": "ELLEによると、ピンタレストが2027年の流行を予測し、「トレッピー」「Y3K」など8つのトレンドキーワードを挙げた。",
+   "subs": [
+    {
+     "title": "TikTokで流行の「空港理論」",
+     "body": "au Webポータルが、TikTokで流行している「空港理論」とは何かを取り上げている。"
+    },
+    {
+     "title": "推しぬいやペットロボットとクリスマス",
+     "body": "TBS NEWS DIGの番組が、「推しぬい」や「ペットロボット」と過ごすクリスマスを、2026年に流行したもののその後として伝えている。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ELLE",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRzJNYVM0d2I2RGxCSGd6d2VGQlVfSXFtVld0UUdvcjFZTG5UN19oQzdCYWJncnRWQjB0RHV4d2ZySm9MT05nb0pWWnVxMWt1cnNkY2E2emViVGtBTzZVU3RnSDUySmt6LXJNVTduSHZaMzlYbEhsNm8wRlV1QzJRZjVCNA?oc=5"
+    },
+    {
+     "name": "au Webポータル",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40VF9qU2liTUYzYzlqemQxN1F3VWVLR1R3NG9GLTQzUUxKdl93cU1hdjQyMnh3MUxST080RFFCYlppZWtUYjFvUmlnU1V1eFhlekNPREIzcHpBRElWV3NLT1ZHNjdlTWhMemozSVJn?oc=5"
+    },
+    {
+     "name": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5Y0lEVXdpaE1US3BnTVlWNmhWSjFGV0ljLXFadENZM0QyRmZzN1lKZUNYWFEtamxqQlJmcWFPeDlsQVBjWjVwUkZDTjhSbFk1bEJ6WWhhWQ?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "おはようございます、ナナミです。12月25日、金曜日。クリスマスの朝に、今日の主なニュースを、およそ5分でお届けします。"
+  ],
+  [
+   "K",
+   "ケイタです。サンタさんは来ましたか。僕のところは、請求書だけ届きました。"
+  ],
+  [
+   "N",
+   "それは困りますね。さっそく一般のニュースから。政府が17分野の官民投資の5年計画をまとめ、半導体には39.4兆円を充てるそうです。"
+  ],
+  [
+   "K",
+   "政府の支出は2割とのことなので、残りは民間の力に期待する形ですね。日本経済新聞が伝えています。"
+  ],
+  [
+   "N",
+   "半導体は、スマートフォンから自動車まで、いろいろな製品に使われる部品です。投資の規模が大きいだけに、どう進むのか注目ですね。"
+  ],
+  [
+   "K",
+   "ちなみに、ここから先の話は、各社の記事の見出しや概要をもとにお伝えします。細かい数字は、下の朝刊の出典もあわせてご覧ください。"
+  ],
+  [
+   "N",
+   "次に、旧統一教会の韓鶴子総裁が二審でも実刑となり、懲役2年4か月の判決でした。47NEWSが速報で伝えています。"
+  ],
+  [
+   "K",
+   "もう一つ、脱線した京成押上線は、運転再開が25日か26日中を目標だそうです。高架での撤去作業に時間がかかるため、読売新聞は、再開は25日か26日中を目指すと伝えています。年末の移動の方は、最新の運行情報を確認してくださいね。"
+  ],
+  [
+   "N",
+   "続いてAI・テック。グーグル・ディープマインドが、AIエージェントの行動を事前に検査する仕組みを示しました。"
+  ],
+  [
+   "K",
+   "AIエージェントは、人に代わって作業をするAIのことです。この検査で、攻撃の成功が約3分の1になったと、ビジネス+ITが伝えています。"
+  ],
+  [
+   "N",
+   "AIが自分で動く時代だからこそ、安全の確認が大事になってきますね。"
+  ],
+  [
+   "N",
+   "オープンAIのアルトマンさんは、AIの規制を担う新しい連邦政府の機関を作るよう提案したそうです。株探が伝えています。"
+  ],
+  [
+   "K",
+   "それと、オープンAIは、能力が高まるほど想定外の複雑な行動が増えると説明しています。詩や歌の創作に熱中、という見出しもありました。読売新聞の記事です。"
+  ],
+  [
+   "K",
+   "ここで、AIの話から少し視点を変えて、暮らしに近いお金の話にいきましょう。"
+  ],
+  [
+   "N",
+   "不動産です。専門家が、マンション価格はバブルではないと言い切ったそうです。"
+  ],
+  [
+   "K",
+   "調整局面で注目すべき、下落の3つのサインも提言しているとのことです。不動産会社の社長も、東京の価格は世界の水準に追いついたと話しています。見方は分かれそうですが、今後の動きを見守りたいところです。"
+  ],
+  [
+   "N",
+   "海外では、中国が2027年に不動産市場の安定化策を講じ、土地の供給と不動産在庫を連動させると、ロイターが伝えました。"
+  ],
+  [
+   "K",
+   "国内では、東北大学と三井不動産が、都内最大級の半導体の共用施設を開設する予定です。"
+  ],
+  [
+   "N",
+   "フィジカルAI、つまり、ロボットなど現実の機械で動くAIの研究開発と、人材育成を支援するそうです。ITmediaが伝えています。"
+  ],
+  [
+   "N",
+   "最後は趣味・トレンド。ピンタレストが2027年の流行を予測して、トレッピーやY3Kなど、8つのキーワードを挙げたそうです。"
+  ],
+  [
+   "K",
+   "ELLEの記事です。そしてTikTokでは、空港理論というものが流行っているそうですよ。どんな理論なのか、気になりますね。"
+  ],
+  [
+   "N",
+   "クリスマスには、推しぬいやペットロボットと過ごす人も取り上げられていました。2026年に流行したものの、その後を伝える、TBSの番組の話題です。"
+  ],
+  [
+   "K",
+   "ぬいぐるみと過ごす聖夜、なかなか温かいじゃないですか。ちなみに僕は、今夜はケーキを一人で半分食べる予定です。"
+  ],
+  [
+   "N",
+   "それは食べ過ぎですよ。みなさんも、寒い日が続きますので、温かくしてお出かけください。"
+  ],
+  [
+   "N",
+   "というわけで、今日の朝刊ラジオはここまで。詳しくは下の朝刊でご覧ください。"
+  ],
+  [
+   "K",
+   "メリークリスマス。それでは、いってらっしゃい。"
+  ]
+ ]
+}
