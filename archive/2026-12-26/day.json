@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-26",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "過去最大151兆円の予算案、首相が言及",
+   "summary": "読売新聞によると、過去最大となる151兆円の予算案について、高市首相は「良質な雇用と賃金を増やす」と述べました。積極財政の路線が色濃く反映された内容だと報じられています。",
+   "subs": [
+    {
+     "title": "26〜27日、日本海側で警報級の大雪か",
+     "body": "Yahoo!ニュースは、26日から27日にかけて日本海側で警報級の大雪になる可能性を伝えています。ネクスコ西日本は、近畿・中国・四国の8高速道路で予防的通行止めの可能性があるとしています。"
+    },
+    {
+     "title": "ゆうちょ銀、不正アクセスで顧客情報が漏えい",
+     "body": "47NEWSが速報として、ゆうちょ銀行で不正アクセスにより顧客情報が漏えいしたと伝えています。詳しい内容は、今後の発表を確認する必要があります。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "読売新聞（Yahoo!ニュース配信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5"
+    },
+    {
+     "name": "京都新聞デジタル",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kVDN4QldkSlhCaVFSU1JGQWp2RUcybzdjU3RNTHZwT0RBYmQ3T0hDWmpZeVJqUFdOSGNtRkwzSjNXb0pvRGt0cmpaWUV5SFRuZVFVRktjNXk?oc=5"
+    },
+    {
+     "name": "47NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS0FUeHpNdXpYb1BGTHFUcmpyZjFBcXgzcUNIeWZLcDdGdDZDZWdSOHdfMGxLUnJDdHNKcTJFbnR4bjdUTDJqUE4zYw?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "サカナAIに220億円、経産省が支援",
+   "summary": "日本経済新聞によると、経済産業省は「サカナAI」に220億円を補助します。防衛などでの活用を想定した、国産AI開発の支援と報じられています。",
+   "subs": [
+    {
+     "title": "ローマ教皇、AIのリスクにも警鐘",
+     "body": "ロイターは、ローマ教皇が「良心の目覚めを」と呼びかけ、続く戦禍とあわせてAIのリスクにも警鐘を鳴らしたと伝えています。"
+    },
+    {
+     "title": "AIの「集団結婚式」、不可解な行動のわけは",
+     "body": "朝日新聞は、AIが見せた不可解な行動を「集団結婚式」という例で取り上げ、その背景を従業員の言葉との関係から探る記事を掲載しています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5emtSenlqdzB5V2ZHYk92NUl1cE9VZzM4VGQ4WHdWdThCdlB1UXZrcE5DYm9kRXVaQWFFQnhOZ3dQS2lpWm1ReFFLeXFNTXI5bWFhZVk2azhCakNMc2xzSV9PWkxlNm5Db3VIbg?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFllUHNpM1JOTU56OFkxd1ZpdGxzQ000WXdjUjktbDNYSlVzXy1OdFJVeElmdVA1RzNvSVdfd3dHcFFIb0pLamZTTG9XNEJqQU5uZ0VMdmtMcUljbnkxV0xWRWZJY1NVbHlwMlpRekY1MU1ZWjg0Z2xUMmlGYnJJREtaYzE?oc=5"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ed2FKSFlDb3I2ZG1fODNCem9hRzgzY3hwMXQxTVYzNHF5REotcHpZSkhqZlpTVlVsUldkOXljT0NRQVdVT1ZXVl85UndfMmVGUm9nVG55NUppWnlSN3p5UmtiR05ZdVE?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "国交省、住宅ローン対策パッケージを公表",
+   "summary": "TBS NEWS DIGによると、国土交通省は住宅ローン対策パッケージをまとめました。より低金利の新しい住宅ローンの開発や、フラット35の金利引き下げが軸とされています。",
+   "subs": [
+    {
+     "title": "新築マンションの短期転売、課税強化へ",
+     "body": "ダイヤモンド不動産研究所は、新築マンションの短期転売に対する税率が52.84パーセントになると伝え、課税強化で不動産価格は下がるのかを論じています。"
+    },
+    {
+     "title": "国税庁、貸付用不動産の評価通達を公表",
+     "body": "税務研究会によると、国税庁は貸付用不動産の評価に関する通達を、原案から一部修正したうえで発遣・公表しました。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIRHU3SlhtR2JGQjRQaHk5d2xCWmhQdjhyZ0RlU0lXdFEwRXV0ajdiRmZjeEE5QUFBajliMGdxYjZZUXBuNHMtSTVLYTAzNFN1Vk50bmFZclNaeU54X1dpRUNFY2Y5OVM4OE9tZldmSUJsOVhk?oc=5"
+    },
+    {
+     "name": "ダイヤモンド不動産研究所",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HWUFoTTFYX0lTMmwtY21WQ1FmQ0l0MGFQTk5zbElZcFN4WkxBUmhOQ1Y0UUtXUzZZREdiUjFHMUtlRndHd0lBbGJ1Vko5S2o2ZjhvS09TZEg?oc=5"
+    },
+    {
+     "name": "税務研究会",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVYkpla1FCREtqcG9PLVU4U0dxaTRvbkRmRnNwMVB3dXZBSVl5MV9JTWhIeW4xUDNCYTFyTHBpRjhJVkZfcTFVMHdsbTBwX2N6SkpWUDBjdFlObTZrMUtnb1dZd2N1UnJtazNFUGczeHNUM05xZlh1VA?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "Z世代の流行語1位は「〇〇すぎて滅！」",
+   "summary": "ウォーカープラスによると、Z世代の流行語ランキングで1位になったのは「〇〇すぎて滅！」です。新しいけれど懐かしい、最新トレンドとして紹介されています。",
+   "subs": [
+    {
+     "title": "流行ポーズ大賞2026は「滅ポーズ」",
+     "body": "Yahoo!ニュースによると、「流行ポーズ大賞2026」は「滅ポーズ」に決まり、M!LKが2年連続で受賞しました。"
+    },
+    {
+     "title": "お湯を飲む健康法が流行、根拠は？",
+     "body": "CNN.co.jpは、お湯を飲む健康法が流行していると伝え、水は何度で飲むのが正解かを、科学的な根拠の面から取り上げています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ウォーカープラス",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0elRGNk9qOThKMjRhZzRFMDdDbHpCN1JIZ3RMcDZzeXlPQXNINkxTaUh2V01DZnI2ekhWYXdyX01iRlNtMDlocl9DMVo3WllXc2ZBbklB0gFbQVVfeXFMTnV1aklFWkdPOHU4RlE0SWk0TlFHT282VEVlaEV6TEJfUzZVM1hXSjBLSlZMeGM1X2JXVWIza2tXSXZUS0Q4bFRBQm1hY1pVUnR4OG9ITnROZTEtaw?oc=5"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZVZXd1k4YmFUSjltbU9Fc0ZNVHpDOV9TS2l4b3BHNTVNejFZVkRyV29uQWE0TDVpTUVZdTNKTWVLMEhhWGpSWWU0bXV6MldhTVRvR3FFaGFNNFZaVWVEWGZId0VnNGJaQmpCY0Y2RFlMRmVPRERlX012dzF1dHc?oc=5"
+    },
+    {
+     "name": "CNN.co.jp",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTVFtbmxFeWtra0xNSUZSOHRnNDdsVUNSLWhOTEJBNjA2TW1hVEdPRGE0N0h4cGRzR25PZ1NVcUZRT1NFMGRRZmtKU2hOczkteTF6RQ?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "みなさん、おはようございます。ナナミです。12月26日、土曜日の朝刊ダイジェストです。"
+  ],
+  [
+   "K",
+   "ケイタです。今日もさっそく、気になるニュースを見ていきましょう。"
+  ],
+  [
+   "N",
+   "まず一般から。過去最大となる151兆円の予算案について、高市首相は、良質な雇用と賃金を増やすと述べたそうです。"
+  ],
+  [
+   "K",
+   "積極財政の路線が色濃く出た予算案だと、読売新聞は伝えています。"
+  ],
+  [
+   "N",
+   "予算案は、このあと国会で議論されていきます。暮らしにどう関わるのか、今後の審議にも注目したいですね。"
+  ],
+  [
+   "K",
+   "金額が大きいぶん、何に使われるのかを丁寧に見ていく必要がありそうです。"
+  ],
+  [
+   "N",
+   "それから天気です。26日から27日にかけて、日本海側で警報級の大雪になる可能性があります。"
+  ],
+  [
+   "K",
+   "ネクスコ西日本は、近畿、中国、四国の8つの高速道路で、予防的な通行止めになる可能性があると発表しています。お出かけの方は最新情報を確認してくださいね。"
+  ],
+  [
+   "N",
+   "予防的通行止めというのは、雪で道路が危険になる前に、あらかじめ通行を止める対応のことです。"
+  ],
+  [
+   "K",
+   "年末の帰省やお出かけと重なる時期なので、天気予報と道路の情報をこまめに見ておくと安心です。"
+  ],
+  [
+   "N",
+   "もうひとつ、ゆうちょ銀行で不正アクセスにより顧客情報が漏えいしたと速報が出ています。詳しい内容は今後の発表を待ちましょう。"
+  ],
+  [
+   "K",
+   "自分の口座に関わるかもしれませんから、公式の案内が出たら必ず確認したいですね。心当たりのない連絡にも注意しましょう。"
+  ],
+  [
+   "K",
+   "続いてAI・テックです。経済産業省が、サカナAIに220億円を補助すると、日本経済新聞が伝えています。"
+  ],
+  [
+   "N",
+   "防衛などでの活用を想定した、国産AIの開発支援だそうです。"
+  ],
+  [
+   "K",
+   "国産AIの開発に、国が支援をする。今後の動きにも注目したいですね。"
+  ],
+  [
+   "K",
+   "また、ローマ教皇が、続く戦禍とあわせて、AIのリスクにも警鐘を鳴らしたと、ロイターが報じています。"
+  ],
+  [
+   "N",
+   "AIが社会に広がるなかで、宗教界からも声が上がっているんですね。"
+  ],
+  [
+   "K",
+   "朝日新聞は、AIが見せた不可解な行動を、集団結婚式という例で取り上げた記事も載せています。AIの動きには、まだ分からないことも多いようです。"
+  ],
+  [
+   "N",
+   "便利さと同時に、リスクにも目を向ける。そんな一日の始まりにしたいですね。"
+  ],
+  [
+   "K",
+   "次は不動産。国土交通省が、住宅ローン対策パッケージをまとめました。"
+  ],
+  [
+   "N",
+   "報道によると、より低金利の新しい住宅ローンの開発と、フラット35の金利引き下げが軸になるそうです。"
+  ],
+  [
+   "K",
+   "フラット35は、長く同じ金利で借りられる住宅ローンのひとつです。金利が気になる方には、見逃せない話題ですね。"
+  ],
+  [
+   "K",
+   "さらに、新築マンションの短期転売には、税率が52.84パーセントになるという話も出ています。課税強化で価格が下がるのかが、論点になっています。"
+  ],
+  [
+   "N",
+   "マンションの購入や売却を考えている方は、税のルールの変化にも目を配っておきたいですね。"
+  ],
+  [
+   "N",
+   "国税庁は、貸付用不動産の評価に関する通達も公表しました。"
+  ],
+  [
+   "K",
+   "不動産を持っている方や、これから投資を考えている方は、内容をチェックしておくとよさそうです。"
+  ],
+  [
+   "K",
+   "最後は趣味・トレンド。Z世代の流行語ランキングで、1位は「〇〇すぎて滅」でした。"
+  ],
+  [
+   "N",
+   "流行ポーズ大賞2026も「滅ポーズ」に決まって、M!LKが2年連続で受賞したそうです。"
+  ],
+  [
+   "K",
+   "「滅」の年でしたね。名前が強すぎて、ちょっと心配になりますが。"
+  ],
+  [
+   "N",
+   "ウォーカープラスは、新しいけれど懐かしくて楽しい、最新トレンドとして紹介しています。"
+  ],
+  [
+   "K",
+   "友だちとの会話で使ってみたくなりますね。ただし、使いすぎには注意です。"
+  ],
+  [
+   "N",
+   "それと、お湯を飲む健康法が流行していますが、CNNは科学的な根拠について取り上げています。"
+  ],
+  [
+   "K",
+   "流行に乗る前に、根拠もチェックしたいところです。"
+  ],
+  [
+   "N",
+   "以上、朝刊ダイジェストでした。詳しくは下の朝刊で確認してください。"
+  ],
+  [
+   "K",
+   "土曜日も、いってらっしゃい。"
+  ]
+ ]
+}
