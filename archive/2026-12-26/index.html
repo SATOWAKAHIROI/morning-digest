@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月26日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月26日（土）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約5分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>過去最大151兆円の予算案、首相が言及</h2><p>読売新聞によると、過去最大となる151兆円の予算案について、高市首相は「良質な雇用と賃金を増やす」と述べました。積極財政の路線が色濃く反映された内容だと報じられています。</p><h3>26〜27日、日本海側で警報級の大雪か</h3><p>Yahoo!ニュースは、26日から27日にかけて日本海側で警報級の大雪になる可能性を伝えています。ネクスコ西日本は、近畿・中国・四国の8高速道路で予防的通行止めの可能性があるとしています。</p><h3>ゆうちょ銀、不正アクセスで顧客情報が漏えい</h3><p>47NEWSが速報として、ゆうちょ銀行で不正アクセスにより顧客情報が漏えいしたと伝えています。詳しい内容は、今後の発表を確認する必要があります。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBaMnhHLTdhaVg1T2owbzRxWldfSUVJVkhiYTE3NjRaYzlRTmFNallYTlZHTXBodG90OXkxc1RTSjE2WDZTcEVac2FLZDluY2hrTVRZaVpSaGxvaXNGNXhOTU93QVV5Uk5MZllSWlI5TF9UMkZ5b3I5a2RYUHZfVjA?oc=5">読売新聞（Yahoo!ニュース配信）</a>、<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kVDN4QldkSlhCaVFSU1JGQWp2RUcybzdjU3RNTHZwT0RBYmQ3T0hDWmpZeVJqUFdOSGNtRkwzSjNXb0pvRGt0cmpaWUV5SFRuZVFVRktjNXk?oc=5">京都新聞デジタル</a>、<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS0FUeHpNdXpYb1BGTHFUcmpyZjFBcXgzcUNIeWZLcDdGdDZDZWdSOHdfMGxLUnJDdHNKcTJFbnR4bjdUTDJqUE4zYw?oc=5">47NEWS</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>サカナAIに220億円、経産省が支援</h2><p>日本経済新聞によると、経済産業省は「サカナAI」に220億円を補助します。防衛などでの活用を想定した、国産AI開発の支援と報じられています。</p><h3>ローマ教皇、AIのリスクにも警鐘</h3><p>ロイターは、ローマ教皇が「良心の目覚めを」と呼びかけ、続く戦禍とあわせてAIのリスクにも警鐘を鳴らしたと伝えています。</p><h3>AIの「集団結婚式」、不可解な行動のわけは</h3><p>朝日新聞は、AIが見せた不可解な行動を「集団結婚式」という例で取り上げ、その背景を従業員の言葉との関係から探る記事を掲載しています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFB5emtSenlqdzB5V2ZHYk92NUl1cE9VZzM4VGQ4WHdWdThCdlB1UXZrcE5DYm9kRXVaQWFFQnhOZ3dQS2lpWm1ReFFLeXFNTXI5bWFhZVk2azhCakNMc2xzSV9PWkxlNm5Db3VIbg?oc=5">日本経済新聞</a>、<a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFllUHNpM1JOTU56OFkxd1ZpdGxzQ000WXdjUjktbDNYSlVzXy1OdFJVeElmdVA1RzNvSVdfd3dHcFFIb0pLamZTTG9XNEJqQU5uZ0VMdmtMcUljbnkxV0xWRWZJY1NVbHlwMlpRekY1MU1ZWjg0Z2xUMmlGYnJJREtaYzE?oc=5">Reuters</a>、<a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ed2FKSFlDb3I2ZG1fODNCem9hRzgzY3hwMXQxTVYzNHF5REotcHpZSkhqZlpTVlVsUldkOXljT0NRQVdVT1ZXVl85UndfMmVGUm9nVG55NUppWnlSN3p5UmtiR05ZdVE?oc=5">朝日新聞</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>国交省、住宅ローン対策パッケージを公表</h2><p>TBS NEWS DIGによると、国土交通省は住宅ローン対策パッケージをまとめました。より低金利の新しい住宅ローンの開発や、フラット35の金利引き下げが軸とされています。</p><h3>新築マンションの短期転売、課税強化へ</h3><p>ダイヤモンド不動産研究所は、新築マンションの短期転売に対する税率が52.84パーセントになると伝え、課税強化で不動産価格は下がるのかを論じています。</p><h3>国税庁、貸付用不動産の評価通達を公表</h3><p>税務研究会によると、国税庁は貸付用不動産の評価に関する通達を、原案から一部修正したうえで発遣・公表しました。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBIRHU3SlhtR2JGQjRQaHk5d2xCWmhQdjhyZ0RlU0lXdFEwRXV0ajdiRmZjeEE5QUFBajliMGdxYjZZUXBuNHMtSTVLYTAzNFN1Vk50bmFZclNaeU54X1dpRUNFY2Y5OVM4OE9tZldmSUJsOVhk?oc=5">TBS NEWS DIG</a>、<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HWUFoTTFYX0lTMmwtY21WQ1FmQ0l0MGFQTk5zbElZcFN4WkxBUmhOQ1Y0UUtXUzZZREdiUjFHMUtlRndHd0lBbGJ1Vko5S2o2ZjhvS09TZEg?oc=5">ダイヤモンド不動産研究所</a>、<a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBVYkpla1FCREtqcG9PLVU4U0dxaTRvbkRmRnNwMVB3dXZBSVl5MV9JTWhIeW4xUDNCYTFyTHBpRjhJVkZfcTFVMHdsbTBwX2N6SkpWUDBjdFlObTZrMUtnb1dZd2N1UnJtazNFUGczeHNUM05xZlh1VA?oc=5">税務研究会</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>Z世代の流行語1位は「〇〇すぎて滅！」</h2><p>ウォーカープラスによると、Z世代の流行語ランキングで1位になったのは「〇〇すぎて滅！」です。新しいけれど懐かしい、最新トレンドとして紹介されています。</p><h3>流行ポーズ大賞2026は「滅ポーズ」</h3><p>Yahoo!ニュースによると、「流行ポーズ大賞2026」は「滅ポーズ」に決まり、M!LKが2年連続で受賞しました。</p><h3>お湯を飲む健康法が流行、根拠は？</h3><p>CNN.co.jpは、お湯を飲む健康法が流行していると伝え、水は何度で飲むのが正解かを、科学的な根拠の面から取り上げています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0elRGNk9qOThKMjRhZzRFMDdDbHpCN1JIZ3RMcDZzeXlPQXNINkxTaUh2V01DZnI2ekhWYXdyX01iRlNtMDlocl9DMVo3WllXc2ZBbklB0gFbQVVfeXFMTnV1aklFWkdPOHU4RlE0SWk0TlFHT282VEVlaEV6TEJfUzZVM1hXSjBLSlZMeGM1X2JXVWIza2tXSXZUS0Q4bFRBQm1hY1pVUnR4OG9ITnROZTEtaw?oc=5">ウォーカープラス</a>、<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZVZXd1k4YmFUSjltbU9Fc0ZNVHpDOV9TS2l4b3BHNTVNejFZVkRyV29uQWE0TDVpTUVZdTNKTWVLMEhhWGpSWWU0bXV6MldhTVRvR3FFaGFNNFZaVWVEWGZId0VnNGJaQmpCY0Y2RFlMRmVPRERlX012dzF1dHc?oc=5">Yahoo!ニュース</a>、<a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTVFtbmxFeWtra0xNSUZSOHRnNDdsVUNSLWhOTEJBNjA2TW1hVEdPRGE0N0h4cGRzR25PZ1NVcUZRT1NFMGRRZmtKU2hOczkteTF6RQ?oc=5">CNN.co.jp</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月26日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
