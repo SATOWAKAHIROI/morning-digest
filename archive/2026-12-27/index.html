@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月27日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月27日（日）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>27日は16府県で警報級の大雪の恐れ</h2><p>気象庁によると、27日は16府県で警報級の大雪になる可能性があります。TBS NEWS DIGは、北陸で80センチ、東海・近畿・中国で60センチの降雪を予想し、東京や大阪でも雪が降る見込みと伝えています。</p><h3>26日は空の便204便が欠航</h3><p>NHKによると、26日は北海道を中心に空の便204便が欠航し、北海道の鉄道も運休や大幅な遅れが出ています。路面の凍結にも注意が必要です。</p><h3>京成押上線、3日ぶりに全線再開</h3><p>読売新聞によると、脱線事故があった京成押上線は3日ぶりに全線で運転を再開しました。直通する都営浅草線も運転を再開しています。</p><h3>キーウに弾道ミサイル攻撃</h3><p>産経ニュースは、クリスマス停戦が終わった1時間後に、ウクライナの首都キーウが弾道ミサイルで攻撃されたと伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1USWFIZTJKZ2J2R0xXMU9fZ1daZGllczE1Nk04eS1vb3VGcEJFaW5YcE9hQ1BfdW4talpNXzFMbXZSOXg1ZUZ5RkdTdjhVMGQzdzNGUDVlTjBQV1QzQUtz?oc=5">TBS NEWS DIG</a>、<a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZEs2bGkwcmVWdzU3Z0xLdTZNXzJWZUVHbC0zcHR5X1YyaTdCMEhYUnZuZU9SNGp3a0FUWklzU0k1Y21JbHpCd2NjN1NiZGdqVjIySm1RTHg1SGNla2Q4?oc=5">NHKニュース</a>、<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9nT3duX1NiRUhqY0FkNVVVOXVQdnF4QnR2S0tuVlVvQ3dRQXdaMExoM2tDZm1scXl2YXZWSFoyMEU5cUFaYXJCeGhaNU9QNEUwQjNqR2lxRWY4YWJTZ241M2c0Vk9jeEN5cDRYTEpQNThXZw?oc=5">読売新聞</a>、<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5">産経ニュース</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>米の半導体規制案に、中国が報復を表明</h2><p>米議会が可決した半導体の輸出規制強化法案に、中国が反発しています。中国商務省は「極めて悪質」と非難し、米国が方針を変えなければ対抗措置を取ると表明しました。</p><h3>下院は331対0で可決</h3><p>AFPなどによると、法案は米下院で12月21日（現地時間）に331対0で可決されました。トランプ大統領はまだ拒否権を使える状況で、成立は確認できていません。</p><h3>「知能爆発」に備え、判断は手放すな</h3><p>日本経済新聞は、人の知能を超えるAIが迫る「知能爆発」を取り上げ、思考や判断をAIに明け渡さないことが大切だと論じています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EQnE0cU9oYXJOX09qajdJcWNybW14VHJFanVyeVNGS0ZmNVF6ZjZScHc4U2g5Q181TlBaV1BYQmxnamFfOWxKUXRIdWVVOW5C?oc=5">Yahoo!ニュース</a>、<a href="https://www.afpbb.com/articles/-/3669019">AFPBB News</a>、<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZEx5Uk41SWlwNnVvQWVqU1V1MEk4em9EQ3p0aG1VV0V2X2F3QVhkZ3phWVhMZVMyVncyZzIzQ0dkSWVkZWJjcndJbVdtTnZubGplM0Z2TndIa1YtMzhBUWlQc1FtUzROX1NYdA?oc=5">日本経済新聞</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>23区の中古マンション、6カ月連続で下落</h2><p>東京カンテイの11月分の集計で、東京23区の中古マンション価格は前月比2.2%下がり、1億2152万円でした。下落は6カ月連続で、担当者は「23区は下落局面入りした」と指摘しています。</p><h3>首都圏は2年7カ月ぶりの下落</h3><p>首都圏全体は前月比0.5%の下落で、下がったのは2年7カ月ぶりです。都心6区は直近3カ月の平均で8.5%下がりました。</p><h3>日本橋に三井不動産初の木造高層ビル</h3><p>三井不動産が初めて手がける木造の高層オフィスビルが、東京・日本橋で公開されました。「森の入り口」をイメージしたと報じられています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5udVIwQnRsY1hnZmxheVAya2ZUY1JvR2hockhCZkhGVG9oUzFmOHBXM1dmWWhkRjkzX1R6S2dLSEoxbl9CNVdoWHdCYnJOQkk?oc=5">khb東日本放送</a>、<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4LXJraS1CdEQycUxhQWpMMlJMb3BGTEZTaE0tMmdyaGNNZEljUm9vRDN0QmRVcHQ5cHV1SzZTbHhzbVB2bjU0YWV3TURKVHRwUlRYR2ZPYndDQQ?oc=5">日本橋経済新聞</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>AI風の口調で突っ込む「ChatGPT構文」</h2><p>AIの口調をまねて、互いに突っ込み合う言葉遊びが、Z世代で流行しています。DXマガジンは「ChatGPT構文」がトレンド入りしたと伝えています。</p><h3>日経クロストレンド、2027年ヒット予測</h3><p>日経クロストレンドが「2027年ヒット予測ベスト30」を公表しました。来年の注目商品やサービスをまとめています。</p><h3>サウナブームはどう起きたか</h3><p>ウォーカープラスは、空前のサウナブームがどのように起きたのかを振り返り、ブームで終わらない可能性を探っています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mSkszcWZRQnpPa3IxQ2lNejBwSTVfZHY4R1Q5bThLaElBMG1xOGc1Nmp4NU9Idm00dUo2OFZzcFdJSl9qelJtdE9oMFdOdmRJT3c?oc=5">DXマガジン</a>、<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNbmFXZXFVOG1mYXN3NkI0WEZ3WS12ZFpHUjgySUNrcUxPdWNFb1Y0bEkwVWNPdUFGSHdMSlcxcno1blRpMzZ6UXYwRXRsakhjaGhwc29oaGVPaEZNdlE?oc=5">日経クロストレンド</a>、<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFAtWnN6SzZaSERNVU9JS0lwX0gwNnJVS0g0MXNZMndNQzNlYVU3S1R0TTg3RFZNekM5cnpYMnBLc2oyRWJISGN4NUV0NnFOQ2FjbDRpYkFiYVU0U2pxcE5ZekVJZnZqaFhleXpTOVdEbE9wdC04NG10Tnl1X2pGNHM?oc=5">ウォーカープラス</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月27日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
