@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-27",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "27日は16府県で警報級の大雪の恐れ",
+   "summary": "気象庁によると、27日は16府県で警報級の大雪になる可能性があります。TBS NEWS DIGは、北陸で80センチ、東海・近畿・中国で60センチの降雪を予想し、東京や大阪でも雪が降る見込みと伝えています。",
+   "subs": [
+    {
+     "title": "26日は空の便204便が欠航",
+     "body": "NHKによると、26日は北海道を中心に空の便204便が欠航し、北海道の鉄道も運休や大幅な遅れが出ています。路面の凍結にも注意が必要です。"
+    },
+    {
+     "title": "京成押上線、3日ぶりに全線再開",
+     "body": "読売新聞によると、脱線事故があった京成押上線は3日ぶりに全線で運転を再開しました。直通する都営浅草線も運転を再開しています。"
+    },
+    {
+     "title": "キーウに弾道ミサイル攻撃",
+     "body": "産経ニュースは、クリスマス停戦が終わった1時間後に、ウクライナの首都キーウが弾道ミサイルで攻撃されたと伝えています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1USWFIZTJKZ2J2R0xXMU9fZ1daZGllczE1Nk04eS1vb3VGcEJFaW5YcE9hQ1BfdW4talpNXzFMbXZSOXg1ZUZ5RkdTdjhVMGQzdzNGUDVlTjBQV1QzQUtz?oc=5"
+    },
+    {
+     "name": "NHKニュース",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZEs2bGkwcmVWdzU3Z0xLdTZNXzJWZUVHbC0zcHR5X1YyaTdCMEhYUnZuZU9SNGp3a0FUWklzU0k1Y21JbHpCd2NjN1NiZGdqVjIySm1RTHg1SGNla2Q4?oc=5"
+    },
+    {
+     "name": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nT3duX1NiRUhqY0FkNVVVOXVQdnF4QnR2S0tuVlVvQ3dRQXdaMExoM2tDZm1scXl2YXZWSFoyMEU5cUFaYXJCeGhaNU9QNEUwQjNqR2lxRWY4YWJTZ241M2c0Vk9jeEN5cDRYTEpQNThXZw?oc=5"
+    },
+    {
+     "name": "産経ニュース",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDVmLVJNMlU4dC1ReEV4Y0VueGdpdXdoUlFaOHlxN2Uya0FYaVhlMUV3WXlpaUNHYnplaTV0ODU4X0l2eTQwUXRBWE5COTJvOVpNOGRyUkptY29PSDBjZ2JoQW9yOFV2c0lETXh4V3VzYVZCUndkNG9uX2EwR2FkN0pJYWZuNld5Z244OQ?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "米の半導体規制案に、中国が報復を表明",
+   "summary": "米議会が可決した半導体の輸出規制強化法案に、中国が反発しています。中国商務省は「極めて悪質」と非難し、米国が方針を変えなければ対抗措置を取ると表明しました。",
+   "subs": [
+    {
+     "title": "下院は331対0で可決",
+     "body": "AFPなどによると、法案は米下院で12月21日（現地時間）に331対0で可決されました。トランプ大統領はまだ拒否権を使える状況で、成立は確認できていません。"
+    },
+    {
+     "title": "「知能爆発」に備え、判断は手放すな",
+     "body": "日本経済新聞は、人の知能を超えるAIが迫る「知能爆発」を取り上げ、思考や判断をAIに明け渡さないことが大切だと論じています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EQnE0cU9oYXJOX09qajdJcWNybW14VHJFanVyeVNGS0ZmNVF6ZjZScHc4U2g5Q181TlBaV1BYQmxnamFfOWxKUXRIdWVVOW5C?oc=5"
+    },
+    {
+     "name": "AFPBB News",
+     "url": "https://www.afpbb.com/articles/-/3669019"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZEx5Uk41SWlwNnVvQWVqU1V1MEk4em9EQ3p0aG1VV0V2X2F3QVhkZ3phWVhMZVMyVncyZzIzQ0dkSWVkZWJjcndJbVdtTnZubGplM0Z2TndIa1YtMzhBUWlQc1FtUzROX1NYdA?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "23区の中古マンション、6カ月連続で下落",
+   "summary": "東京カンテイの11月分の集計で、東京23区の中古マンション価格は前月比2.2%下がり、1億2152万円でした。下落は6カ月連続で、担当者は「23区は下落局面入りした」と指摘しています。",
+   "subs": [
+    {
+     "title": "首都圏は2年7カ月ぶりの下落",
+     "body": "首都圏全体は前月比0.5%の下落で、下がったのは2年7カ月ぶりです。都心6区は直近3カ月の平均で8.5%下がりました。"
+    },
+    {
+     "title": "日本橋に三井不動産初の木造高層ビル",
+     "body": "三井不動産が初めて手がける木造の高層オフィスビルが、東京・日本橋で公開されました。「森の入り口」をイメージしたと報じられています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "khb東日本放送",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5udVIwQnRsY1hnZmxheVAya2ZUY1JvR2hockhCZkhGVG9oUzFmOHBXM1dmWWhkRjkzX1R6S2dLSEoxbl9CNVdoWHdCYnJOQkk?oc=5"
+    },
+    {
+     "name": "日本橋経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4LXJraS1CdEQycUxhQWpMMlJMb3BGTEZTaE0tMmdyaGNNZEljUm9vRDN0QmRVcHQ5cHV1SzZTbHhzbVB2bjU0YWV3TURKVHRwUlRYR2ZPYndDQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "AI風の口調で突っ込む「ChatGPT構文」",
+   "summary": "AIの口調をまねて、互いに突っ込み合う言葉遊びが、Z世代で流行しています。DXマガジンは「ChatGPT構文」がトレンド入りしたと伝えています。",
+   "subs": [
+    {
+     "title": "日経クロストレンド、2027年ヒット予測",
+     "body": "日経クロストレンドが「2027年ヒット予測ベスト30」を公表しました。来年の注目商品やサービスをまとめています。"
+    },
+    {
+     "title": "サウナブームはどう起きたか",
+     "body": "ウォーカープラスは、空前のサウナブームがどのように起きたのかを振り返り、ブームで終わらない可能性を探っています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "DXマガジン",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mSkszcWZRQnpPa3IxQ2lNejBwSTVfZHY4R1Q5bThLaElBMG1xOGc1Nmp4NU9Idm00dUo2OFZzcFdJSl9qelJtdE9oMFdOdmRJT3c?oc=5"
+    },
+    {
+     "name": "日経クロストレンド",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNbmFXZXFVOG1mYXN3NkI0WEZ3WS12ZFpHUjgySUNrcUxPdWNFb1Y0bEkwVWNPdUFGSHdMSlcxcno1blRpMzZ6UXYwRXRsakhjaGhwc29oaGVPaEZNdlE?oc=5"
+    },
+    {
+     "name": "ウォーカープラス",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtWnN6SzZaSERNVU9JS0lwX0gwNnJVS0g0MXNZMndNQzNlYVU3S1R0TTg3RFZNekM5cnpYMnBLc2oyRWJISGN4NUV0NnFOQ2FjbDRpYkFiYVU0U2pxcE5ZekVJZnZqaFhleXpTOVdEbE9wdC04NG10Tnl1X2pGNHM?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "おはようございます、ナナミです。12月27日、日曜日の朝刊ラジオです。"
+  ],
+  [
+   "K",
+   "ケイタです。今朝は雪の話から入ります。外に出る前に、ぜひ最後まで聞いてください。"
+  ],
+  [
+   "N",
+   "まず一般ニュース。気象庁によると、27日は16の府県で警報級の大雪になる可能性があります。"
+  ],
+  [
+   "K",
+   "北陸では80センチ、東海や近畿、中国地方でも60センチの雪が予想されています。東京や大阪でも雪が降るかもしれません。"
+  ],
+  [
+   "N",
+   "16の府県というと、かなり広い範囲ですね。日本海側だけでなく、普段は雪の少ない地域も注意が必要です。"
+  ],
+  [
+   "N",
+   "26日は北海道を中心に、空の便が204便欠航しました。鉄道も運休や大幅な遅れが出ています。"
+  ],
+  [
+   "K",
+   "お出かけの方は、最新の運行情報を確認してくださいね。それと、脱線事故のあった京成押上線は、3日ぶりに全線で運転を再開しました。"
+  ],
+  [
+   "N",
+   "そしてウクライナ情勢です。産経ニュースによると、クリスマス停戦が終わった1時間後に、首都キーウが弾道ミサイルで攻撃されたそうです。"
+  ],
+  [
+   "K",
+   "停戦が終わった直後というのが、とても重い話です。引き続き、状況を見守りたいと思います。"
+  ],
+  [
+   "N",
+   "続いてAI・テック。アメリカ議会が可決した、半導体の輸出規制を強める法案に、中国が反発しています。"
+  ],
+  [
+   "K",
+   "中国の商務省は、極めて悪質だと非難して、方針が変わらなければ対抗措置を取ると表明しました。下院では331対0で可決されたそうです。"
+  ],
+  [
+   "N",
+   "半導体は、スマートフォンからAIまで、あらゆるものに使われる大切な部品です。ですので、米中の対立は世界中に影響しそうです。"
+  ],
+  [
+   "N",
+   "ただ、トランプ大統領はまだ拒否権を使える状況で、成立は確認されていません。今後の動きに注目ですね。"
+  ],
+  [
+   "K",
+   "もう一つ。日本経済新聞は、人の知能を超えるAIが迫る、いわゆる知能爆発を取り上げています。思考や判断はAIに明け渡さないように、という論調です。"
+  ],
+  [
+   "N",
+   "便利になる一方で、頼りすぎないことも大事、ということですね。私も肝に銘じます。"
+  ],
+  [
+   "N",
+   "次は不動産。東京カンテイの11月分の集計で、東京23区の中古マンション価格が、前月より2.2パーセント下がりました。"
+  ],
+  [
+   "K",
+   "1億2152万円で、下落は6カ月連続です。担当者は、23区は下落局面に入ったと話しています。首都圏全体も0.5パーセント下がって、2年7カ月ぶりの下落でした。"
+  ],
+  [
+   "N",
+   "ずっと上がり続けていた価格に、変化が出てきたのですね。これから買う方も、売る方も、気になる数字です。"
+  ],
+  [
+   "N",
+   "明るい話題もあります。三井不動産が初めて手がける木造の高層オフィスビルが、東京の日本橋で公開されました。"
+  ],
+  [
+   "K",
+   "森の入り口をイメージしているそうです。木のビルって、ちょっと深呼吸したくなりますね。"
+  ],
+  [
+   "N",
+   "日本橋のにぎやかな街に、木のぬくもりのあるビルが加わるなんて、素敵ですよね。"
+  ],
+  [
+   "N",
+   "最後は趣味・トレンド。Z世代の間で、AIの口調をまねして突っ込み合う、ChatGPT構文が流行しています。"
+  ],
+  [
+   "K",
+   "そのうち、朝の挨拶もAI口調になりそうです。「素晴らしいご質問ですね」なんて返されたら、笑っちゃいます。"
+  ],
+  [
+   "N",
+   "AIの口調で言葉遊びをするのが、若い世代のコミュニケーションになっているんですね。"
+  ],
+  [
+   "N",
+   "日経クロストレンドは、2027年ヒット予測ベスト30を公表しました。来年のブームを先取りしたい方は、チェックしてみてください。"
+  ],
+  [
+   "K",
+   "サウナブームがどう起きたのかを振り返る記事もありました。ブームで終わらないか、気になりますね。"
+  ],
+  [
+   "N",
+   "というわけで、今朝のダイジェストでした。詳しくは下の朝刊で読んでくださいね。"
+  ],
+  [
+   "K",
+   "雪道は足元に気をつけて。それでは、いってらっしゃい！"
+  ]
+ ]
+}
