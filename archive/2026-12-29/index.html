@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 12月29日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2026年12月29日（火）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約5分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>確定死刑囚2人の死刑執行、植松死刑囚ら</h2><p>報道各社によると、相模原市の障害者施設で入所者ら45人が殺傷された事件の植松聖死刑囚ら、確定死刑囚2人の死刑が執行されました。弁護側の控訴を自ら取り下げ、刑が確定していたと伝えられています。</p><h3>遺族のコメント</h3><p>毎日新聞は、遺族が「娘は戻ってこない。苦しみは続く」と話したと伝えています。</p><h3>もう1人の死刑囚</h3><p>Yahoo!ニュースは、執行された西山省三死刑囚について、仮出所中に2度目の強盗殺人事件を起こした人物だと紹介しています。</p><p class="src">出典：<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">読売新聞</a>、<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">テレ朝NEWS</a>、<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">毎日新聞</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>中国、初のAI包括法案を初審議</h2><p>中国の全人代常務委員会が、包括的なAI法の草案を初めて審議したと、NHKや時事通信などが伝えています。ビジネス+ITによると草案は全6章81条で、階層・分類による管理を定めるとしています。</p><h3>安全義務違反には法的責任</h3><p>時事通信は、安全義務に違反した場合に法的責任を問う内容だと伝えています。</p><h3>米国ではAI半導体の規制法案</h3><p>BBCは、トランプ氏がAI半導体の輸出規制を強める法案に署名しないと述べたと伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">NHKニュース</a>、<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">時事通信</a>、<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">BBC</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>国交省、住宅ローンの金利上昇対策</h2><p>国土交通省は、住宅ローン金利の上昇への対策をまとめました。住宅金融支援機構を通じ、10年固定の新しい住宅ローンの開発や、フラット35の金利優遇の拡充に取り組む方針と報じられています。</p><h3>フラット35の優遇拡充</h3><p>子育て世帯の中古住宅購入などを対象に、金利の引き下げを受けやすくする方向だと伝えられています。具体的な要件や開始時期は調整中とされています。</p><h3>新商品の詳細は未定</h3><p>10年固定型の正式な金利や実施時期は、現時点の報道では確認できません。</p><p class="src">出典：<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">新建ハウジング</a>、<a href="https://news.google.com/rss?hl=ja&amp;gl=JP&amp;ceid=JP:ja">東京報道新聞</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>Z世代の今年の漢字は「滅」</h2><p>Simejiが13〜29歳のZ世代約1万1千人に行った調査で、今年を表す漢字の1位は「滅」でした。M!LKの楽曲に由来する「好きすぎて滅！」がきっかけとされています。</p><h3>流行語の1位は「ドパガキ」</h3><p>同じ調査の流行語ランキングでは、1位が「ドパガキ」、2位が「〇〇で滅」、3位が「冷笑」でした。</p><h3>平成ブームでたまごっち再燃</h3><p>ｄメニューニュースは、平成女児の人気で再ブームとなったたまごっちの、好きなシリーズ調査を伝えています。</p><p class="src">出典：<a href="https://webtan.impress.co.jp/n/2026/12/01/53682">Simeji調べ（ウェブ担当者Forum）</a>、<a href="https://kai-you.net/article/97242">KAI-YOU</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 12月29日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
