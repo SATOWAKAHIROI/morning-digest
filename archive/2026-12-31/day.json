@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-31",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "トランプ氏「キューバと協議」",
+   "summary": "トランプ米大統領がキューバ側と協議していると述べたと報じられました。一方でルビオ国務長官が追加攻撃を警告したとも伝えられ、交渉の見通しは不透明です。",
+   "subs": [
+    {
+     "title": "ウクライナ、停戦前に攻撃激化",
+     "body": "日本経済新聞は、ロシアが停戦前に攻撃を強め、キーウに弾道ミサイルを撃ち込んだと報じました。捕虜は350人ずつ交換されたとしています。"
+    },
+    {
+     "title": "トランプ氏、プーチン氏と電話協議",
+     "body": "トランプ大統領はウクライナ情勢をめぐりプーチン大統領と電話で協議し、「戦争を終わらせたがっている」と述べたと伝えられています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAybUxfdVpKb1ZUa2x0NHpiMERaaEFObUMxVnktQ21GSFJOdTltVFN5VFUxR2JoSzRWTzVFNnVnTk1waTEzU3JuXzc1NFFmUEQwbnM5eWtJMzFVcGdiRUVObW5JNnFpRDRWZ2J0elRURHdjTjE5aF9DYkRScVJzR0U?oc=5"
+    },
+    {
+     "name": "日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WEZHdDRDcENBaW5ramd5QW5PaDRWRFc0MU0yMUVHV2dsWFdKSmNQZldJbUFrcF9LRjJmWEZ1dlRGX1dQNmpzdnNMRzlMam9aSWR5aWMxVGtFWllFZUpST19xRVVrV1EzakNGOQ?oc=5"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpSUJNZ2c3dVBBVVo3a3B6czMwMEVWNE1nMGp6R1ZQT0pwVWpEOVk3QTUzN3JDbmMxWUhZbm5XcVZYR0lvaDRJNjBDdUxTTmtPMlBuUjRDSzVvdTNwRFp6cHJUbDNubEpBNnJaSjBBaUk3NEl1V0pDaUthNXZwZGM?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "スペースXがアンソロピックAI利用か",
+   "summary": "ロイターは、スペースXがアンソロピックのAIを秘密裏に利用し、自社のAI「Grok」の学習に使っていたと報じました。報道段階の内容で、詳細は今後の続報を待つ必要があります。",
+   "subs": [
+    {
+     "title": "メタのAI責任者が謝罪",
+     "body": "CNNなどによると、メタのAI責任者が、人間とAIを比べる際に侮蔑的な表現を使ったとして謝罪しました。"
+    },
+    {
+     "title": "オラクルがオープンAIの半導体購入へ",
+     "body": "ロイターは、米オラクルがオープンAIの半導体を購入する計画で、ブロードコムから巨額の融資を受けると報じました。報道ベースの情報です。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWZRWnRVQXpWMVMxVkRKNnhxTWZzNU0tOUJUeDl5cDh3U0x5Wl9kVHhsZEJoTEtmQ2x0SDVqdjdxRVpwMXVpbU1pRmJBaDFsRFBSbFdNcENzemYtVmI1WUNOY2hsbEZXbmw1OU9XQl9ucWtJajJoX2c3bHNoajBrVGVrWTh2U181UzRtMThn?oc=5"
+    },
+    {
+     "name": "CNN.co.jp",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZeVM5QlZhUnNQTm0wd3RHalhQb0ZWQjI3ZXp2S1RtdXNyNjhIVjN6OS05OGFTdXkyMTZxcFhXQXhJZkttV01HU185SFBYRzhabTJDZlpQWQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXlzQjJtQWNUeHlRdnhWQk1GUWNVX3N3SFZyUU1RNHhfQlFkTW5DWnpPUkJRR2dPdFQ5QTdZZzBOUlhqNXA3VVpGMG14RlQ5cW5ydmphTWk3S1luMm1tMnZrVE1uU21sR29DaU5DNmsxX25rS3lfUjloR1F3WnRiR3QyOXpDQmY1bGVnMUhB?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "住宅ローン、変動は据え置き多数",
+   "summary": "朝日新聞によると、大手5行は住宅ローンの変動金利を据え置きました。一部の銀行は4月に大幅な引き上げもあり得るとしています。",
+   "subs": [
+    {
+     "title": "固定型は3行が引き下げ",
+     "body": "共同通信は、来年1月の住宅ローン固定型金利を3行が引き下げ、りそなは変動金利を引き上げると報じました。銀行により対応が分かれています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUTJuVVp0WExBNUxKSm1ZZ0ZEQWVURUN6WVc4bURaNEN4MVJMem9pU3U0SWliV2VvYndUVXBzLU0tQ1c0Ujdsa0hRYlNKVTBDNkVQb2lYYTluSVlQM1QwN3cycnB3WUE?oc=5"
+    },
+    {
+     "name": "共同通信（Yahoo!ニュース）",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnFfbFNaX2F3MUxKUUlDSU43TlhoV0t5NDAwbDZXMTRYUGZ2aDc3bkh2QURhU3hZTC1TZEM5eTlMRnpRZXAyQ1BzaXdWdzE2djVkVlJyNm14Vk1GVG83VVIxTzNhSFltbXJHMHdDZFNxNnFCRUVjS0hNc09yTWlGeUhpcHJDdkYwMHYtTGl3?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "ネット流行語100、大賞は超かぐや姫",
+   "summary": "『ネット流行語100』の年間大賞が『超かぐや姫！』に決まりました。トップ10にはスポーツから時事・社会問題まで、世相を映す言葉が並びました。",
+   "subs": [
+    {
+     "title": "F1ブーム、若い女性が牽引",
+     "body": "carviewのコラムは、F1の世界的なブームを若い女性層が牽引していると、データをもとに分析しています。"
+    },
+    {
+     "title": "モンチッチが高校生に再ブーム",
+     "body": "高校生新聞によると、モンチッチが高校生の間で再びブームになり、スクールバッグに付けて楽しむ動きがあるといいます。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "福井新聞社",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uTi0tSGhfTTh1dllsR2RmaW9RajRzVzlZd2UzZllhSkFxVlpzdWtnRGMtd1hpVU8teFdlS2xoOXlwTnJTMTNVbFI0dGYyV09JWnd0TDRISHJxOEhSc2RHRTQ2VnFZVkNwcy1RNQ?oc=5"
+    },
+    {
+     "name": "carview!",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVVUbFVKQzgtd2pSZmJ1aTdaLVU3UFh2QVBZYS1CaHFrYlBGbEpKT0NDekptbmFjcGxtQlByc2gtM0p4aUR3ZWZ0MF9XaHk5RERoM0p6MXBpdktRQnFINEdGcEU1eHRpdWkxTFdHaTVPaE1uaF9KNUtsXzEyMEllTVNsYlc4SmN5?oc=5"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMXl5RmhxemVQd0dNVEpYeVdDR0dtRTFiMnhtcDhBLXRGbUw0ZUlZeG0weG02NElwRkVBM2tONlpGMHF1RG1uNjJwc3BtRGdNRkVqbjFqQ3ZEeUpOOGVibk10UFJ4X3N1dFJkX05JVkxzM01tbGU1dnZEU1pqQUU?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "おはようございます。ナナミです。十二月三十一日、木曜日、大晦日の朝刊ラジオです。"
+  ],
+  [
+   "K",
+   "ケイタです。今年最後の放送ですね。最後までお付き合いください。"
+  ],
+  [
+   "N",
+   "大晦日の朝に、世界とくらしのニュースをぎゅっと五分でお届けします。コーヒーでも飲みながら、気軽に聞いてくださいね。"
+  ],
+  [
+   "N",
+   "まずは一般ニュースから。トランプ大統領が、キューバ側と協議していると述べたと報じられました。"
+  ],
+  [
+   "K",
+   "ただ、ルビオ国務長官が追加の攻撃を警告したとも伝えられていて、交渉の見通しは不透明だそうです。"
+  ],
+  [
+   "N",
+   "アメリカとキューバの関係は、これからどうなるのか、年明けも目が離せません。"
+  ],
+  [
+   "N",
+   "ウクライナ情勢も動いています。日本経済新聞によると、ロシアは停戦を前に攻撃を強め、キーウに弾道ミサイルを撃ち込みました。"
+  ],
+  [
+   "K",
+   "一方で、捕虜はそれぞれ三百五十人ずつ交換されたとのことです。トランプ大統領はプーチン大統領と電話で協議し、戦争を終わらせたがっていると述べたと伝えられています。"
+  ],
+  [
+   "N",
+   "停戦に向けた動きと、攻撃の激化が同時に起きている。なんとも複雑な状況ですね。"
+  ],
+  [
+   "K",
+   "そうなんです。今日の電話協議が、今後の流れにどう影響するのか、注目されます。"
+  ],
+  [
+   "N",
+   "続いて、AI・テックです。ロイターは、スペースXがアンソロピックのAIを秘密裏に使い、自社のAI、グロックの学習に使っていたと報じました。"
+  ],
+  [
+   "K",
+   "あくまで報道の段階なので、詳しいことは続報を待ちたいですね。"
+  ],
+  [
+   "N",
+   "AIの学習に、どんなデータが使われるのかは、いま世界中で関心が高いテーマです。"
+  ],
+  [
+   "N",
+   "また、メタのAI責任者が、人間とAIを比べる際に侮蔑的な表現を使ったとして謝罪しました。"
+  ],
+  [
+   "K",
+   "言葉選びは大事ですね。ほかにも、アメリカのオラクルがオープンAIの半導体を購入する計画で、ブロードコムから巨額の融資を受けると、ロイターが報じています。"
+  ],
+  [
+   "N",
+   "AI企業のトップの発言は、世界中に影響しますからね。"
+  ],
+  [
+   "N",
+   "次は不動産です。朝日新聞によると、大手五行は住宅ローンの変動金利を据え置きました。"
+  ],
+  [
+   "K",
+   "ただ、一部の銀行は四月に大幅な引き上げもあり得るとしています。住宅ローンを組んでいる人は気になりますね。"
+  ],
+  [
+   "N",
+   "変動金利は、毎月の返済額に関わるので、ニュースが出るたびに心配になりますよね。"
+  ],
+  [
+   "N",
+   "共同通信は、来年一月の固定型の金利を三行が引き下げ、りそな銀行は変動金利を引き上げると報じています。"
+  ],
+  [
+   "K",
+   "銀行ごとに対応が分かれているので、ご自身の契約内容を確認しておくと安心です。"
+  ],
+  [
+   "N",
+   "年末年始の時間があるうちに、金利や返済計画を見直してみるのもいいかもしれません。"
+  ],
+  [
+   "N",
+   "最後は趣味・トレンドです。ネット流行語百の年間大賞が、超かぐや姫に決まりました。"
+  ],
+  [
+   "K",
+   "トップテンには、スポーツから時事、社会問題まで、今年の世相を映す言葉が並んだそうです。"
+  ],
+  [
+   "N",
+   "一年を振り返るとき、言葉って意外と記憶に残りますよね。ケイタさんは、どの言葉が印象に残っていますか。"
+  ],
+  [
+   "K",
+   "僕は、流行語より、年末の大掃除が終わっていないことのほうが気になっています。"
+  ],
+  [
+   "N",
+   "カービューのコラムは、F1の世界的なブームを、若い女性の層が牽引していると分析しています。"
+  ],
+  [
+   "K",
+   "それから、モンチッチが高校生の間で再びブームになっていて、スクールバッグに付けて楽しんでいるそうですよ。"
+  ],
+  [
+   "N",
+   "懐かしいキャラクターが、新しい世代に見つかるのって、素敵ですね。"
+  ],
+  [
+   "K",
+   "ちなみに、朝刊のほうには、出典のリンクも載せています。気になる話題は、ぜひ元の記事も読んでみてください。"
+  ],
+  [
+   "N",
+   "年末年始は、予定が変わりやすい時期です。お出かけの前には、最新の情報を確認してくださいね。"
+  ],
+  [
+   "N",
+   "今日の放送は以上です。詳しくは下の朝刊でご覧ください。"
+  ],
+  [
+   "K",
+   "今年も一年ありがとうございました。どうぞよいお年をお迎えください。"
+  ],
+  [
+   "N",
+   "それでは、いってらっしゃい。"
+  ]
+ ]
+}
