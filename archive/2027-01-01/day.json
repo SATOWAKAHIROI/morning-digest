@@ -1,0 +1,227 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "category": "一般",
+      "headline": "首相が年頭所感「不安を希望に」",
+      "summary": "首相が年頭所感を発表し、「不安を希望に変え」る一年にする考えを示した。1月1日から2日にかけては日本海側を中心に大雪が予想され、Uターンラッシュへの影響が懸念されている。",
+      "subs": [
+        {
+          "title": "日本海側で大雪予想、Uターンに影響か",
+          "body": "読売新聞は、1月1日から2日に日本海側中心に大雪が予想され、北海道は猛吹雪の見通しと報じた。福井新聞は、福井県で1月2日から大雪のおそれがあり、列車の運休や高速道路の通行止めも出る可能性があるとしている。"
+        },
+        {
+          "title": "首相、総裁選で無投票再選狙う",
+          "body": "共同通信によると、首相は自民党総裁選で無投票での再選を狙っており、対立候補が現れるかどうかが焦点となっている。"
+        },
+        {
+          "title": "ウクライナで新年停戦、捕虜1400人交換",
+          "body": "時事ドットコムによると、ウクライナで新年の停戦が行われ、捕虜1400人が交換された。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CazFlbHgzVGdUUE0xRXZ3MzFkZlp1My1sejBncWFSbE1WSXhxeDFMVUJld3lwMll5RjJtTWdDendBYW9iRnFuSFdrLTZnTU1H?oc=5"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ud1BNcnFWZ251WGdqU3lLN19lU2tYUnZnUzlTRUttcHF2TVNxM3p6a1JsSDhEN3hTTkFRcy1wWUtrYmoxbUpTLXNYb1F1bjJMeVZfOW44MkE5NHVQRnVJYjdBVWJZQQ?oc=5"
+        },
+        {
+          "name": "時事ドットコム",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54UmhjbjFER0lfUE1MeU1LY3RmX1R1aXpmal82REQycThHV2dRUVI0eWs5cDcyVjhyTFNTX3NRUlFLcUhFTl8xUHgxNGNvTTRNV2pIb3c5VlpFR2tfSkczRHBDbw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "AI・テック",
+      "headline": "中国がAI開発の法案草案を公表",
+      "summary": "中国が、AIの開発とリスク管理を対象とする法案の草案を公表したと47NEWSが報じた。年末には、AIの制御喪失など安全面のリスクをめぐる報道や分析も相次いだ。",
+      "subs": [
+        {
+          "title": "MS幹部「2027年までに深刻な事故も」",
+          "body": "ロイターによると、マイクロソフトの幹部は、2027年までにAIの制御を失う深刻な事故が起こり得ると予測する一方、医療面の進歩も見込まれるとしている。"
+        },
+        {
+          "title": "日経分析、AI災害の多くは悪意が原因",
+          "body": "日本経済新聞の分析では、AI関連の災害の多くは人間の悪意によるもので、誤作動も多い。制御喪失は現実的なリスクとみられている。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10ZUtmcWxaTlAwYzVkRUt3N21CbmIwa0hpN3A4QzRZTWw4SEpIdzFTaG80cDh1UFNrbUpVY0lFbTIxV1ZicUhxbGp4UQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakVxVVVsS2Q5RGFua0NEZGRkUXcxckFVR2JiSUpvc096ZEZVNEdJcUVkR1BDSjJRT1NMdEl6MDNmRll2bUdIN0pZd09HalhDbmltNl9LYXRPNk5SMU5Ockg3QVBCSHl6YXpiLTloZWFPeTRUa0paeWltTG1Ub2RJeFdtdTNkMjNqY2xTZ2RB?oc=5"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBieFlLb2pyTWZGdHQ3NzR3NmJNXy12dnVZU1gzSXFyR2JKa3pta1JJOU9WTl9MNmFFcUlJTnZZeXZHWW53QjFRbV82UWRGOXVjY2FIQXFQNWdxN2VfejdnV0VFUXliOG1abDZ0RQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "不動産",
+      "headline": "碧桂園が海外債務の支払い停止",
+      "summary": "中国不動産大手の碧桂園が、海外債務の支払いを停止したと日本経済新聞が報じた。債務再編は行き詰まっている。国内では、空飛ぶクルマの離着陸場を巡る企業連携も発表された。",
+      "subs": [
+        {
+          "title": "西武・野村不動産、離着陸場の開発で連携",
+          "body": "ニッキンONLINEによると、西武グループと野村不動産は、空飛ぶクルマの実装に向けて、離着陸場の開発で連携する。"
+        },
+        {
+          "title": "住宅ローン、専門家が2028年を予測",
+          "body": "みんかぶは、専門家の見通しとして「固定4％より変動1.4％が有力」と紹介している。2028年の住宅ローン金利を予測した記事である。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zNl9uU0Z4Vi0xQ1JUVlY3YWFmbEl6RmRmSEpwcm9oZkw4aDFqWnlBOW1XMThzZDhpYnl6YTVnLWs3emtoMVZwTW1waUxkWVpQNEFfSzB2TTQxQVBsTmk1d09Va3Y3dFNHeHJWTQ?oc=5"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMUVnQURhX1Jwc2ZCdnRpalRSaFJpZ1RlTFZKNjF2Z1oyYUJ3eXplTFFEMVJVNU5DZGtSNkVMNXp4alZNQlp6MEItVkxaS1ROSmRReWx3?oc=5"
+        },
+        {
+          "name": "みんかぶ",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80aC05eG1IaXM2VFdMWkNqZTVIOVI3amZFTUIwM0pTdjFYQUxVVTUtM0NvTzMyVnBkdXM2UEsydTZDUGFENmFBN2NFMA?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "趣味・トレンド",
+      "headline": "小学生の流行語、1位はエッホエッホ",
+      "summary": "進研ゼミが発表した小学生の流行語で、1位は「エッホエッホ」、4位は「開示だな」だった。ゲームでは、Steamでインクリメンタルゲームが2.7倍に急増していると紹介されている。",
+      "subs": [
+        {
+          "title": "Steamでインクリメンタル急増",
+          "body": "Game*Sparkは、Steamでインクリメンタルゲームが2.7倍に急増したとして、もう一過性のブームではないと伝えている。"
+        },
+        {
+          "title": "中国の流行語は「トークン」",
+          "body": "Yahoo!ニュースによると、中国では「トークン」が今年の流行語になり、2026年を表す漢字は「智」だった。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSDVOWnRWRlZpVWhvTHNiN09rd2VwSW13eGxONHRNWndUSTRIdHFnbWVuMTYxUUEweHhNX1JXWklkWjJPUy1INENfTXhjbVR3N0VsTk5QT1V1Ti15WjducjRiLS01aEUtbXJrQktUUDA5dG1BYjdBZzlKelR0WkZHeUtSd2FHdw?oc=5"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05VEZTaHNBUW13RHRYcDVjTTNRYW94SlpEejR5WFppWTU5cE1BV1V3NUUweHltSXNaQ2gzS2JSODZwTEV6amlLSlF2Mk5nLUxOcWthaUdTS0pLa01RWDh6dmFDZGRlZw?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGNXh3MFhuRWc1cTN1dm5OVGgtVnE3Wnc5OWxtMmxfQmhiY3ZVdnctZnFTSk1jU0N2eENzWUxqRXJOc3RlR09OVEt5MjJibl9iT21oaHFIMmV1c3BibVZMTVBEUnlFR1R4S0QtOTRiVjhIN3RpVUtwQ0RLWE4zM0E?oc=5"
+        }
+      ]
+    }
+  ],
+  "script": [
+    [
+      "N",
+      "みなさん、おはようございます。2027年1月1日、金曜日。新しい年の最初の朝刊ラジオです。ナナミです。"
+    ],
+    [
+      "K",
+      "ケイタです。あけましておめでとうございます。今年もよろしくお願いします。"
+    ],
+    [
+      "N",
+      "まずは一般ニュース。首相が年頭所感を発表しました。不安を希望に変えていく一年にしたい、という考えを示したそうです。"
+    ],
+    [
+      "K",
+      "気になるのは天気ですね。読売新聞によると、1月1日から2日にかけて日本海側を中心に大雪が予想されています。"
+    ],
+    [
+      "N",
+      "北海道は猛吹雪の見通しで、Uターンラッシュへの影響も心配されています。福井県では、2日から大雪のおそれがあり、列車の運休や高速道路の通行止めも出る可能性があるとのことです。"
+    ],
+    [
+      "K",
+      "帰省の方は、最新の運行情報を確認してくださいね。それから、ウクライナでは新年の停戦が行われ、捕虜1400人が交換されたと時事ドットコムが伝えています。"
+    ],
+    [
+      "N",
+      "首相の所感のほか、自民党総裁選で、首相が無投票での再選を狙い、対立候補が現れるかが焦点だと共同通信が伝えています。"
+    ],
+    [
+      "K",
+      "新年早々、政治の動きも気になりますね。今年の注目点のひとつになりそうです。"
+    ],
+    [
+      "N",
+      "続いて、AI・テックです。中国が、AIの開発とリスク管理を対象にした法案の草案を公表したと、47NEWSが報じました。"
+    ],
+    [
+      "K",
+      "安全面の話題は、ほかにもありました。ロイターによると、マイクロソフトの幹部が、2027年までにAIの制御を失う深刻な事故が起こり得ると予測しています。医療面の進歩も見込まれるそうです。"
+    ],
+    [
+      "N",
+      "日本経済新聞の分析では、AI関連の災害の多くは人間の悪意が原因で、誤作動も多いとのこと。制御喪失は現実的なリスクとみられているそうです。"
+    ],
+    [
+      "K",
+      "便利な道具ほど、使い方が大事ということですね。年末年始は、AIとの付き合い方を考えるよい機会かもしれません。"
+    ],
+    [
+      "N",
+      "そうですね。安心して使える仕組みづくりが、世界的な課題になっているようです。では次へいきましょう。"
+    ],
+    [
+      "K",
+      "さて、不動産です。中国の不動産大手、碧桂園が、海外債務の支払いを停止したと日本経済新聞が報じました。債務再編は行き詰まっています。"
+    ],
+    [
+      "N",
+      "国内では、西武グループと野村不動産が、空飛ぶクルマの実装に向けて、離着陸場の開発で連携するそうです。"
+    ],
+    [
+      "K",
+      "空飛ぶクルマの発着場が、街のビルにできる日も近いかもしれませんね。住宅ローンでは、みんかぶが、専門家の見通しとして、固定4パーセントより変動1.4パーセントが有力、と紹介しています。2028年の金利を予測した記事です。"
+    ],
+    [
+      "N",
+      "最後は、趣味・トレンド。進研ゼミが発表した小学生の流行語、1位は、エッホエッホでした。4位には、開示だな、が入っています。"
+    ],
+    [
+      "K",
+      "エッホエッホ、聞くと思わず走りたくなりますよね。小学生の間で広まった言葉が、一年を振り返る定番になっているのがおもしろいところです。"
+    ],
+    [
+      "N",
+      "私も、つい口ずさんでしまいます。"
+    ],
+    [
+      "K",
+      "ゲームの話題では、Steamでインクリメンタルゲームが2.7倍に急増したと、Game*Sparkが伝えています。"
+    ],
+    [
+      "N",
+      "インクリメンタルは、数字がどんどん増えていくのを楽しむゲームのことです。もう一過性のブームではない、という内容でした。"
+    ],
+    [
+      "K",
+      "中国では、トークンが今年の流行語になり、2026年を表す漢字は、智、だったそうです。AIの一年を象徴していますね。"
+    ],
+    [
+      "N",
+      "というわけで、今朝のニュースは以上です。詳しくは下の朝刊でご覧ください。"
+    ],
+    [
+      "K",
+      "今年も、毎朝コンパクトに、その日の大事なニュースをお届けします。それでは、いってらっしゃい。"
+    ],
+    [
+      "N",
+      "いってらっしゃい。皆さんにとって、笑顔の多い、良い一年になりますように。"
+    ]
+  ]
+}
