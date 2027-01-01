@@ -1,0 +1,231 @@
+{
+ "date": "2027-01-02",
+ "articles": [
+  {
+   "category": "一般",
+   "headline": "北陸・東北・北海道で警報級の大雪の恐れ",
+   "summary": "北陸、東北、北海道を中心に、2日午後から3日にかけて警報級の大雪となる恐れがあります。24時間予想降雪量は多い所で北陸100センチ、東北・関東甲信・東海70センチ、北海道50センチで、交通障害に警戒が必要です。",
+   "subs": [
+    {
+     "title": "能登半島地震から3年、輪島で追悼式典",
+     "body": "能登半島地震から3年を迎え、石川県輪島市で追悼式典が開かれました。妻子4人を亡くした男性は、千枚田の復興に取り組むと話したと伝えられています。"
+    },
+    {
+     "title": "明治神宮で倒木、初詣客5人がけが",
+     "body": "明治神宮で強風により木が倒れ、初詣客が下敷きになり、5人がけがをしたと毎日新聞が報じています。"
+    },
+    {
+     "title": "北海道の新聞販売店火災、住民5人が死亡",
+     "body": "北海道の新聞販売店で起きた火災で、亡くなったのは住民の5人と判明したと読売新聞が伝えています。"
+    },
+    {
+     "title": "ロシアとウクライナ、一時停戦中に双方が違反を主張",
+     "body": "48時間の一時停戦中のロシアとウクライナは、双方が相手の停戦違反を主張しています。ウクライナでは6人が死亡したとみられると読売新聞が伝えています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "読売新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5reFByUmdLSTE2ZmIzelV5dFBYYzU2UFpoU2o2Njd5LUpteGlISHl4cVFLRnMwS0RiVVJVNzdpNGZfajFnUmtCU3FvaEhaTzZ3YjZ4cW1sT01RN2kwMVdxcTVjMlM2UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "AI・テック",
+   "headline": "AIレコーダーPlaudに不正アクセス、音声が漏洩",
+   "summary": "AIボイスレコーダー「Plaud」に不正アクセスがあり、音声や文字起こし、要約が第三者に漏れたとテクノエッジが報じています。会議や相談の記録を預けるサービスだけに、利用者は公式の案内を確認する必要があります。",
+   "subs": [
+    {
+     "title": "OpenAIとAnthropicが共同声明",
+     "body": "AIが暗号技術の弱点を発見したとして、OpenAIとAnthropicが共同声明を出したとASCII.jpが伝えています。AIの高い能力を安全にどう扱うかが問われています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo!ニュース（テクノエッジ）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvanpVSHhKWmtQLTlNVzI0RDFHYlk0bHk2b0F2TThqbnF1R19JeV84NEhheXpfZUY2SllLNmJrVkluSkdycUJFU1R4UlFHMUsyaDR5cndCcThLR2dHeUpJYW04VkRjTXVDR05uaE1VMVE5RXFqS1k0a2VURzdFZkk?oc=5"
+    },
+    {
+     "name": "ASCII.jp",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OFJPQ2l0NUlJNHROa09GaGppODduXzY0UGNQVjhNSmtFUWZCZmhyU3hYNE5nUmJzRnJZd29xcllMdFAtUmNCNFV3UlZPTjRtOWM0cjA4Y1g0dTA3S1oxaTktZHY0S2Y3Vkg0UVFXR2c?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "不動産",
+   "headline": "中国恒大の中核子会社が破産、広州地裁",
+   "summary": "経営破綻した中国恒大集団の中核子会社が、広州の裁判所から破産を宣告されたと共同通信などが報じています。この子会社は中国本土での住宅開発や不動産販売を担っていました。産経ニュースは負債を29兆円と伝えています。",
+   "subs": [
+    {
+     "title": "WealthParkに不正アクセス",
+     "body": "不動産管理のWealthParkに不正アクセスがあり、オーナーや居住者らの個人情報の一部が流出しました。管理画面とアプリは停止されています。"
+    },
+    {
+     "title": "米30年住宅ローン金利は7.25%",
+     "body": "米国の30年物住宅ローン金利は7.25%に上昇し、15週連続で7%台になったとBigGoファイナンスが伝えています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo!ニュース（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3dmVuS1FXR1JXVl9lVm9aZW5jSW5icS1XMW9nclJsMmJGd0xRUEpKX2J0QnA2WTFYd1Nja0huaEYyajh3Z0IzYXFMQ0dVY1JmSUNwN1IzMk5SNENINnlUcWQxME9nM0phaEhkVzEwb0hGZVA0cXlZaVNYRDBWMVU?oc=5"
+    },
+    {
+     "name": "産経ニュース",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14Sm42cEJ3bFFJQmw0dTF2ajJEWnhEZGU5dXdWanVkdF9HX2ZoQmY0cjZ0ZTQ0YmI5cWRoRkpBSFJvN21keG0tN1ZidXNaTXl3RXUzN093bXlJcjVvODBaTVVsUWlSOHFDaXI5WG9JenNqdjI4TGc?oc=5"
+    }
+   ]
+  },
+  {
+   "category": "趣味・トレンド",
+   "headline": "今年の漢字は「嵐」、新語・流行語も発表",
+   "summary": "今年の漢字は「嵐」となり、2026年の新語・流行語には「りくりゅう」「〇〇疲れ」「ギュられる」が選ばれたと時事ドットコムが伝えています。年末年始に、この一年を振り返る話題です。",
+   "subs": [
+    {
+     "title": "スクイーズが大人の趣味に",
+     "body": "子どものおもちゃだったスクイーズが「大人の趣味」になり、その中身に変化が起きていると朝日新聞が取り上げています。"
+    },
+    {
+     "title": "しぶんぎ座流星群は4日未明が見頃",
+     "body": "しぶんぎ座流星群が4日未明から明け方に見頃を迎えます。東京・名古屋・大阪など太平洋側は晴れる見込みと愛媛新聞が伝えています。"
+    }
+   ],
+   "sources": [
+    {
+     "name": "時事ドットコム",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWR6S1pSZWVLdTRPWndsMmQtSFlVT25qaHM5TDJRZW1Lc0c5czQydFFoYXBrY2ZQOS03ZU9jUlI1NWtZMmpXbUlVYlhjNmZPZkE2UGU4aU9ZYkduWDFQVmhmdnVXZnkxd0ZjZmtEVVdmZTF0NzBYaUpob0hoSlluTmQybGR4M3JMTXNDSWxYYXE?oc=5"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcXVUbmJLZTRTNFp6S042R3plUEJ0V1VBcDNEQ1pGcVZXaE5ET0k3cERoVTl1N2Q3azhOdDdXc1hXZU9oOVlLNklXNGFGdUdtbk1xc3hFX0stMExiTGVyZkVxa3JFM2c?oc=5"
+    }
+   ]
+  }
+ ],
+ "script": [
+  [
+   "N",
+   "みなさん、おはようございます。2027年1月2日、土曜日。朝刊ラジオです。ナナミです。"
+  ],
+  [
+   "K",
+   "ケイタです。お正月の二日目ですね。おせちに飽きてきた頃でしょうか。"
+  ],
+  [
+   "N",
+   "さっそく一般ニュースから。北陸、東北、北海道を中心に、警報級の大雪の恐れがあります。"
+  ],
+  [
+   "K",
+   "期間は2日の午後6時から3日の午後6時までです。24時間の予想降雪量は、多い所で北陸が100センチ。東北、関東甲信、東海が70センチ、北海道が50センチとされています。"
+  ],
+  [
+   "K",
+   "雪に慣れていない地域では、少しの積雪でも電車や道路に影響が出やすいので、時間に余裕を持ちたいところです。"
+  ],
+  [
+   "N",
+   "帰省や初売りで出かける人も多い時期ですから、交通障害には十分な注意が必要ですね。"
+  ],
+  [
+   "K",
+   "お出かけ前に最新の運行情報を確認しましょう。もうひとつ、能登半島地震から3年になり、石川県輪島市で追悼式典が開かれました。"
+  ],
+  [
+   "N",
+   "妻子4人を亡くした男性が、千枚田の復興に取り組むと話したそうです。"
+  ],
+  [
+   "N",
+   "北海道の新聞販売店で起きた火災では、亡くなったのは住民の5人と分かりました。心からお悔やみ申し上げます。"
+  ],
+  [
+   "K",
+   "ロシアとウクライナは48時間の一時停戦中ですが、双方が相手の違反を主張しています。ウクライナでは6人が死亡したとみられるそうです。"
+  ],
+  [
+   "N",
+   "また、明治神宮では強風で木が倒れ、初詣客5人がけがをしたと報じられています。"
+  ],
+  [
+   "N",
+   "続いてAI・テックです。AIボイスレコーダーのプラウドに不正アクセスがあり、音声や文字起こし、要約が第三者に漏れたと伝えられています。"
+  ],
+  [
+   "K",
+   "会議や相談の内容を預けているサービスですから、影響が気になりますね。利用している人は、公式の案内を確認してください。"
+  ],
+  [
+   "K",
+   "便利な道具ほど、預ける情報の扱いには気をつけたいですね。"
+  ],
+  [
+   "N",
+   "それから、オープンエーアイとアンソロピックが共同声明を出しました。AIが暗号技術の弱点を発見した、という内容です。"
+  ],
+  [
+   "K",
+   "AIの能力が高まるほど、安全な使い方が大事になる、ということでしょうね。"
+  ],
+  [
+   "N",
+   "次は不動産です。経営破綻した中国の恒大集団の中核子会社が、広州の裁判所から破産を宣告されました。"
+  ],
+  [
+   "K",
+   "この会社は、中国本土での住宅開発や不動産販売を担っていました。産経ニュースは、負債を29兆円と伝えています。"
+  ],
+  [
+   "N",
+   "恒大集団は、すでに経営破綻している会社です。今回はその中核にあたる子会社の話ですね。"
+  ],
+  [
+   "K",
+   "国内の話もあります。不動産管理のウェルスパークに不正アクセスがあり、オーナーや居住者の個人情報の一部が流出しました。管理画面とアプリは停止されています。"
+  ],
+  [
+   "K",
+   "海外の話では、アメリカの30年物の住宅ローン金利が7.25パーセントに上昇し、15週連続で7パーセント台だそうです。"
+  ],
+  [
+   "N",
+   "住宅ローン金利の動きは、住宅を買う人の負担に直結しますから、これからも注目していきたいですね。"
+  ],
+  [
+   "K",
+   "国内外の不動産ニュースから目が離せない年明けになりました。"
+  ],
+  [
+   "N",
+   "最後は趣味・トレンドです。今年の漢字は「嵐」になりました。"
+  ],
+  [
+   "K",
+   "2026年の新語・流行語には、「りくりゅう」「〇〇疲れ」「ギュられる」が選ばれています。振り返ると、いろいろありましたね。"
+  ],
+  [
+   "N",
+   "年の瀬に流行語を見ると、この一年が思い出されますよね。"
+  ],
+  [
+   "N",
+   "朝日新聞は、子どものおもちゃだったスクイーズが、大人の趣味になっていると取り上げています。"
+  ],
+  [
+   "K",
+   "それと、4日の未明から明け方は、しぶんぎ座流星群が見頃です。東京、名古屋、大阪など太平洋側は晴れる見込みだそうです。寒さ対策をして、空を見上げてみてください。"
+  ],
+  [
+   "N",
+   "以上、朝刊ラジオでした。詳しくは下の朝刊で、ご覧くださいね。"
+  ],
+  [
+   "K",
+   "雪の地域の人は、くれぐれも気をつけて。"
+  ],
+  [
+   "N",
+   "それでは、いってらっしゃい。"
+  ]
+ ]
+}
