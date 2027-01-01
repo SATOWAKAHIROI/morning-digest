@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 1月2日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2027年1月2日（土）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>北陸・東北・北海道で警報級の大雪の恐れ</h2><p>北陸、東北、北海道を中心に、2日午後から3日にかけて警報級の大雪となる恐れがあります。24時間予想降雪量は多い所で北陸100センチ、東北・関東甲信・東海70センチ、北海道50センチで、交通障害に警戒が必要です。</p><h3>能登半島地震から3年、輪島で追悼式典</h3><p>能登半島地震から3年を迎え、石川県輪島市で追悼式典が開かれました。妻子4人を亡くした男性は、千枚田の復興に取り組むと話したと伝えられています。</p><h3>明治神宮で倒木、初詣客5人がけが</h3><p>明治神宮で強風により木が倒れ、初詣客が下敷きになり、5人がけがをしたと毎日新聞が報じています。</p><h3>北海道の新聞販売店火災、住民5人が死亡</h3><p>北海道の新聞販売店で起きた火災で、亡くなったのは住民の5人と判明したと読売新聞が伝えています。</p><h3>ロシアとウクライナ、一時停戦中に双方が違反を主張</h3><p>48時間の一時停戦中のロシアとウクライナは、双方が相手の停戦違反を主張しています。ウクライナでは6人が死亡したとみられると読売新聞が伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5reFByUmdLSTE2ZmIzelV5dFBYYzU2UFpoU2o2Njd5LUpteGlISHl4cVFLRnMwS0RiVVJVNzdpNGZfajFnUmtCU3FvaEhaTzZ3YjZ4cW1sT01RN2kwMVdxcTVjMlM2UQ?oc=5">読売新聞</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>AIレコーダーPlaudに不正アクセス、音声が漏洩</h2><p>AIボイスレコーダー「Plaud」に不正アクセスがあり、音声や文字起こし、要約が第三者に漏れたとテクノエッジが報じています。会議や相談の記録を預けるサービスだけに、利用者は公式の案内を確認する必要があります。</p><h3>OpenAIとAnthropicが共同声明</h3><p>AIが暗号技術の弱点を発見したとして、OpenAIとAnthropicが共同声明を出したとASCII.jpが伝えています。AIの高い能力を安全にどう扱うかが問われています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBvanpVSHhKWmtQLTlNVzI0RDFHYlk0bHk2b0F2TThqbnF1R19JeV84NEhheXpfZUY2SllLNmJrVkluSkdycUJFU1R4UlFHMUsyaDR5cndCcThLR2dHeUpJYW04VkRjTXVDR05uaE1VMVE5RXFqS1k0a2VURzdFZkk?oc=5">Yahoo!ニュース（テクノエッジ）</a>、<a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE51OFJPQ2l0NUlJNHROa09GaGppODduXzY0UGNQVjhNSmtFUWZCZmhyU3hYNE5nUmJzRnJZd29xcllMdFAtUmNCNFV3UlZPTjRtOWM0cjA4Y1g0dTA3S1oxaTktZHY0S2Y3Vkg0UVFXR2c?oc=5">ASCII.jp</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>中国恒大の中核子会社が破産、広州地裁</h2><p>経営破綻した中国恒大集団の中核子会社が、広州の裁判所から破産を宣告されたと共同通信などが報じています。この子会社は中国本土での住宅開発や不動産販売を担っていました。産経ニュースは負債を29兆円と伝えています。</p><h3>WealthParkに不正アクセス</h3><p>不動産管理のWealthParkに不正アクセスがあり、オーナーや居住者らの個人情報の一部が流出しました。管理画面とアプリは停止されています。</p><h3>米30年住宅ローン金利は7.25%</h3><p>米国の30年物住宅ローン金利は7.25%に上昇し、15週連続で7%台になったとBigGoファイナンスが伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFA3dmVuS1FXR1JXVl9lVm9aZW5jSW5icS1XMW9nclJsMmJGd0xRUEpKX2J0QnA2WTFYd1Nja0huaEYyajh3Z0IzYXFMQ0dVY1JmSUNwN1IzMk5SNENINnlUcWQxME9nM0phaEhkVzEwb0hGZVA0cXlZaVNYRDBWMVU?oc=5">Yahoo!ニュース（共同通信）</a>、<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE14Sm42cEJ3bFFJQmw0dTF2ajJEWnhEZGU5dXdWanVkdF9HX2ZoQmY0cjZ0ZTQ0YmI5cWRoRkpBSFJvN21keG0tN1ZidXNaTXl3RXUzN093bXlJcjVvODBaTVVsUWlSOHFDaXI5WG9JenNqdjI4TGc?oc=5">産経ニュース</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>今年の漢字は「嵐」、新語・流行語も発表</h2><p>今年の漢字は「嵐」となり、2026年の新語・流行語には「りくりゅう」「〇〇疲れ」「ギュられる」が選ばれたと時事ドットコムが伝えています。年末年始に、この一年を振り返る話題です。</p><h3>スクイーズが大人の趣味に</h3><p>子どものおもちゃだったスクイーズが「大人の趣味」になり、その中身に変化が起きていると朝日新聞が取り上げています。</p><h3>しぶんぎ座流星群は4日未明が見頃</h3><p>しぶんぎ座流星群が4日未明から明け方に見頃を迎えます。東京・名古屋・大阪など太平洋側は晴れる見込みと愛媛新聞が伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWR6S1pSZWVLdTRPWndsMmQtSFlVT25qaHM5TDJRZW1Lc0c5czQydFFoYXBrY2ZQOS03ZU9jUlI1NWtZMmpXbUlVYlhjNmZPZkE2UGU4aU9ZYkduWDFQVmhmdnVXZnkxd0ZjZmtEVVdmZTF0NzBYaUpob0hoSlluTmQybGR4M3JMTXNDSWxYYXE?oc=5">時事ドットコム</a>、<a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tcXVUbmJLZTRTNFp6S042R3plUEJ0V1VBcDNEQ1pGcVZXaE5ET0k3cERoVTl1N2Q3azhOdDdXc1hXZU9oOVlLNklXNGFGdUdtbk1xc3hFX0stMExiTGVyZkVxa3JFM2c?oc=5">朝日新聞</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 1月2日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
