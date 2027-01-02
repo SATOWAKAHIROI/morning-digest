@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-03",
+  "articles": [
+    {
+      "category": "一般",
+      "headline": "イラン情勢緊迫、中東で死者相次ぐ",
+      "summary": "47NEWSは速報で、イランの死者が161人、負傷者が760人超に上ったと伝えました。サウジアラビアの首都リヤドでは、イランの弾道ミサイル迎撃で落下した破片により12人が死亡したと報じられています。",
+      "subs": [
+        {
+          "title": "ホルムズ海峡、米軍が船舶支援を停止",
+          "body": "テレビ朝日は、米軍がホルムズ海峡を通過する船舶への支援を停止し、カタールとオマーンでは船舶に港湾からの退去命令が出たと伝えています。詳しい経緯は今後の続報で確認が必要です。"
+        },
+        {
+          "title": "北海道・稚内で大雪、孤立状態に",
+          "body": "Yahoo!ニュースは、雪に埋もれた車から70代の遺体が見つかったと報じました。北海道新聞は、玄関が雪に埋まり外に出られない住民が続出し、市が除雪に着手できていないと伝えています。"
+        },
+        {
+          "title": "皇居で新年一般参賀、約6万人",
+          "body": "FNNプライムオンラインによると、天皇陛下は「安らかで良い年に」と新年のおことばを述べ、約6万人が訪れました。皇宮警察の儀仗に、女性が初めて起用されました。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xTzhMa1k2emY0TkQtUDR4MFhDTmhQYm42QnI4T3JBZVRDQmtuQnJ4RFFYZlpUNVVZWmtjNi1PQXI5bDZ3TWlpQUlDcw?oc=5"
+        },
+        {
+          "name": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGYjRQOXhlbEhmNlNtVU04aVBDd01pbDZ5eVk5bVUzRngtU2tyTm1FRXBpeGFMZTIwd2kwcmNpS0tFOVJLTzNuak9icnRnb1dmQWRQWXd6UTl3ekEtZGF3TDlkV0docFVDRnBWMl9TOU1QTzhFM29GOE5B?oc=5"
+        },
+        {
+          "name": "北海道新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MUnd6WTdjM0FCYmVlbXQ1NHJhMklPYjRTaUtqT2xYQzV3SzJWUDU1NlNRZ24xUzhQVXdEbEMzdWF3Q1VydGk4OWkwWkpfS2ZqQ2hLdFJpczJUdw?oc=5"
+        },
+        {
+          "name": "FNNプライムオンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NOWpXVk9kR2t1cTJRdno2SVdfbWpJSVo0cXdneGNkSzRDT2hVcjN4UVZlOHE3VlE5a3FiV1V2dmhHR3RVM2U4MW5EczFvUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "AI・テック",
+      "headline": "CESが6日開幕、フィジカルAIに注目",
+      "summary": "日本経済新聞は、世界最大級のテック展示会CESが6日に開幕し、現実の機械を動かすフィジカルAIの実装を各社が競うと伝えました。NVIDIAのフアン氏も登壇する予定です。",
+      "subs": [
+        {
+          "title": "ブロードコム、AI売上高目標を引き上げ",
+          "body": "BigGoファイナンスは、ブロードコムが2027年のAI売上高目標を1,250億ドルに引き上げ、競合との差を広げると報じています。一報のみの情報で、詳細は発表の確認が必要です。"
+        },
+        {
+          "title": "米国の「蒸留」対策が効果か",
+          "body": "エクサウィザーズのコラムは、巨額のAI投資が中国勢の追随を阻む壁になる可能性と、効果を上げ始めた米国の蒸留対策を取り上げています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qdEtsbU9wZnRaV3lUWmRYeGVRWUF2NElleTlycFZfSV9jRWxRS0RqdUJJTzQzSE9UamtJMzkwRHlIRDRlM3dRTzNSLVo2c2lOYlJZbE1vMTg0ODBjS3N4U0I1U2swYjl6bDN3Rw?oc=5"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhZkRRY0I4LXJwWFVSYi14UmdGaGFUV1l2OGszRHEwQ0hlOHhCU1VqMGVaRXliVUxQM1IzZmRSZUVmLWJGUmRJT011OFM1VUZJb21pdjk0a3VZZGVha1JfQ2NiU2ZDNWtkZFdfbTQ5ejRtcWtW?oc=5"
+        },
+        {
+          "name": "エクサウィザーズ",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XcHBGSjNIMWgxZW5kMUUwLUluYm50UkwtNzJzbHBlc2tNMTNEWGNnNjFkUkdVdC15b0JTXzRlZG9LbjA3aVNzakdoT0ZJVW5NUFZCSGN4TFpNMUxjckFQOG5CMWNUZw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "不動産",
+      "headline": "住宅ローン軽減策、固定と変動を変更容易に",
+      "summary": "山陽新聞は、住宅ローンの軽減策が強化され、固定金利と変動金利を変更しやすくする方向だと伝えました。金利上昇への不安に対応する動きとみられます。",
+      "subs": [
+        {
+          "title": "米の住宅ローン金利、7％超え",
+          "body": "山陽新聞は、米国の住宅ローン金利が30年固定で7％を超え、政権にとって痛手になっていると報じています。"
+        },
+        {
+          "title": "環境認証で築古ビルの賃料上昇",
+          "body": "ニッキンONLINEは、環境不動産認証を取得すると賃料が高まり、築古ビルで効果が広がっているという、estieの共同分析を伝えています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MUzhNQkZncE1ZOG0tWXV6N3RWaXM3ZklFVEZudFNzcG15R0c3YnFRYjQxNFI4b2UxWDNPVzhjeHVYM3pVY1ZkTkRYVTJKRzdMbFl5cHlVeTN3ZDVqQlZrSExESHZyLWRwQVY1Xzhqdw?oc=5"
+        },
+        {
+          "name": "山陽新聞（米金利）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuM1JVTDM3bG1qRkxyUUpWU2JkSi1hR05zMmFWNTlNeDJYUEg5NjZJNGFHRWJIdmg2dm5QRW5sTUYzVFh3d0w2RkJzZzNkM0RxeGNIcEZQd2N5UEJNTHhIdVBzZw?oc=5"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sWVpROE9zQXVWSDRveDNZS201UVkwZkMzSjdYR05QdFVOMFpadi1hakRnNllKZGR2NXREcnJYeFBCajdnckRsSjBvaVYzdmhaQ1R5bHpB?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "趣味・トレンド",
+      "headline": "ロープロファイルのスニーカーが人気",
+      "summary": "@DIMEは、レトロなスポーツテイストが人気のロープロファイルが、新たなスニーカーブームを牽引していると紹介しています。2027年のトレンド予測の一つです。",
+      "subs": [
+        {
+          "title": "2人乗りのスズキ新型スペーシアベース",
+          "body": "CAR CARE PLUSは、2人乗りに割り切った新型スペーシアベースが、秘密基地のような趣味の車として大きな反響を呼んでいると伝えています。"
+        },
+        {
+          "title": "「背徳グルメ」が再ブーム",
+          "body": "ananは、アップデートされた背徳グルメが女性も夢中にさせていると、TREND AWARD 2026のフード部門として紹介しています。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "@DIME",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1faVJuSDJkVlR3MmhSc2IwVUNrMGxZaFRzYnhLbUtpb0ptZFNIUVZWOFQzY0dvQXk3eW1FQ1JNNEMyQmN1?oc=5"
+        },
+        {
+          "name": "CAR CARE PLUS",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GNUZRX05JZE1MaF96UWhXVmcyVUNfTGIwTXBEU3pmWE1zZlg1Q2x0aUs1QWt2RmQteTVIUFVHSlFEWkxGODktejAwZWstWTYyRkJDbjBuUjZTZ3YyS3FNTnFR?oc=5"
+        },
+        {
+          "name": "anan",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03bmkycHZmbmhRaUgtOGxpWVYyTFBwQW51LTM0V2NTOVRobGoxaG9OdUhFbks2VDNkTTNXdEdyX2JXd3lRRG4yWF9vTEdWVkNCZmNZ?oc=5"
+        }
+      ]
+    }
+  ],
+  "script": [
+    [
+      "N",
+      "おはようございます、ナナミです。1月3日、日曜日の朝刊ラジオです。"
+    ],
+    [
+      "K",
+      "ケイタです。お正月三が日の最終日ですね。お餅は食べすぎていませんか。"
+    ],
+    [
+      "N",
+      "今朝も4つの分野から、気になるニュースを5分ほどでお届けします。"
+    ],
+    [
+      "N",
+      "ちょっと食べすぎました。さっそく一般のニュースから。中東の情勢が緊迫しています。"
+    ],
+    [
+      "K",
+      "通信社の速報では、イランの死者が161人、負傷者が760人を超えたと伝えられています。"
+    ],
+    [
+      "N",
+      "サウジアラビアの首都リヤドでも、イランの弾道ミサイルを迎撃した際の破片が落ちて、12人が亡くなったと報じられています。"
+    ],
+    [
+      "K",
+      "さらに、アメリカ軍がホルムズ海峡を通る船への支援を止めて、カタールとオマーンでは船に港から出るよう命令が出たそうです。詳しい経緯は続報を待ちたいところです。"
+    ],
+    [
+      "N",
+      "エネルギーの輸送にも関わる海峡なので、世界の動きから目が離せません。"
+    ],
+    [
+      "K",
+      "数字は報道の時点のものなので、今後変わる可能性があります。落ち着いて最新の情報を見ていきましょう。"
+    ],
+    [
+      "N",
+      "国内では、北海道の稚内で大雪の被害が続いています。雪に埋もれた車から70代の方が亡くなっているのが見つかりました。"
+    ],
+    [
+      "K",
+      "玄関が雪で埋まって外に出られない人も多く、市は除雪に着手できていないそうです。帰省の方は最新の交通情報を確認してください。"
+    ],
+    [
+      "N",
+      "暖房の使い方や、雪下ろしの際の事故にも、どうか気をつけてくださいね。"
+    ],
+    [
+      "N",
+      "皇居では新年の一般参賀があり、約6万人が訪れました。天皇陛下は、安らかで良い年に、とおことばを述べられました。"
+    ],
+    [
+      "K",
+      "続いてAI・テックです。世界最大級のテック展示会CESが、6日にアメリカで開幕します。"
+    ],
+    [
+      "N",
+      "今年の注目は、ロボットなど現実の機械を動かすフィジカルAI。各社が実際に使える形を競う見通しで、エヌビディアのフアンさんも登壇する予定です。"
+    ],
+    [
+      "K",
+      "半導体のブロードコムは、2027年のAI関連の売上目標を1,250億ドルに引き上げたと報じられています。ただ、これは一つの報道なので、正式な発表も確認したいですね。"
+    ],
+    [
+      "N",
+      "AIを巡っては、アメリカの蒸留への対策が効果を上げ始めた、という解説記事も出ています。"
+    ],
+    [
+      "K",
+      "巨額の投資が、他国の追随を阻む壁になるかどうかも論点だそうです。"
+    ],
+    [
+      "K",
+      "蒸留というのは、高性能なAIの答えを使って別のAIを育てる手法のことです。"
+    ],
+    [
+      "N",
+      "次は不動産です。住宅ローンの負担を軽くする対策が強化され、固定金利と変動金利を変えやすくする方向だと伝えられています。"
+    ],
+    [
+      "K",
+      "金利が上がるなかで、借りている人の不安に応える動きでしょうね。"
+    ],
+    [
+      "N",
+      "これから家を買う人にも、すでに返済中の人にも、関わる話ですよね。"
+    ],
+    [
+      "N",
+      "アメリカでは、住宅ローンの30年固定金利が7パーセントを超えて、政権にとって痛手になっているそうです。"
+    ],
+    [
+      "K",
+      "また、環境に配慮したビルの認証を取ると、築年数が古いビルでも賃料が高まる、という分析も出ています。"
+    ],
+    [
+      "N",
+      "環境への配慮が、お金の面でも評価されるということですね。"
+    ],
+    [
+      "N",
+      "最後は趣味・トレンド。いま人気なのが、底が薄いロープロファイルのスニーカーです。レトロなスポーツテイストが支持されているそうです。"
+    ],
+    [
+      "K",
+      "くるぶしが軽くなるのがいいですね。車では、2人乗りに割り切った新型スペーシアベースが、秘密基地みたいだと反響を呼んでいます。"
+    ],
+    [
+      "N",
+      "2人乗りに絞るなんて、思い切った設計ですね。"
+    ],
+    [
+      "N",
+      "グルメでは、背徳グルメが再ブーム。女性も夢中だそうです。お正月明けのダイエットとは相性が悪そうですね。"
+    ],
+    [
+      "K",
+      "ほどほどに楽しみましょう。以上、今朝のダイジェストでした。"
+    ],
+    [
+      "N",
+      "詳しくは下の朝刊でご覧ください。それでは、いってらっしゃい。"
+    ]
+  ]
+}
