@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe4">
+<meta name="robots" content="noindex, nofollow">
+<title>モーニング・ダイジェスト 1月3日</title>
+<style>
+  :root { --paper:#f4efe4; --ink:#1d1b17; --sub:#6b6457; --rule:#1d1b17; --accent:#b3261e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.75; }
+  .wrap { max-width:680px; margin:0 auto; padding:16px 18px 48px; padding-top:max(16px, env(safe-area-inset-top)); }
+  header { text-align:center; border-bottom:3px double var(--rule); padding-bottom:8px; }
+  .masthead { font-size:34px; font-weight:800; letter-spacing:.08em; margin:4px 0 0; }
+  .dateline { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--sub);
+    border-top:1px solid var(--rule); margin-top:6px; padding-top:4px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .radio { position:sticky; top:0; z-index:2; background:var(--ink); color:var(--paper);
+    border-radius:14px; padding:14px 16px; margin:16px 0 20px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+  .radio-row { display:flex; align-items:center; gap:14px; }
+  .play { width:56px; height:56px; border-radius:50%; border:0; background:var(--accent); color:#fff;
+    font-size:22px; flex:none; cursor:pointer; }
+  .radio-title { font-weight:700; font-size:16px; }
+  .radio-sub { font-size:12px; opacity:.75; }
+  .bar { height:6px; background:rgba(255,255,255,.2); border-radius:3px; margin-top:12px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent); }
+  .speed { margin-left:auto; background:none; border:1px solid rgba(255,255,255,.4); color:inherit;
+    border-radius:999px; padding:6px 12px; font-size:13px; }
+  .section { margin-top:26px; }
+  .kicker { display:inline-block; background:var(--ink); color:var(--paper); font-size:12px; padding:2px 10px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; letter-spacing:.1em; }
+  h2 { font-size:22px; line-height:1.4; margin:8px 0 6px; }
+  h3 a { color:inherit; }
+  h3 { font-size:17px; line-height:1.45; margin:16px 0 4px; border-left:4px solid var(--accent); padding-left:8px; }
+  p { margin:4px 0 8px; font-size:15.5px; }
+  .top h2 { font-size:26px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:22px 0 0; }
+  .src { font-size:11.5px; color:var(--sub); font-family:-apple-system,"Hiragino Sans",sans-serif; }
+  .src a, .past a { color:var(--sub); }
+  .past { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; }
+  footer { margin-top:32px; font-size:11.5px; color:var(--sub); border-top:3px double var(--rule); padding-top:8px;
+    font-family:-apple-system,"Hiragino Sans",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="masthead">朝刊ダイジェスト</div>
+    <div class="dateline"><span>2027年1月3日（日）</span><span>一般・AI・テック・不動産・趣味・トレンド</span></div>
+  </header>
+  <div class="radio">
+    <div class="radio-row">
+      <button class="play" id="play" aria-label="再生">▶</button>
+      <div>
+        <div class="radio-title">モーニング・ダイジェスト</div>
+        <div class="radio-sub" id="time">ナナミ＆ケイタ ・ 約4分</div>
+      </div>
+      <button class="speed" id="speed">1.0x</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <audio id="audio" src="radio.mp3" preload="metadata"></audio>
+  </div>
+  <section class="section top"><span class="kicker">一般</span><h2>イラン情勢緊迫、中東で死者相次ぐ</h2><p>47NEWSは速報で、イランの死者が161人、負傷者が760人超に上ったと伝えました。サウジアラビアの首都リヤドでは、イランの弾道ミサイル迎撃で落下した破片により12人が死亡したと報じられています。</p><h3>ホルムズ海峡、米軍が船舶支援を停止</h3><p>テレビ朝日は、米軍がホルムズ海峡を通過する船舶への支援を停止し、カタールとオマーンでは船舶に港湾からの退去命令が出たと伝えています。詳しい経緯は今後の続報で確認が必要です。</p><h3>北海道・稚内で大雪、孤立状態に</h3><p>Yahoo!ニュースは、雪に埋もれた車から70代の遺体が見つかったと報じました。北海道新聞は、玄関が雪に埋まり外に出られない住民が続出し、市が除雪に着手できていないと伝えています。</p><h3>皇居で新年一般参賀、約6万人</h3><p>FNNプライムオンラインによると、天皇陛下は「安らかで良い年に」と新年のおことばを述べ、約6万人が訪れました。皇宮警察の儀仗に、女性が初めて起用されました。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xTzhMa1k2emY0TkQtUDR4MFhDTmhQYm42QnI4T3JBZVRDQmtuQnJ4RFFYZlpUNVVZWmtjNi1PQXI5bDZ3TWlpQUlDcw?oc=5">47NEWS</a>、<a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBGYjRQOXhlbEhmNlNtVU04aVBDd01pbDZ5eVk5bVUzRngtU2tyTm1FRXBpeGFMZTIwd2kwcmNpS0tFOVJLTzNuak9icnRnb1dmQWRQWXd6UTl3ekEtZGF3TDlkV0docFVDRnBWMl9TOU1QTzhFM29GOE5B?oc=5">テレ朝NEWS</a>、<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MUnd6WTdjM0FCYmVlbXQ1NHJhMklPYjRTaUtqT2xYQzV3SzJWUDU1NlNRZ24xUzhQVXdEbEMzdWF3Q1VydGk4OWkwWkpfS2ZqQ2hLdFJpczJUdw?oc=5">北海道新聞デジタル</a>、<a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NOWpXVk9kR2t1cTJRdno2SVdfbWpJSVo0cXdneGNkSzRDT2hVcjN4UVZlOHE3VlE5a3FiV1V2dmhHR3RVM2U4MW5EczFvUQ?oc=5">FNNプライムオンライン</a></p></section><hr><section class="section"><span class="kicker">AI・テック</span><h2>CESが6日開幕、フィジカルAIに注目</h2><p>日本経済新聞は、世界最大級のテック展示会CESが6日に開幕し、現実の機械を動かすフィジカルAIの実装を各社が競うと伝えました。NVIDIAのフアン氏も登壇する予定です。</p><h3>ブロードコム、AI売上高目標を引き上げ</h3><p>BigGoファイナンスは、ブロードコムが2027年のAI売上高目標を1,250億ドルに引き上げ、競合との差を広げると報じています。一報のみの情報で、詳細は発表の確認が必要です。</p><h3>米国の「蒸留」対策が効果か</h3><p>エクサウィザーズのコラムは、巨額のAI投資が中国勢の追随を阻む壁になる可能性と、効果を上げ始めた米国の蒸留対策を取り上げています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1qdEtsbU9wZnRaV3lUWmRYeGVRWUF2NElleTlycFZfSV9jRWxRS0RqdUJJTzQzSE9UamtJMzkwRHlIRDRlM3dRTzNSLVo2c2lOYlJZbE1vMTg0ODBjS3N4U0I1U2swYjl6bDN3Rw?oc=5">日本経済新聞</a>、<a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBhZkRRY0I4LXJwWFVSYi14UmdGaGFUV1l2OGszRHEwQ0hlOHhCU1VqMGVaRXliVUxQM1IzZmRSZUVmLWJGUmRJT011OFM1VUZJb21pdjk0a3VZZGVha1JfQ2NiU2ZDNWtkZFdfbTQ5ejRtcWtW?oc=5">BigGo ファイナンス</a>、<a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XcHBGSjNIMWgxZW5kMUUwLUluYm50UkwtNzJzbHBlc2tNMTNEWGNnNjFkUkdVdC15b0JTXzRlZG9LbjA3aVNzakdoT0ZJVW5NUFZCSGN4TFpNMUxjckFQOG5CMWNUZw?oc=5">エクサウィザーズ</a></p></section><hr><section class="section"><span class="kicker">不動産</span><h2>住宅ローン軽減策、固定と変動を変更容易に</h2><p>山陽新聞は、住宅ローンの軽減策が強化され、固定金利と変動金利を変更しやすくする方向だと伝えました。金利上昇への不安に対応する動きとみられます。</p><h3>米の住宅ローン金利、7％超え</h3><p>山陽新聞は、米国の住宅ローン金利が30年固定で7％を超え、政権にとって痛手になっていると報じています。</p><h3>環境認証で築古ビルの賃料上昇</h3><p>ニッキンONLINEは、環境不動産認証を取得すると賃料が高まり、築古ビルで効果が広がっているという、estieの共同分析を伝えています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5MUzhNQkZncE1ZOG0tWXV6N3RWaXM3ZklFVEZudFNzcG15R0c3YnFRYjQxNFI4b2UxWDNPVzhjeHVYM3pVY1ZkTkRYVTJKRzdMbFl5cHlVeTN3ZDVqQlZrSExESHZyLWRwQVY1Xzhqdw?oc=5">山陽新聞</a>、<a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuM1JVTDM3bG1qRkxyUUpWU2JkSi1hR05zMmFWNTlNeDJYUEg5NjZJNGFHRWJIdmg2dm5QRW5sTUYzVFh3d0w2RkJzZzNkM0RxeGNIcEZQd2N5UEJNTHhIdVBzZw?oc=5">山陽新聞（米金利）</a>、<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sWVpROE9zQXVWSDRveDNZS201UVkwZkMzSjdYR05QdFVOMFpadi1hakRnNllKZGR2NXREcnJYeFBCajdnckRsSjBvaVYzdmhaQ1R5bHpB?oc=5">ニッキンONLINE</a></p></section><hr><section class="section"><span class="kicker">趣味・トレンド</span><h2>ロープロファイルのスニーカーが人気</h2><p>@DIMEは、レトロなスポーツテイストが人気のロープロファイルが、新たなスニーカーブームを牽引していると紹介しています。2027年のトレンド予測の一つです。</p><h3>2人乗りのスズキ新型スペーシアベース</h3><p>CAR CARE PLUSは、2人乗りに割り切った新型スペーシアベースが、秘密基地のような趣味の車として大きな反響を呼んでいると伝えています。</p><h3>「背徳グルメ」が再ブーム</h3><p>ananは、アップデートされた背徳グルメが女性も夢中にさせていると、TREND AWARD 2026のフード部門として紹介しています。</p><p class="src">出典：<a href="https://news.google.com/rss/articles/CBMiREFVX3lxTE1faVJuSDJkVlR3MmhSc2IwVUNrMGxZaFRzYnhLbUtpb0ptZFNIUVZWOFQzY0dvQXk3eW1FQ1JNNEMyQmN1?oc=5">@DIME</a>、<a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GNUZRX05JZE1MaF96UWhXVmcyVUNfTGIwTXBEU3pmWE1zZlg1Q2x0aUs1QWt2RmQteTVIUFVHSlFEWkxGODktejAwZWstWTYyRkJDbjBuUjZTZ3YyS3FNTnFR?oc=5">CAR CARE PLUS</a>、<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE03bmkycHZmbmhRaUgtOGxpWVYyTFBwQW51LTM0V2NTOVRobGoxaG9OdUhFbks2VDNkTTNXdEdyX2JXd3lRRG4yWF9vTEdWVkNCZmNZ?oc=5">anan</a></p></section>
+  <footer>
+    <div class="past">過去の版：まだありません</div>
+    <p>Claudeが夜間に収集・要約し、自動で作成しています。内容は必ず出典で確認してください。</p>
+  </footer>
+</div>
+<script>
+{
+  const a = document.getElementById('audio'), btn = document.getElementById('play'),
+        prog = document.getElementById('prog'), time = document.getElementById('time'),
+        speed = document.getElementById('speed');
+  const fmt = s => `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  btn.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => btn.textContent = '❚❚';
+  a.onpause = () => btn.textContent = '▶';
+  a.ontimeupdate = () => {
+    if (!a.duration) return;
+    prog.style.width = (a.currentTime / a.duration * 100) + '%';
+    time.textContent = `${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+  };
+  const rates = [1, 1.25, 1.5, 0.9];
+  speed.onclick = () => { const r = rates[(rates.indexOf(a.playbackRate) + 1) % rates.length];
+    a.playbackRate = r; speed.textContent = r + 'x'; };
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata =
+    new MediaMetadata({ title: 'モーニング・ダイジェスト 1月3日', artist: 'ナナミ＆ケイタ' });
+}
+</script>
+</body>
+</html>
